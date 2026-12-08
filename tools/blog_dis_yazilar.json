@@ -1,5 +1,320 @@
 [
  {
+  "yol": "blog/su-bazli-vernik-nedir.html",
+  "etiket": "Su Bazlı Rehber",
+  "baslik": "Su bazlı vernik ve boya nedir, solvent bazlıdan farkı ne?",
+  "ozet": "Su bazlı vernik ve boyalar, ahşap için giderek daha çok tercih ediliyor.",
+  "hero": "/img/blog/su-bazli-vernik-nedir.jpg",
+  "hero_alt": "Ham meşe tahtaya fırçayla sürülen su bazlı vernik; yaş kısım süt beyazı, kuruyan kısım şeffaf",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/su-bazli-vernik-nedir-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/voc-nedir-dusuk-voc-boya.html",
+  "etiket": "Su Bazlı Rehber",
+  "baslik": "VOC nedir? Boya ve vernikte düşük VOC neden önemli?",
+  "ozet": "Boya ve vernik etiketlerinde giderek daha sık görülen VOC değeri, ürünün uygulama sırasında havaya ne kadar uçucu madde bıraktığını gösterir.",
+  "hero": "/img/blog/voc-nedir-dusuk-voc-boya.jpg",
+  "hero_alt": "Pencereleri açık, aydınlık bir odada yeni verniklenmiş ahşap raf ve yanında etiketsiz küçük bir kutu",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/voc-nedir-dusuk-voc-boya-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/su-bazli-boya-kuruma-suresi.html",
+  "etiket": "Su Bazlı Rehber",
+  "baslik": "Su bazlı boya ve vernik ne kadar sürede kurur?",
+  "ozet": "Su bazlı boya ne kadar sürede kurur, vernik kaç saatte kurur, kat arası bekleme ne kadar olmalı?",
+  "hero": "/img/blog/su-bazli-boya-kuruma-suresi.jpg",
+  "hero_alt": "Atölyede kurumaya bırakılmış, yeni verniklenmiş meşe paneller",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/su-bazli-boya-kuruma-suresi-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/vernik-sarfiyati-hesaplama.html",
+  "etiket": "Su Bazlı Rehber",
+  "baslik": "1 litre vernik kaç metrekareye yeter? Sarfiyat nasıl hesaplanır?",
+  "ozet": "İşe başlamadan önce ne kadar ürün gerektiğini bilmek, hem bütçeyi hem de işin yarıda kalmamasını sağlar.",
+  "hero": "/img/blog/vernik-sarfiyati-hesaplama.jpg",
+  "hero_alt": "Güneşli ahşap zemin üzerinde şerit metre ve not defteri",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/vernik-sarfiyati-hesaplama-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/dis-mekan-ahsap-nasil-korunur.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Dış mekân ahşabı nasıl korunur? Doğru sistemi seçmek",
+  "ozet": "Dış mekândaki ahşap; güneşin morötesi ışınları, yağmur, nem, sıcaklık değişimi, küf ve mantar ile aynı anda mücadele eder.",
+  "hero": "/img/blog/dis-mekan-ahsap-nasil-korunur.jpg",
+  "hero_alt": "Traverten bahçe duvarındaki, yeni korunmuş bal tonu ahşap bahçe kapısı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/dis-mekan-ahsap-nasil-korunur-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/ahsap-emprenye-nedir.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Ahşap emprenye (ahşap koruyucu) nedir, vernikten farkı ne?",
+  "ozet": "Emprenye, ahşabın yüzeyinde kalmak yerine içine işleyen koruyucudur.",
+  "hero": "/img/blog/ahsap-emprenye-nedir.jpg",
+  "hero_alt": "Ham çam tahtaya fırçayla sürülen yarı şeffaf ahşap koruyucu; damarlar görünür kalıyor",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-emprenye-nedir-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/ahsap-gunesle-neden-grilesir.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Ahşap güneşte neden grileşir ve solar? UV'ye karşı koruma",
+  "ozet": "Yeni takılan bir ahşap cephe ya da bahçe mobilyası birkaç mevsim içinde gümüşi griye döner.",
+  "hero": "/img/blog/ahsap-gunesle-neden-grilesir.jpg",
+  "hero_alt": "Güneşte grileşmiş korumasız ahşap tahtalar ile rengini koruyan, korunmuş tahtalar yan yana",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-gunesle-neden-grilesir-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/ahsapta-kuf-ve-mantar.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Ahşapta küf ve mantar neden olur, nasıl önlenir?",
+  "ozet": "Gölgede kalan bir çitte, toprağa yakın bir pergola ayağında ya da nemli bir cephede ahşap kararır, lekelenir ve zamanla çürür.",
+  "hero": "/img/blog/ahsapta-kuf-ve-mantar.jpg",
+  "hero_alt": "Gölgeli, nemli bir köşede ahşap saksı kasası; korumasız alt kenarda küf lekeleri",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsapta-kuf-ve-mantar-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/bahce-mobilyasi-pergola-cit-boyama.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Bahçe mobilyası, pergola ve çit nasıl boyanır ya da verniklenir?",
+  "ozet": "Bahçe mobilyası, pergola, çardak ve çit yıl boyu güneş ve yağmur altında kalır; çoğu zaman da ince kesitli, çok parçalı ve köşeli ahşaptan yapılır.",
+  "hero": "/img/blog/bahce-mobilyasi-pergola-cit-boyama.jpg",
+  "hero_alt": "Bahçede yeni verniklenmiş ahşap şezlong; arkada alçak ahşap çit",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/bahce-mobilyasi-pergola-cit-boyama-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/ahsap-ev-dis-cephe-boyama.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Ahşap ev, bungalov ve cephe kaplaması nasıl boyanır?",
+  "ozet": "Ahşap ev, bungalov ve tiny house projelerinde dış cephe yalnız görünüm değil, yapının ömrüdür.",
+  "hero": "/img/blog/ahsap-ev-dis-cephe-boyama.jpg",
+  "hero_alt": "Yatay ahşap cephe kaplaması; üst yarısı yeni boyanmış, alt yarısı henüz ham",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-ev-dis-cephe-boyama-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/ahsap-kapi-pencere-vernik.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Dışa bakan ahşap kapı ve pencere nasıl verniklenir?",
+  "ozet": "Dışa bakan ahşap kapı ve pencere, hem cephenin en çok kullanılan hem de en çok su alan parçasıdır.",
+  "hero": "/img/blog/ahsap-kapi-pencere-vernik.jpg",
+  "hero_alt": "Ahşap pencere kanadının alt kaydı ve köşe birleşimine fırçayla vernik sürülüyor",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-kapi-pencere-vernik-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/dis-mekan-ahsap-bakimi-yenileme.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Dış mekân ahşap verniği ne zaman ve nasıl yenilenir?",
+  "ozet": "Dış mekânda kaplamanın ömrünü uzatan şey, tamamen aşınmasını beklemeden yapılan küçük bakımlardır.",
+  "hero": "/img/blog/dis-mekan-ahsap-bakimi-yenileme.jpg",
+  "hero_alt": "Güneşten matlaşmış ahşap korkuluk, yenilemeden önce zımpara süngeriyle hafifçe zımparalanıyor",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/dis-mekan-ahsap-bakimi-yenileme-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/tik-yagi-mi-vernik-mi.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Tik yağı mı, vernik mi? Ahşap yağı ne zaman tercih edilir?",
+  "ozet": "Ahşabı korumanın iki yolu vardır: üzerine film oluşturan vernik ya da içine işleyen yağ.",
+  "hero": "/img/blog/tik-yagi-mi-vernik-mi.jpg",
+  "hero_alt": "Sert ağaç teras tahtalarına bezle ahşap yağı uygulanıyor",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/tik-yagi-mi-vernik-mi-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/en-71-3-cocuk-mobilyasi-boyasi.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Çocuk mobilyası ve oyuncak için boya: EN 71-3 nedir?",
+  "ozet": "Çocuk mobilyası, beşik ve ahşap oyuncak boyanırken akla gelen ilk soru, boyanın çocuk için güvenli olup olmadığıdır.",
+  "hero": "/img/blog/en-71-3-cocuk-mobilyasi-boyasi.jpg",
+  "hero_alt": "Açık renkli meşe zeminde yumuşak renklere boyanmış ahşap oyuncaklar ve küçük bir sandalye",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/en-71-3-cocuk-mobilyasi-boyasi-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/ahsap-masa-tezgah-merdiven-parke-vernik.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Ahşap masa, tezgâh, merdiven ve parke için su bazlı vernik",
+  "ozet": "Mutfak tezgâhı, yemek masası, merdiven ve parke; çizilmeye, darbeye, suya, sıcak kaba ve temizlik ürünlerine en çok maruz kalan iç mekân yüzeyleridir.",
+  "hero": "/img/blog/ahsap-masa-tezgah-merdiven-parke-vernik.jpg",
+  "hero_alt": "Güneşli bir holde vernikli masif meşe merdiven basamakları",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-masa-tezgah-merdiven-parke-vernik-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/ahsap-mobilya-kapi-beyaz-boyama.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Ahşap mobilya ve iç kapı su bazlı boyayla beyaza nasıl boyanır?",
+  "ozet": "Ahşap mobilya ve iç kapıyı beyaza boyamak, eski bir parçayı yenilemenin en sık tercih edilen yoludur.",
+  "hero": "/img/blog/ahsap-mobilya-kapi-beyaz-boyama.jpg",
+  "hero_alt": "Beyaza boyanan ahşap çekmeceli dolap; alt çekmece henüz ham",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-mobilya-kapi-beyaz-boyama-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/su-bazli-vernik-uygulama-hatalari.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Su bazlı vernik uygularken en sık yapılan 9 hata",
+  "ozet": "Su bazlı vernik uygulama sırasında yaşanan sorunların çoğu ürünün kendisinden değil, solvent bazlı ürünlerden kalan alışkanlıklardan doğar.",
+  "hero": "/img/blog/su-bazli-vernik-uygulama-hatalari.jpg",
+  "hero_alt": "Su bazlı vernik uygulaması için tezgâhta düzenlenmiş fırça, rulo, zımpara süngeri ve bez",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/su-bazli-vernik-uygulama-hatalari-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/su-bazli-vernik-puruzlu-lif-kabarmasi.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Su bazlı vernikten sonra yüzey neden pürüzlü olur? Lif kabarması ve zımpara",
+  "ozet": "Su bazlı verniğin ilk katı kuruduktan sonra ahşabın yüzeyi eline zımpara kâğıdı gibi gelir.",
+  "hero": "/img/blog/su-bazli-vernik-puruzlu-lif-kabarmasi.jpg",
+  "hero_alt": "Vernikli meşe tahtanın yüzeyini parmak uçlarıyla yoklayan el; yanında ince zımpara süngeri",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/su-bazli-vernik-puruzlu-lif-kabarmasi-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/dis-mekan-ahsap-boya-soyulmasi.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Dış mekânda ahşap boyası ve verniği neden soyulur, pullanır?",
+  "ozet": "Dış mekânda soyulan, pul pul kalkan ya da kabaran bir kaplama, çoğu zaman ürünün değil ahşabın, uygulamanın ya da tasarımın bir sorununu gösterir.",
+  "hero": "/img/blog/dis-mekan-ahsap-boya-soyulmasi.jpg",
+  "hero_alt": "Eski bir ahşap pencere denizliğinde, ön kenarda ve kesitte soyulan boya",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/dis-mekan-ahsap-boya-soyulmasi-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/ahsap-renklendiricide-renk-farki.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Ahşap renklendiricide renk neden kartelayla tutmuyor?",
+  "ozet": "Kartelada seçilen ceviz tonu ahşaba sürüldüğünde daha açık, daha kırmızı ya da yer yer farklı görünebilir.",
+  "hero": "/img/blog/ahsap-renklendiricide-renk-farki.jpg",
+  "hero_alt": "Çam, meşe ve thermowood tahtalara aynı ceviz tonu uygulanmış; her birinde ton farklı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-renklendiricide-renk-farki-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
+  "yol": "blog/beyaz-ahsapta-budak-lekesi-sararma.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Beyaz boyalı ahşapta budak lekesi ve sararma neden olur?",
+  "ozet": "Beyaz boyanmış bir ahşap kapıda ya da cephe kaplamasında, birkaç hafta sonra budakların yerinde sarı-kahve lekeler belirebilir.",
+  "hero": "/img/blog/beyaz-ahsapta-budak-lekesi-sararma.jpg",
+  "hero_alt": "Beyaz boyalı çam tahtada boyanın içinden görünen sarımsı budak lekesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/beyaz-ahsapta-budak-lekesi-sararma-og.jpg",
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
+ },
+ {
   "yol": "blog/hangi-tiner-ne-zaman.html",
   "etiket": "Uygulama Rehberi",
   "baslik": "Hangi tiner, ne zaman kullanılır?",

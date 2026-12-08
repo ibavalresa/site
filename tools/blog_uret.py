@@ -210,9 +210,9 @@ ESFERA_KAT = "https://esfera.com.tr/urun-katalogu/"
 p = dict(yol="blog/ahsap-kulube-boyama.html", etiket="Uygulama Rehberi",
          baslik="Ahşap Kulübe Boyamalarında ve Hobi Uygulamalarında Nelere Dikkat Edilmelidir?",
          h1="Ahşap kulübe boyamalarında ve hobi uygulamalarında nelere dikkat edilmelidir?",
-         lead="Bir ahşap kulübe inşa ettiniz ama nasıl boyayacağınızı bilmiyor musunuz? Esfera Dış Cephe Renkli Vernik ile uygulamanın ayrıntılarını ve avantajlarını adım adım anlatıyoruz.",
-         ozet="Ahşap kulübe nasıl boyanır? Zımparadan inceltme oranına, kat sayısından renk koyulaşmasına Esfera Dış Cephe Renkli Vernik ile adım adım uygulama.",
-         desc="Ahşap kulübe ve hobi uygulamalarında boyama: 220–400 zımpara, Esfera Dış Cephe Renkli Vernik (7035XX) ile %20'ye kadar su inceltme, kat sayısı ve renk koyulaşması.",
+         lead="Bir ahşap kulübe inşa ettiniz ama nasıl boyayacağınızı bilmiyor musunuz? Esfera Dış Cephe Vernikli Ahşap Koruyucu ile uygulamanın ayrıntılarını ve avantajlarını adım adım anlatıyoruz.",
+         ozet="Ahşap kulübe nasıl boyanır? Zımparadan inceltme oranına, kat sayısından renk koyulaşmasına Esfera Dış Cephe Vernikli Ahşap Koruyucu ile adım adım uygulama.",
+         desc="Ahşap kulübe ve hobi uygulamalarında boyama: 220–400 zımpara, Esfera Dış Cephe Vernikli Ahşap Koruyucu Serisi (7035XX) ile %20'ye kadar su inceltme, kat sayısı ve renk koyulaşması.",
          tarih_iso="2026-11-27", tarih="27 Kasım 2026",
          hero="/img/blog/ahsap-kulube-renkli-vernik.jpg", hero_wh=(1400, 722),
          hero_alt="Ahşap kulübenin yarısı ham, yarısı tik renkli vernikli; yanında üç uygulama adımı ve kat sayısıyla koyulaşan renk örnekleri",
@@ -222,14 +222,14 @@ p["govde"] = bas(p) + f"""
   <div class="section-inner">
     <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Renk örnekleri yaklaşıktır; kat arttıkça koyulaşmayı göstermek içindir.</figcaption></figure>
     <div class="post-body" style="margin-top:40px;">
-      <p><a href="{ESFERA_KAT}" target="_blank" rel="noopener">Esfera Dış Cephe Renkli Vernik (7035XX)</a> ürünleri standart olarak 11 renkte sunulur; isteğe bağlı renklendirmelerle sonsuz renk çeşitliliği sağlanabilir. Kafa karışıklığı olmaması için bu yazıda <strong>703505 Esfera Renkli Vernik Tik</strong> rengi üzerinden ilerliyoruz.</p>
+      <p><a href="{ESFERA_KAT}" target="_blank" rel="noopener">Esfera Dış Cephe Vernikli Ahşap Koruyucu (Renkli Vernik) Serisi (7035XX)</a> standart olarak 11 renkte sunulur; isteğe bağlı renklendirmelerle sonsuz renk çeşitliliği sağlanabilir. Kafa karışıklığı olmaması için bu yazıda <strong>703505 Tik</strong> rengi üzerinden ilerliyoruz.</p>
 
       <h2 class="post-h2">Yüzey hazırlığı</h2>
       <p>İnşası tamamlanmış, üzerinde boya, vernik, yağ ya da benzeri bir kirlilik bulunmayan kulübe yüzeylerinde gözenekleri açmak için <strong>220–400 kumlu zımpara</strong> yapılmalıdır. Bu işlem, uygulanacak renkli verniğin yapışma performansını artırır.</p>
 
       <h2 class="post-h2">Uygulama</h2>
       <ol>
-        <li>Yüzey hazırlığı yapılan ahşaba Esfera 703505 Renkli Vernik Tik; fırça, rulo, tabanca ya da bezle uygulanabilir. Uygulama koşullarına bağlı olarak <strong>%20'ye kadar su</strong> ile inceltilebilir.</li>
+        <li>Yüzey hazırlığı yapılan ahşaba Esfera 703505 Tik; fırça, rulo, tabanca ya da bezle uygulanabilir. Uygulama koşullarına bağlı olarak <strong>%20'ye kadar su</strong> ile inceltilebilir.</li>
         <li>Kuruma tamamlandığında yoklama zımparası yapılarak 2. kat uygulanabilir.</li>
         <li>Ortalama <strong>3 kata kadar</strong> uygulama yapılması önerilir.</li>
       </ol>
@@ -315,7 +315,7 @@ p["govde"] = bas(p) + f"""
       <p>Tadilata karar verildiyse aşama aşama başlayabiliriz:</p>
       <ol>
         <li><strong>Temizlik ve zımpara:</strong> Yüzeydeki eski boya, vernik, yağ ve benzeri uygulama kalıntıları zımparalanarak uzaklaştırılmalıdır. Zımparalamada kalın kumlu zımpara kullanılabilir; ahşabı fazla aşındırmayan her yöntem uygundur.</li>
-        <li><strong>Renklendirme:</strong> Temizlenen ahşaba, <strong>Esfera Ahşap Renklendirici (7034XX)</strong> ürünleri arasından zevkinize uygun renk seçilerek uygulamaya başlanabilir. Bu uygulamayla ahşabın güneşten gelen UV ışınlarına karşı dayanımı artırılır; ahşap mantar, küf ve böcek gibi çevresel etmenlere karşı da korunur.</li>
+        <li><strong>Renklendirme:</strong> Temizlenen ahşaba, <strong>Esfera Dış Cephe Ahşap Koruyucu (Emprenye) Serisi (7034XX)</strong> renkleri arasından zevkinize uygun renk seçilerek uygulamaya başlanabilir. Bu uygulamayla ahşabın güneşten gelen UV ışınlarına karşı dayanımı artırılır; ahşap mantar, küf ve böcek gibi çevresel etmenlere karşı da korunur.</li>
         <li><strong>Bez ya da fırça:</strong> Renklendirmenin bez ya da fırçayla yapılması, ürünün ahşaba daha iyi nüfuz etmesi açısından önemlidir.</li>
         <li><strong>Vernik:</strong> Renklendirmeden sonra ahşabın yağmur, kar, rüzgâr gibi hava olaylarından korunabilmesi için vernik uygulanmalıdır. Bunun için <strong>Esfera Dış Mekan Şeffaf Vernik (70020X)</strong> ürünleri seçilmelidir.</li>
         <li><strong>İlk kat fırçayla:</strong> Verniğin ilk katı fırçayla uygulandığında ahşaba nüfuzu artar. İsteğe bağlı olarak tabancayla ince katlar hâlinde de uygulanabilir.</li>
@@ -442,14 +442,14 @@ p["govde"] = bas(p) + f"""
 """ + ilgili("blog/ortuculuk-ve-cnc-dip-gosterme.html", "blog/zimpara-sorunlari.html", "blog/boyada-catlama.html") + cta("Astar seçimi ve teknik destek", "CNC desenlerinize uygun astarı birlikte belirleyelim")
 POSTS.append(p)
 
-# 5) Mobilyada UV uygulaması
+# 5) Mobilyada UV uygulaması — 2026-12-08 ekibin "uv.docx" revizyonu uygulandı (başlık, giriş, gramaj, flash-off, lamba, zımpara, CNC, ortam).
 p = dict(yol="blog/mobilyada-uv-boya-uygulamasi.html", etiket="Uygulama Rehberi",
-         baslik="Mobilyada UV Boya Uygulaması: Hattan İyi Sonuç Almanın Koşulları",
-         h1="Mobilya üretiminde UV boya uygularken nelere dikkat edilmeli?",
-         lead="UV sistemler mobilya üretiminde hızlı kürlenme ve yüksek yüzey sertliği sağlar; buna karşılık hattın ayarlarına karşı geleneksel sistemlerden çok daha hassastır. Ar-Ge ve saha ekibimizin notlarından derlediğimiz bu yazıda, UV uygulamalarında sonucu belirleyen parametreleri sıralıyoruz.",
-         ozet="Flash-off süresi, lamba seçimi, katlar arası zımpara, kürlenme ve yapışma kontrolü: UV hattında sonucu belirleyen parametreler.",
-         desc="Mobilyada UV boya uygulaması: uygulama miktarı ve robot ayarları, flash-off süresi, galyum ve cıva lamba seçimi, katlar arası zımpara, kürlenme ve yapışma kontrolü, derin CNC yüzeyler ve PÜ üzerine UV.",
-         tarih_iso="2026-11-05", tarih="5 Kasım 2026",
+         baslik="Mobilya Üretiminde Sprey UV Boya ve Vernik Uygularken Nelere Dikkat Edilmeli?",
+         h1="Mobilya üretiminde sprey UV boya ve vernik uygularken nelere dikkat edilmeli?",
+         lead="Sprey UV boya ve vernikler, UV ışığı altında saniyeler içinde kürlenerek panellerin bir sonraki işleme daha kısa sürede geçmesine olanak tanır. Bu hız avantajından yararlanırken yüzey kalitesini korumak için uygulama gramajı, flash-off süresi ve UV dozu hat hızına uygun olmalıdır. Ar-Ge ve saha ekibimizin uygulama notlarında öne çıkan noktaları, panelin hat üzerinde izlediği sırayla ele alalım.",
+         ozet="Uygulama gramajı, flash-off süresi, lamba seçimi, katlar arası zımpara, kürlenme ve yapışma kontrolü: sprey UV hattında sonucu belirleyen noktalar.",
+         desc="Mobilya üretiminde sprey UV boya ve vernik uygulaması: g/m² gramaj ölçümü ve robot ayarları, flash-off süresi, galyum ve cıva lamba seçimi, UV dozu, katlar arası zımpara, kürlenme ve yapışma kontrolü, derin CNC yüzeyler ve PÜ üzerine UV.",
+         tarih_iso="2026-11-05", tarih="5 Kasım 2026", guncel_iso="2026-12-08", guncel="8 Aralık 2026",
          hero="/img/blog/mobilyada-uv-boya-uygulamasi.jpg", hero_wh=(1400, 722),
          hero_alt="UV kürlenme tünelinde lambaların altından geçen konveyör hattı",
          og="/img/blog/mobilyada-uv-boya-uygulamasi-og.jpg")
@@ -458,53 +458,56 @@ p["govde"] = bas(p) + f"""
   <div class="section-inner">
     <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">UV kürlenme tüneli: film, lambaların altından geçerken saniyeler içinde kürlenir.</figcaption></figure>
     <div class="post-body" style="margin-top:40px;">
-      <p>UV boyalarda film, ultraviyole ışık altında saniyeler içinde kürlenir. Bu hız seri üretimde büyük bir avantajdır; ancak aynı hız, hatadan dönmeyi de zorlaştırır. Geleneksel bir sistemde kuruma sırasında kendini toparlayan birçok sorun, UV hattında kürlenmiş film olarak sabitlenir. Bu yüzden UV uygulamasında işin büyük kısmı, lamba altına girmeden önce yapılan hazırlıkta biter.</p>
+      <p>Sprey kabininden düzgün bir yüzeyle çıkan panel, UV tünelinden çıktığında neden kabarcıklı görünebilir? Bazen cevap, panelin lambaya ulaşmadan önce geçirdiği birkaç dakikada saklıdır. Boya içindeki solventin uzaklaşması için yeterli süre kalmadığında, yüzeydeki sorun ancak kürlenme sonrasında görünür hâle gelebilir.</p>
 
-      <h2 class="post-h2">Uygulama miktarı ve robot ayarları neden ölçülmeli?</h2>
-      <p>UV sistemlerde film kalınlığı, hem görünümü hem kürlenmeyi doğrudan belirler. Bu nedenle <strong>her denemede uygulama miktarı g/m² cinsinden ölçülmelidir</strong>; "gözle aynı görünüyor" bir ölçüm değildir ve denemeler arasında karşılaştırma yapmayı imkânsız kılar.</p>
+      <h2 class="post-h2">Sprey kabininde ilk kontrol: Yüzeye ne kadar boya bırakıyoruz?</h2>
+      <p>Robotun tabanca açısını değiştirdiğinizde, yüzeye ulaşan boya miktarı da değişebilir. İki panel kabin çıkışında birbirine çok benzer görünse bile üzerlerindeki film kalınlığı farklı olabilir. Bu nedenle <strong>her denemede uygulama miktarını g/m² olarak ölçmek</strong>, yapılan ayarın sonucunu görmenin en pratik yoludur.</p>
       <ul>
         <li><strong>Püskürtme deseni:</strong> robot kollarının deseni mümkün olduğunca <strong>X şeklinde</strong> ayarlanmalıdır; bu, yüzeye bırakılan boyanın daha eşit dağılmasını sağlar.</li>
-        <li><strong>Tabanca açısı:</strong> açı arttıkça yüzeye bırakılan boya miktarı da artar. Açı değişikliği, farkında olunmadan film kalınlığını değiştiren en yaygın etkendir.</li>
+        <li><strong>Tabanca açısı:</strong> tabanca açısı ve püskürtme desenindeki değişiklikler, boyanın yüzeye dağılımını etkiler. Ayar değişikliğinden sonra uygulama miktarı yeniden ölçülmelidir.</li>
         <li><strong>CNC işlenmiş yüzeyler:</strong> düz panelde doğru olan robot açısı, profilli bir yüzeyde doğru olmayabilir. Robot açıları parçanın geometrisine göre revize edilmelidir.</li>
       </ul>
+      <p>Ölçtüğünüz gramaj hedeften sapıyorsa uygulama viskozitesini, tabanca memesini, boya debisini ve atomizasyon basıncını kontrol edin. Denemede kullandığınız ayarları ölçülen gramajla birlikte kaydetmek, aynı sonucu sonraki üretimde tekrarlamayı kolaylaştırır.</p>
 
-      <h2 class="post-h2">Flash-off süresi neden bu kadar kritik?</h2>
-      <p>UV kürlenmeden önce solventin yüzeyden yeterince uzaklaşmış olması gerekir. Film içinde solvent kalmışken lamba altına giren panelde, kürlenme yüzeyi hızla kapatır ve altta kalan solvent çıkış yolu bulamaz. Sonuç yüzeyde görülür:</p>
+      <h2 class="post-h2">Panel UV tüneline girmeden önce neden beklemeli?</h2>
+      <p>Solvent içeren sprey UV ürünlerde, uygulama ile kürlenme arasında solventin filmden uzaklaşması için bir bekleme süresi bırakılır. <strong>Flash-off</strong> olarak adlandırılan bu aşama kısa kaldığında kürlenme yüzeyi hızla kapatır ve altta kalan solvent çıkış yolu bulamaz. Sonuç yüzeyde görülür:</p>
       <ul>
         <li><strong>Kaynama</strong></li>
         <li><strong>Köpüklenme</strong></li>
         <li>Ve bunlara bağlı diğer <strong>yüzey hataları</strong></li>
       </ul>
-      <p>Panelin flash-off bölümünde <strong>en az 5–6 dakika</strong> kalması gerekir. Bu süre, konveyör hızının hat uzunluğuna göre ayarlanmasıyla sağlanır: hat kısaysa hızı artırmak değil, azaltmak gerekir. UV hattında üretim hızını belirleyen asıl kısıt çoğu zaman lamba değil, flash-off bölümüdür.</p>
+      <p>Saha denemelerimizde ele aldığımız uygulamalar için <strong>en az 5–6 dakika</strong> bekleme öneriyoruz. Kendi hattınızda bu süreyi belirlerken ürünün teknik bilgi föyünü (TDS), uygulama gramajını ve kurutma koşullarını dikkate alın.</p>
+      <p>Aynı hatta konveyör hızlandıkça flash-off süresi kısalır. Yüzeyde kaynama görülürse ilk kontrollerden biri, panelin bu bölümde kaç dakika kaldığını ölçmektir.</p>
 
       <h2 class="post-h2">Hangi lamba ne işe yarar?</h2>
       <p>UV kürlenmede lamba tipi, ışığın hangi dalga boyunda yoğunlaştığını belirler; bu da filmin hangi derinlikte kürlendiğini değiştirir.</p>
       <ul>
         <li><strong>Galyum lambası:</strong> pigmentli ve opak sistemlerde <strong>derin kürlenmeyi</strong> artırır. Pigment ışığı emdiği için, opak bir filmde alt katmanlara ulaşmak en zor kısımdır.</li>
-        <li><strong>Cıva lambası:</strong> <strong>yüzey kürlenmesinde</strong> daha etkilidir.</li>
+        <li><strong>Cıva lambası:</strong> şeffaf verniklerde <strong>yüzey kürlenmesinde</strong> daha etkilidir.</li>
         <li><strong>TL lambalar:</strong> yalnızca mat ürün uygulamalarında kullanılması tavsiye edilir.</li>
       </ul>
       <p>Buradan çıkan sıralama şudur: <strong>opak sistemlerde önce galyum, ardından cıva lambası</strong> kullanılmalıdır — önce derinlik, sonra yüzey. <strong>Şeffaf sistemlerde</strong> ise çoğu uygulamada yalnızca cıva lambası yeterlidir.</p>
+      <p>Aynı ürün ve bant hızıyla çalışırken zaman içinde kürlenme sorunu görülüyorsa lambaların performansı ve reflektörlerin temizliği kontrol edilmelidir. Panelin aldığı <strong>UV dozunu</strong> uygun bir radyometreyle ölçmek ve sonucu ürün için doğrulanmış değerle karşılaştırmak, sorunun kaynağını belirlemeye yardımcı olur.</p>
 
       <h2 class="post-h2">Katlar arası zımpara atlanabilir mi?</h2>
-      <p>Hayır. <strong>Katlar arasında 400 numara zımpara yapılması önerilir.</strong> Ara zımpara yapılmadan uygulanan ikinci kat, katlar arası <strong>yapışma performansını</strong> önemli ölçüde düşürür. Kürlenmiş UV filmin yüzeyi, üzerine gelen katın tutunabileceği bir doku sunmaz; zımpara bu dokuyu oluşturur.</p>
-      <p>Zımparanın ne zaman yapılacağı konusunda ise esneklik vardır: <strong>UV astar ve dolgu ürünlerinin zımparalanabilirliği zamanla önemli ölçüde değişmez.</strong> İlk saatlerde yüzey sertliği bir miktar artsa da, 1 saat sonra ile 1 gün sonra yapılan zımparanın performansının benzer olması beklenir. Yani ara zımpara için hattı beklemeye almak ya da acele etmek gerekmez.</p>
+      <p>Ele aldığımız sprey UV astar ve dolgu sistemlerinde <strong>katlar arasında P400 zımpara öneriyoruz.</strong> Ara zımpara yapılmadan uygulanan ikinci kat, katlar arası <strong>yapışma performansını</strong> önemli ölçüde düşürür. Kürlenmiş UV filmin yüzeyi, üzerine gelen katın tutunabileceği bir doku sunmaz; zımpara bu dokuyu oluşturur.</p>
+      <p>Zımparanın ne zaman yapılacağı konusunda ise esneklik vardır: <strong>UV astar ve dolgu ürünlerinin zımparalanabilirliği zamanla önemli ölçüde değişmez.</strong> Uygulamadan bir saat sonra ve ertesi gün gerçekleştirilen zımpara işlemleri arasında performans açısından belirgin bir fark olması beklenmemektedir. Bu durum, zımpara işleminin üretim hattının iş akışına göre esnek bir şekilde planlanabilmesine olanak sağlamaktadır.</p>
 
-      <h2 class="post-h2">Kürlenme ve yapışma nasıl kontrol edilir?</h2>
+      <h2 class="post-h2">Hat çıkışında kürlenme ve yapışma nasıl değerlendirilir?</h2>
       <p>İki basit kontrol, hattan çıkan panelde çoğu sorunu erken yakalar:</p>
-      <ol>
+      <ul>
         <li><strong>Kürlenme kontrolü:</strong> kürlenme sonrası yüzey hafifçe tırnakla kontrol edilir. Yüzeyde <strong>parlama veya iz oluşuyorsa kürlenme yetersiz</strong> olabilir. Bu durumda panel tekrar UV lambalarından geçirilebilir.</li>
         <li><strong>Yapışma kontrolü:</strong> yapışma testi <strong>panel soğuduktan sonra</strong> yapılmalıdır. Kürlenme tünelinden yeni çıkmış sıcak panelde yapılan test yanıltıcı sonuç verir — sıcakken zayıf görünen bir yapışma, panel soğuduğunda normale dönebilir.</li>
-      </ol>
+      </ul>
 
-      <h2 class="post-h2">Derin CNC yüzeyler, PÜ üzeri UV ve renklendirilmiş sistemler</h2>
+      <h2 class="post-h2">Hangi yüzeylerde ek kontrol gerekir?</h2>
       <p>Standart düz panel dışındaki üç durum ayrı bir yaklaşım ister.</p>
-      <p><strong>Derin CNC bölgeleri.</strong> Oyuk ve derin profillerde film kalınlığı doğal olarak artar; bu da tam UV kürlenmesini zorlaştırır. Bu tür uygulamalarda <strong>düşük oranda sertleştirici ile dual kürlenme sistemi</strong> tercih edilebilir: UV'nin ulaşamadığı derinlikte kimyasal kürlenme devreye girer. Gerekli performansa göre ayrıca <strong>UV kürlenme ajanı ilavesi</strong> de değerlendirilebilir.</p>
+      <p><strong>Derin CNC bölgeleri.</strong> Oyuk ve derin profillerde kanal içinde yer yer boya birikebilir; bu da tam UV kürlenmesini zorlaştırır. Derin CNC kanalları ve profilli yüzeylerde UV ışığı her bölgeye eşit ulaşmayabilir. Bu tür uygulamalarda seçtiğiniz sprey UV ürünün <strong>dual kürlenme uygunluğunu</strong> kontrol etmek ve gerekiyorsa kullanılacak sertleştiriciyi ve karışım oranını belirlemek için ürünün teknik bilgi föyüne (TDS) başvurun.</p>
       <p><strong>PÜ üzerine UV son kat.</strong> Poliüretan boya üzerine UV son kat uygulanabilir; ancak bunun için PÜ boyanın <strong>tamamen kürlenmiş</strong> olması gerekir. Tavsiye edilen bekleme süresi <strong>en az 24 saattir</strong>. Kürlenmesini tamamlamamış bir PÜ katman üzerine UV uygulamak, alttaki filmin çözücü ve ısı etkisiyle hareket etmesine yol açar.</p>
       <p><strong>Renklendirilmiş yüzeyler.</strong> Valtinte gibi renklendiricilerle renklendirilmiş yüzeyler üzerine UV ürün uygulanması, yapışma performansını olumsuz etkileyebilir. Bunun nedeni genellikle pigmentlerin kendisi değil, <strong>UV kürlenme mekanizmasının yüzey üzerindeki etkisidir</strong>. Özellikle <strong>kırmızı pigment</strong> içeren renklerde, kürlenme öncesi ve sonrası renk farkı daha belirgin görülebilir. Bu nedenle renk değerlendirmesi mutlaka <strong>UV kürlenmesi tamamlandıktan ve panel soğuduktan sonra</strong> yapılmalıdır; kürlenmemiş yaş film üzerinden verilen renk onayı yanıltır.</p>
 
-      <h2 class="post-h2">Uygulama ortamı neden hattın bir parçası?</h2>
-      <p>Uygulama sırasında veya hat çalışırken üretim alanının süpürülmesi ya da toz oluşturacak işlemler yapılmamalıdır. Havalanan toz UV hattına taşındığında doğrudan yüzey kalitesini düşürür; kürlenmiş film üzerinde bu kusurun telafisi zımpara ve yeniden kat demektir.</p>
+      <h2 class="post-h2">Son kontrol uygulama ortamında</h2>
+      <p>Hat çalışırken yapılan bir süpürme işlemi bile havalanan tozun henüz kürlenmemiş yüzeye taşınmasına neden olabilir. Boyaya yerleşen bir toz tanesi, panel tünelden çıktığında zımpara ve yeniden uygulama gerektiren bir kusura dönüşebilir. Toz oluşturan işleri uygulama saatlerinin dışında planlamak, bu riski azaltmanın basit bir yoludur.</p>
       <p class="post-note">Bu notlar genel uygulama prensipleridir; hat konfigürasyonu, lamba gücü, panel geometrisi ve kullanılan ürüne göre değerler değişir. Kendi hattınız için doğru parametreleri belirlemek üzere <a href="/arge.html">Ar-Ge</a> ve teknik ekibimizle birlikte deneme yapabilirsiniz.</p>
     </div>
   </div>
@@ -661,21 +664,21 @@ p["govde"] = bas(p) + f"""
 
       <h2 class="post-h2">Geniş yüzeyde renk bütünlüğü nasıl korunur?</h2>
       <p>Renkli bir kat uygulandığında en sık karşılaşılan sorun, ek yeri ve tur izleridir. Bir şerit kurumaya başlarken yanına gelen yeni şerit onun üzerine bindiğinde, iki uygulama arasında ton farkı oluşur. Bir basketbol sahası büyüklüğündeki yüzeyde bunu önlemenin yolu, ürünün açık kalma süresini, yani yüzeyin işlenebilir kaldığı süreyi, uygulama hızına göre uzatmaktır.</p>
-      <p>Bu uygulamada istenen özel renk tonu, <strong>Esfera Ahşap Renklendirici</strong> ürün grubundan (<strong>7034XX</strong>) hazırlanan özel renk ile oluşturulmuştur. Geniş yüzeyde renk bütünlüğünü korumak, ek yerlerinde ton farkını önlemek ve kurumayı kontrollü şekilde yavaşlatmak için <a href="/arge.html">Ar-Ge</a> birimimizin bu iş için özel olarak hazırladığı katkı malzemesi ile ürünün kuruma süresi uzatılmış ve kat izi oluşumunun önüne geçilerek uygulama kolaylığı sağlanmıştır.</p>
+      <p>Bu uygulamada istenen özel renk tonu, <strong>Esfera Dış Cephe Ahşap Koruyucu (Emprenye) Serisi</strong> ürünlerinden (<strong>7034XX</strong>) hazırlanan özel renk ile oluşturulmuştur. Geniş yüzeyde renk bütünlüğünü korumak, ek yerlerinde ton farkını önlemek ve kurumayı kontrollü şekilde yavaşlatmak için <a href="/arge.html">Ar-Ge</a> birimimizin bu iş için özel olarak hazırladığı katkı malzemesi ile ürünün kuruma süresi uzatılmış ve kat izi oluşumunun önüne geçilerek uygulama kolaylığı sağlanmıştır.</p>
 
       <h2 class="post-h2">Uygulama adımları</h2>
       <ol>
         <li>Sahadaki vernik sisteminin tamamen yenilenmesi için yüzeyin hazırlanması amacıyla tüm saha sistre edilmiş ve yüzeydeki eski vernik kalıntılarının tamamı uzaklaştırılmıştır.</li>
-        <li>Saha için özel renk, Esfera Ahşap Renklendirici (7034XX) grubu ile hazırlanmıştır.</li>
+        <li>Saha için özel renk, Esfera Dış Cephe Ahşap Koruyucu Serisi (7034XX) ile hazırlanmıştır.</li>
         <li>Uygulayıcı firmanın talebi üzerine ürün, geç kuruyacak biçimde modifiye edilmiştir.</li>
-        <li>Renk işlemleri tamamlandıktan sonra <strong>Esfera Premium Vernik (700600)</strong> uygulaması yapılmıştır.</li>
+        <li>Renk işlemleri tamamlandıktan sonra <strong>Esfera İç Cephe Premium Özel Mat Vernik (700600)</strong> uygulaması yapılmıştır.</li>
         <li>Premium Vernik uygulaması rulo ile yapılmıştır. Ürün, %10 oranında Esfera İC Sertleştirici (190203) ile karıştırılarak hazırlanmış ve %10 su ile inceltilmiştir.</li>
-        <li>2 kat Esfera Premium Vernik (700600) uygulaması yapılmıştır.</li>
+        <li>2 kat Esfera İç Cephe Premium Özel Mat Vernik (700600) uygulaması yapılmıştır.</li>
         <li>3 gün kürlenme süresi beklenmiştir.</li>
       </ol>
 
       <h2 class="post-h2">Sahadan sonuç</h2>
-      <p>Bu çalışmayla, uluslararası spor organizasyonlarına ev sahipliği yapan bir spor kompleksinin sahasının verniği Esfera ürünleri ile yenilenmiştir. Pek çok sahada yapılan bu ve benzeri uygulamalar ile hem Esfera ürünlerinin dayanımı ve performansı hem de Esfera Premium Verniğin (700600) kabiliyetleri ve performansı tekrar tekrar sınanarak onaylanmıştır.</p>
+      <p>Bu çalışmayla, uluslararası spor organizasyonlarına ev sahipliği yapan bir spor kompleksinin sahasının verniği Esfera ürünleri ile yenilenmiştir. Pek çok sahada yapılan bu ve benzeri uygulamalar ile hem Esfera ürünlerinin dayanımı ve performansı hem de Esfera İç Cephe Premium Özel Mat Verniğin (700600) kabiliyetleri ve performansı tekrar tekrar sınanarak onaylanmıştır.</p>
       <p>Spor zemini projelerinde ürün seçimi; sahanın kullanım yoğunluğuna, istenen renk, parlaklık ve uygulama süresine göre planlanmalıdır. Teknik ekibimiz, proje özelindeki taleplere bağlı olarak gerekli renk hazırlığı ve ürün modifikasyonu desteği vererek her proje için gerekli desteği tüm iş ortaklarımıza sunmaktadır.</p>
     </div>
   </div>
@@ -859,7 +862,8 @@ for p in POSTS:
 # Bütün yazılar tek sayfada, kategori kategori bloklanmış olarak durur. Üstteki
 # seçici blokları gösterip gizler; JavaScript kapalıysa hepsi görünür kalır.
 TUM = DIS + POSTS
-KAT_SIRA = ["Uygulama Rehberi", "Yüzey Sorunları", "Ürün Teknolojisi", "Yangın Güvenliği", "Renk Trendleri"]
+KAT_SIRA = ["Uygulama Rehberi", "Yüzey Sorunları", "Dış Mekân Ahşap", "İç Mekân Ahşap", "Su Bazlı Rehber",
+            "Ürün Teknolojisi", "Yangın Güvenliği", "Renk Trendleri"]
 
 bilinmeyen = {q["etiket"] for q in TUM} - set(KAT_SIRA)
 assert not bilinmeyen, "KAT_SIRA'ya eklenmemiş kategori: %s" % bilinmeyen
@@ -869,7 +873,7 @@ gruplar = [(k, v) for k, v in gruplar if v]
 
 
 def kimlik(kat):
-    tr = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosucgiosu")
+    tr = str.maketrans("çğıöşüâîûÇĞİÖŞÜÂÎÛ", "cgiosuaiucgiosuaiu")
     return re.sub(r"[^a-z0-9]+", "-", kat.translate(tr).lower()).strip("-")
 
 
