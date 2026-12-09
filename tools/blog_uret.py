@@ -70,6 +70,8 @@ CSS = """
 .post-body h2 + p { margin-top: 0; }
 .post-body .post-h2 { margin-top: 8px; }
 .post-body > * + .post-h2 { margin-top: 40px; }
+.post-ek { margin: 8px 0 32px; border-radius: 16px; overflow: hidden; border: 1px solid var(--border); background: #fff; }
+.post-ek img { display: block; width: 100%; height: auto; }
 .post-figcap { font-size: 13px; color: var(--text3); padding: 12px 18px; border-top: 1px solid var(--border); }
 .post-body a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(38,53,140,.3); }
 .post-body a:hover { border-bottom-color: var(--accent); }
@@ -206,7 +208,7 @@ POSTS = []
 ESFERA_KAT = "https://esfera.com.tr/urun-katalogu/"
 
 # 10) Ahşap kulübe ve hobi uygulamaları — ekibin metni (2026-11-27), hafif dil düzeltmesi.
-#    Görsel: tools/ahsap-kulube-semasi.html (şema; tik tonları yaklaşık, yalnız koyulaşmayı anlatır).
+#    Kapak: Pazarlama fotoğrafı (09.12.2026). Yazı içi şema: tools/ahsap-kulube-semasi.html → img/blog/ahsap-kulube-renkli-vernik-sema.jpg (kapağın üzerine render etme).
 p = dict(yol="blog/ahsap-kulube-boyama.html", etiket="Uygulama Rehberi",
          baslik="Ahşap Kulübe Boyamalarında ve Hobi Uygulamalarında Nelere Dikkat Edilmelidir?",
          h1="Ahşap kulübe boyamalarında ve hobi uygulamalarında nelere dikkat edilmelidir?",
@@ -214,13 +216,13 @@ p = dict(yol="blog/ahsap-kulube-boyama.html", etiket="Uygulama Rehberi",
          ozet="Ahşap kulübe nasıl boyanır? Zımparadan inceltme oranına, kat sayısından renk koyulaşmasına Esfera Dış Cephe Vernikli Ahşap Koruyucu ile adım adım uygulama.",
          desc="Ahşap kulübe ve hobi uygulamalarında boyama: 220–400 zımpara, Esfera Dış Cephe Vernikli Ahşap Koruyucu Serisi (7035XX) ile %20'ye kadar su inceltme, kat sayısı ve renk koyulaşması.",
          tarih_iso="2026-11-27", tarih="27 Kasım 2026",
-         hero="/img/blog/ahsap-kulube-renkli-vernik.jpg", hero_wh=(1400, 722),
-         hero_alt="Ahşap kulübenin yarısı ham, yarısı tik renkli vernikli; yanında üç uygulama adımı ve kat sayısıyla koyulaşan renk örnekleri",
-         og="/img/blog/ahsap-kulube-renkli-vernik-og.jpg")
+         hero="/img/blog/ahsap-kulube-renkli-vernik.jpg?v=2", hero_wh=(1400, 722),
+         hero_alt="Ahşap kulübe duvarında üst tahtalar tik renkli vernikle boyanmış, fırça bir sonraki tahtayı boydan boya boyuyor; alttaki tahtalar ham",
+         og="/img/blog/ahsap-kulube-renkli-vernik-og.jpg?v=2")
 p["govde"] = bas(p) + f"""
 <section class="about-section" style="border-top:none; padding-top:12px;">
   <div class="section-inner">
-    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Renk örnekleri yaklaşıktır; kat arttıkça koyulaşmayı göstermek içindir.</figcaption></figure>
+    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Her tahta baştan sona tek seferde boyanır; yarıda bırakılan yerde ek izi kalır.</figcaption></figure>
     <div class="post-body" style="margin-top:40px;">
       <p><a href="{ESFERA_KAT}" target="_blank" rel="noopener">Esfera Dış Cephe Vernikli Ahşap Koruyucu (Renkli Vernik) Serisi (7035XX)</a> standart olarak 11 renkte sunulur; isteğe bağlı renklendirmelerle sonsuz renk çeşitliliği sağlanabilir. Kafa karışıklığı olmaması için bu yazıda <strong>703505 Tik</strong> rengi üzerinden ilerliyoruz.</p>
 
@@ -236,6 +238,7 @@ p["govde"] = bas(p) + f"""
 
       <h2 class="post-h2">Uyarı: her kat rengi koyulaştırır</h2>
       <p>Her katta yeni bir renk katmanı oluştuğu için renk koyulaşır. Beklenmedik sonuçlardan kaçınmak için geniş yüzeye geçmeden önce küçük bir alanda deneme yaparak kat sayısını, inceltme oranını ve uygulama aparatını belirlemeniz önerilir. Denemede uygulanan yöntemden sapmadığınız sürece aynı rengi her uygulamada yakalayabilirsiniz.</p>
+      <figure class="post-ek"><img src="/img/blog/ahsap-kulube-renkli-vernik-sema.jpg" alt="Ahşap kulübenin yarısı ham, yarısı tik renkli vernikli; yanında üç uygulama adımı ve kat sayısıyla koyulaşan renk örnekleri" width="1400" height="722" loading="lazy"><figcaption class="post-figcap">Renk örnekleri yaklaşıktır; kat arttıkça koyulaşmayı göstermek içindir.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -243,7 +246,7 @@ p["govde"] = bas(p) + f"""
 POSTS.append(p)
 
 # 9) Ahşap ev üreticileri neden Esfera'yı tercih eder — ekibin metni (2026-11-27), hafif dil düzeltmesi.
-#    Görsel: tools/esfera-tercih-semasi.html (şema; fotoğraf gelince değişebilir).
+#    Kapak: Pazarlama fotoğrafı (09.12.2026); eski şema tools/esfera-tercih-semasi.html kullanılmıyor.
 p = dict(yol="blog/ahsap-ev-ureticileri-neden-esfera.html", etiket="Ürün Teknolojisi",
          baslik="Ahşap Ev Üreticileri Neden Esfera Ürünlerini Tercih Eder?",
          h1="Ahşap ev üreticileri neden Esfera ürünlerini tercih eder?",
@@ -251,13 +254,13 @@ p = dict(yol="blog/ahsap-ev-ureticileri-neden-esfera.html", etiket="Ürün Tekno
          ozet="Dayanım, kolay uygulama, yalın ürün çeşidi, doğal görünüm ve yüksek teknoloji: ahşap ev üreticilerinin Esfera'yı seçme nedenleri.",
          desc="Ahşap ev üreticileri neden Esfera ahşap boya ve verniklerini tercih ediyor? Müşteri görüşmeleri ve anketlerde öne çıkan beş neden: dayanım, kolay uygulama, yalın ürün çeşidi, doğal görünüm, yüksek teknoloji.",
          tarih_iso="2026-11-27", tarih="27 Kasım 2026",
-         hero="/img/blog/ahsap-ev-ureticileri-esfera.jpg", hero_wh=(1400, 722),
-         hero_alt="Ahşap ev üreticilerinin Esfera ürünlerini tercih etme nedenlerini gösteren beş başlıklı şema",
-         og="/img/blog/ahsap-ev-ureticileri-esfera-og.jpg")
+         hero="/img/blog/ahsap-ev-ureticileri-esfera.jpg?v=2", hero_wh=(1400, 722),
+         hero_alt="Akdeniz bahçesinde, tik tonunda verniklenmiş yatay cephe tahtalarıyla yeni yapılmış küçük ahşap ev",
+         og="/img/blog/ahsap-ev-ureticileri-esfera-og.jpg?v=2")
 p["govde"] = bas(p) + f"""
 <section class="about-section" style="border-top:none; padding-top:12px;">
   <div class="section-inner">
-    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Müşteri görüşmeleri ve anketlerde öne çıkan beş neden.</figcaption></figure>
+    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Doğal ahşap görünümü, ahşap ev üreticilerinin Esfera'yı tercih etme nedenlerinden biri.</figcaption></figure>
     <div class="post-body" style="margin-top:40px;">
       <h2 class="post-h2">Yüksek dayanım</h2>
       <p>Esfera ürünleriyle yapılan uygulamalar uzun süre yeniden tadilat gerektirmez; ürünler ahşabı doğallığıyla birlikte korur.</p>
@@ -282,7 +285,7 @@ p["govde"] = bas(p) + f"""
 POSTS.append(p)
 
 # 8) Ahşap ev boya tadilatı — ekibin metni (2026-11-27), hafif dil düzeltmesi.
-#    Görsel: tools/ahsap-ev-tadilat-semasi.html (şema; fotoğraf gelince değişebilir).
+#    Kapak: Pazarlama fotoğrafı (09.12.2026); eski şema tools/ahsap-ev-tadilat-semasi.html kullanılmıyor.
 p = dict(yol="blog/ahsap-ev-boya-tadilati.html", etiket="Uygulama Rehberi",
          baslik="Ahşap Ev Boya Tadilatı Ne Zaman ve Nasıl Yapılmalıdır?",
          h1="Ahşap ev boya tadilatı ne zaman ve nasıl yapılmalıdır?",
@@ -290,13 +293,13 @@ p = dict(yol="blog/ahsap-ev-boya-tadilati.html", etiket="Uygulama Rehberi",
          ozet="Hangi cephe tadilat ister, hangisine lokal müdahale yeter? Zımparadan renklendirici ve dış mekân verniğine, ahşap ev boya tadilatı adım adım.",
          desc="Ahşap boyası ne zaman yenilenir, ahşap ev boya tadilatı nasıl yapılır? Cephelerin incelenmesi, iklimin etkisi, zımpara, Esfera Ahşap Renklendirici ve Dış Mekan Şeffaf Vernik ile adım adım uygulama.",
          tarih_iso="2026-11-27", tarih="27 Kasım 2026",
-         hero="/img/blog/ahsap-ev-boya-tadilati.jpg", hero_wh=(1400, 722),
-         hero_alt="Ahşap evde güneş alan ve korunaklı cephenin farklı yıpranmasını ve tadilatın dört adımını gösteren şema",
-         og="/img/blog/ahsap-ev-boya-tadilati-og.jpg")
+         hero="/img/blog/ahsap-ev-boya-tadilati.jpg?v=2", hero_wh=(1400, 722),
+         hero_alt="Ahşap ev köşesi: korunaklı cephe bal tonunda, güneş alan cephede kalkmış eski boya zımpara bloğuyla alınıyor",
+         og="/img/blog/ahsap-ev-boya-tadilati-og.jpg?v=2")
 p["govde"] = bas(p) + f"""
 <section class="about-section" style="border-top:none; padding-top:12px;">
   <div class="section-inner">
-    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Cepheler aynı hızda yıpranmaz; her cephe ayrı değerlendirilir.</figcaption></figure>
+    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Cepheler aynı hızda yıpranmaz: güneş alan yüz tadilat ister, korunaklı yüze lokal müdahale yetebilir.</figcaption></figure>
     <div class="post-body" style="margin-top:40px;">
       <p>Bir ahşap ev sahibiyseniz, ahşap yüzeylerin düzenli olarak yeniden boyanması ve verniklenmesi gerektiğini bilirsiniz. Bu süreci doğru biçimde yürütmek profesyoneller için bile zaman zaman zorlayıcıdır. Bu yazıda size yol göstermek istiyoruz. Her şeyden önce, ahşap evinizin boya tadilatında <a href="{ESFERA_KAT}" target="_blank" rel="noopener">Esfera ürünlerini</a> kullanarak ilk adımı doğru atabilirsiniz.</p>
 
@@ -325,7 +328,7 @@ p["govde"] = bas(p) + f"""
     </div>
   </div>
 </section>
-""" + ilgili("blog/ahsap-ev-ureticileri-neden-esfera.html", "blog/boyada-soyulma-yapismama.html", "blog/zimpara-sorunlari.html") + cta("Teknik destek", "Ahşap evinizin tadilatını birlikte planlayalım")
+""" + ilgili("blog/ahsap-ev-dis-cephe-boyama.html", "blog/dis-mekan-ahsap-bakimi-yenileme.html", "blog/dis-mekan-ahsap-boya-soyulmasi.html") + cta("Teknik destek", "Ahşap evinizin tadilatını birlikte planlayalım")
 POSTS.append(p)
 
 # 7) Valresa Duygu Çarkı — tasarım ekibinin aracı, sitenin görünümüyle yazının içinde.
@@ -393,13 +396,13 @@ p = dict(yol="blog/cnc-kose-kapatma-astar.html", etiket="Ürün Teknolojisi",
          ozet="CNC kanal kenarları ve profil geçişleri ilk astarda neden kapanmaz, ikinci astar turu nasıl ortadan kalkar?",
          desc="CNC işlemeli MDF'de köşe kapatma sorunu: freze, MDF'nin düşük yoğunluklu göbeğini açar ve astar oraya çeker. Yüksek katı maddeli, tiksotropik astarlarla köşelere ikinci astar turuna gerek kalmaz.",
          tarih_iso="2026-11-06", tarih="6 Kasım 2026",
-         hero="/img/blog/cnc-kose-kapatma-astar.jpg", hero_wh=(1400, 722),
-         hero_alt="MDF kesiti şeması: düz yüzeyde astar filmi tam kalınlıkta kalır, frezelenen kanalda göbek astarı emer ve film incelir",
-         og="/img/blog/cnc-kose-kapatma-astar-og.jpg")
+         hero="/img/blog/cnc-kose-kapatma-astar.jpg?v=2", hero_wh=(1400, 722),
+         hero_alt="Beyaz astarlı CNC işlemeli MDF dolap kapağı; düz yüzey düzgün, frezelenen profilde astar incelmiş ve MDF göbeği seçiliyor",
+         og="/img/blog/cnc-kose-kapatma-astar-og.jpg?v=2")
 p["govde"] = bas(p) + f"""
 <section class="about-section" style="border-top:none; padding-top:12px;">
   <div class="section-inner">
-    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Şematik kesit: düz yüzeyde sıkışmış kabuk astarı emmez, film tam kalınlıkta kalır. Frezelenen bölgede gözenekli göbek açığa çıkar ve astarı içine çeker; yüzeyde kalan film incelir.</figcaption></figure>
+    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Freze, MDF'nin gözenekli göbeğini açar; düz yüzeyde tam kalan astar profilde incelir.</figcaption></figure>
     <div class="post-body" style="margin-top:40px;">
       <p>CNC işlemeli kapaklar ve dekoratif MDF paneller mobilya tasarımında giderek daha fazla tercih ediliyor. Derin kanallar, ince çizgiler ve farklı profiller tasarıma değer katıyor — ama boyama sürecinde bu detayların tamamında aynı yüzey kalitesini tutturmak ayrı bir iş hâline geliyor. Köşelerin ve kenarların astarla yeterince kapanmaması, üretimde ek işlem gerektiren sorunların başında geliyor.</p>
 
@@ -411,6 +414,7 @@ p["govde"] = bas(p) + f"""
       <p>Sorunun kaynağı genellikle astarın kalitesi değil, MDF'nin kendi yapısıdır. MDF preslenirken yüzeyde <strong>yoğunluğu yüksek, sıkışmış bir kabuk</strong> oluşur; levhanın göbeği ise bu kabuğa göre <strong>daha düşük yoğunluklu ve daha gözeneklidir</strong>.</p>
       <p>Düz yüzeyde astar bu kapalı kabuğun üstünde durur ve olduğu gibi film oluşturur. Freze bıçağı bir kanal ya da profil açtığında ise kabuk kesilir ve <strong>gözenekli göbek açığa çıkar</strong>. Bu yüzey, düz alana göre belirgin biçimde daha emicidir: uygulanan astarın bir bölümü yüzeyde film oluşturmak yerine malzemenin içine çeker. Aynı tabancadan, aynı turda, aynı gramajla çıkan astar düz alanda yeterliyken kanal kenarında yetersiz kalır.</p>
       <p>Yani köşenin açık kalması bir uygulama hatası değil, iki farklı emiciliğe sahip yüzeyin aynı anda boyanmasının doğal sonucudur.</p>
+      <figure class="post-ek"><img src="/img/blog/cnc-kose-kapatma-astar-sema.jpg" alt="MDF kesiti şeması: düz yüzeyde astar filmi tam kalınlıkta kalır, frezelenen kanalda göbek astarı emer ve film incelir" width="1400" height="722" loading="lazy"><figcaption class="post-figcap">Şematik kesit: düz yüzeyde sıkışmış kabuk astarı emmez, film tam kalınlıkta kalır. Frezelenen bölgede gözenekli göbek açığa çıkar ve astarı içine çeker; yüzeyde kalan film incelir.</figcaption></figure>
 
       <h2 class="post-h2">Daha fazla astar atmak neden çözüm değil?</h2>
       <p>Akla gelen ilk çözüm, köşeleri kapatmak için tüm yüzeye daha fazla astar yüklemektir. Ancak fazla astar <strong>kanallarda birikir ve CNC deseninin belirginliğini azaltır</strong>. Tasarıma değer katması için açılan ince çizgiler yumuşar, derin kanalların keskinliği kaybolur.</p>
@@ -586,13 +590,13 @@ p = dict(yol="blog/yanma-geciktirici-ahsap-boya-vernik.html", etiket="Yangın G�
          ozet="İç mekân ahşabında alevin yayılmasını geciktiren akrilik esaslı sistem: ne yapar, neyi vaat etmez, hangi ürünleri kapsar?",
          desc="Valresa Yanma Geciktirici Sistem: iç mekân ahşap yüzeyler için akrilik esaslı dolgu, astar, vernik ve boya. Yangının ilerleme hızını azaltır, damlama yapmaz, kimyasal salınımı düşüktür.",
          tarih_iso="2026-11-01", tarih="1 Kasım 2026",
-         hero="/img/blog/yanma-geciktirici-ahsap-boya-vernik.jpg", hero_wh=(1400, 722),
-         hero_alt="Valresa yanma geciktirici ahşap boya ve vernik sistemi",
-         og="/img/blog/yanma-geciktirici-ahsap-boya-vernik-og.jpg")
+         hero="/img/blog/yanma-geciktirici-ahsap-boya-vernik.jpg?v=2", hero_wh=(1400, 722),
+         hero_alt="Test kabininde dikey asılı verniklenmiş meşe numuneye açılı brülörle küçük alev uygulanıyor",
+         og="/img/blog/yanma-geciktirici-ahsap-boya-vernik-og.jpg?v=2")
 p["govde"] = bas(p) + f"""
 <section class="about-section" style="border-top:none; padding-top:12px;">
   <div class="section-inner">
-    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Valresa Yanma Geciktirici Sistem — iç mekân ahşap yüzeyler için akrilik esaslı ürün grubu.</figcaption></figure>
+    <figure class="post-hero"><img src="{p['hero']}" alt="{p['hero_alt']}" width="1400" height="722" fetchpriority="high"><figcaption class="post-figcap">Yanma davranışı, kontrollü alev uygulanan test kabinlerinde ölçülür.</figcaption></figure>
     <div class="post-body" style="margin-top:40px;">
       <h2 class="post-h2">Yanma geciktirici kaplama ne yapar?</h2>
       <p>Ahşap yanıcı bir malzemedir ve hiçbir kaplama bunu değiştirmez. Yanma geciktirici bir sistemin işi, ahşabı yanmaz hâle getirmek değil, <strong>alevin yüzeyde yayılma hızını düşürmektir</strong>. Bir yangında en kritik şey ilk dakikalardır; bu dakikalar tahliye için kazanılan zamandır. Yanma geciktirici kaplamanın sağladığı asıl fayda budur.</p>
