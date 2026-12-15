@@ -1,5 +1,1400 @@
 [
  {
+  "yol": "blog/cerceveli-kapakta-birlesim-catlagi.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Çerçeveli kapakta birleşim yerinde kılcal çatlak neden olur?",
+  "ozet": "Çerçeveli kapakta kılcal çatlak çoğunlukla düz yüzeyde değil, köşe birleşiminde, CNC kanalında ve cam çıtası çevresinde çıkar.",
+  "hero": "/img/blog/cerceveli-kapakta-birlesim-catlagi.jpg",
+  "hero_alt": "Beyaz lake çerçeveli kapağın köşe birleşiminde ince kılcal çatlak",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/cerceveli-kapakta-birlesim-catlagi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/zimpara-izi-gunler-sonra-cikiyor.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Zımpara izleri ve gözenekler boyadan günler sonra neden ortaya çıkar?",
+  "ozet": "Boyanın ilk günü pürüzsüz görünen yüzeyde birkaç gün sonra zımpara izleri ve gözenekler belirebilir.",
+  "hero": "/img/blog/zimpara-izi-gunler-sonra-cikiyor.jpg",
+  "hero_alt": "Yan ışıkta antrasit ipek mat kapakta ince dairesel zımpara izleri",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/zimpara-izi-gunler-sonra-cikiyor-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/parlak-lakede-pasta-cila-polisaj.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Parlak lakede pasta-cila (polisaj) nasıl yapılır?",
+  "ozet": "Parlak lakede ayna gibi bir yüzey, çoğu zaman tabancadan değil pasta-cila (polisaj) işleminden çıkar.",
+  "hero": "/img/blog/parlak-lakede-pasta-cila-polisaj.jpg",
+  "hero_alt": "Parlak siyah lake kapakta keçeli polisaj makinesiyle pasta işlemi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/parlak-lakede-pasta-cila-polisaj-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/boyali-parca-paketleme-ambalaj-izi.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Boyalı parça ne zaman paketlenir? Streç ve koli izi neden olur?",
+  "ozet": "Boyalı parça boyahanede sorunsuz görünür, ama müşteriye ulaştığında yüzeyinde streç, köpük ya da koli izi olabilir.",
+  "hero": "/img/blog/boyali-parca-paketleme-ambalaj-izi.jpg",
+  "hero_alt": "Mat beyaz kapakta streç filmin bıraktığı ince buruşuk iz",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boyali-parca-paketleme-ambalaj-izi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/kapak-boyama-sirasi-kenar-birikmesi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Kapak boyarken önce kenar mı, yüz mü? Kenarda birikme nasıl önlenir?",
+  "ozet": "Kapak boyamada en çok sorulan sorulardan biri, önce kenarın mı yoksa yüzün mü atılacağıdır.",
+  "hero": "/img/blog/kapak-boyama-sirasi-kenar-birikmesi.jpg",
+  "hero_alt": "Boya kabininde beyaz MDF kapağın kenarına açılı tabanca atımı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/kapak-boyama-sirasi-kenar-birikmesi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/kompresor-havasi-su-yag-boya.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Kompresör havasındaki su ve yağ boyayı nasıl bozar?",
+  "ozet": "Tabancaya giden hava temiz değilse, ürün ve uygulama doğru olsa bile yüzeyde açma, kabarcık ya da beyazlama görülebilir.",
+  "hero": "/img/blog/kompresor-havasi-su-yag-boya.jpg",
+  "hero_alt": "Boya tabancası önündeki hava filtresinin şeffaf haznesinde biriken su",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/kompresor-havasi-su-yag-boya-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/kurutma-odasi-sicaklik-nem.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Boya kurutma odası kaç derece, yüzde kaç nem olmalı?",
+  "ozet": "Kurutma odasının sıcaklığı ve nemi, boyanın ne kadar sürede ve ne kadar sağlıklı kuruduğunu büyük ölçüde etkiler.",
+  "hero": "/img/blog/kurutma-odasi-sicaklik-nem.jpg",
+  "hero_alt": "Kurutma odasının duvarında sıcaklık ve nem ölçer, önünde boyalı kapak rafı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/kurutma-odasi-sicaklik-nem-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/boyali-yuzey-isik-altinda-kontrol.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Boyalı yüzey hangi ışıkta kontrol edilir, kusur nasıl yakalanır?",
+  "ozet": "Aynı boyalı kapak, atölyenin sarı ışığında sorunsuz, gün ışığında kusurlu görünebilir.",
+  "hero": "/img/blog/boyali-yuzey-isik-altinda-kontrol.jpg",
+  "hero_alt": "Beyaz lake kapak yüzeyine yandan düşen ışıkta görünen portakallanma",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boyali-yuzey-isik-altinda-kontrol-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/solvent-bazli-uzerine-su-bazli-vernik.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Solvent bazlı boya ya da renklendiricinin üstüne su bazlı vernik atılır mı?",
+  "ozet": "Solvent bazlı bir zeminin üstüne su bazlı vernik atmak birçok sistemde mümkündür; belirleyici olan zeminin tam kuruması, yüzeyin hazırlanması ve iki katın birbirine tutunmasıdır.",
+  "hero": "/img/blog/solvent-bazli-uzerine-su-bazli-vernik.jpg",
+  "hero_alt": "Ceviz renklendirilmiş kayın plakada çapraz kesim testi yapılan vernik katı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/solvent-bazli-uzerine-su-bazli-vernik-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/vernik-plastik-gorunum-dogal-dokunus.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Vernikli yüzey neden plastik gibi görünür? Doğal görünüm nasıl elde edilir?",
+  "ozet": "Vernikli ahşabın plastik gibi görünmesi çoğu zaman ürünün değil sistemin sonucudur: kalın film, yüksek parlaklık ve tamamen kapatılmış gözenek.",
+  "hero": "/img/blog/vernik-plastik-gorunum-dogal-dokunus.jpg",
+  "hero_alt": "Yan ışıkta açık gözenekli mat vernikli meşe masa yüzeyi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/vernik-plastik-gorunum-dogal-dokunus-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/iki-renkli-mobilya-uygulama-sirasi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "İki renkli mobilya: vernikli ahşap ve boyalı yüzey hangi sırayla uygulanır?",
+  "ozet": "Vernikli ahşap ile boyalı yüzeyin aynı mobilyada buluştuğu işlerde sorun çoğu zaman sıradan ve bant zamanlamasından çıkar.",
+  "hero": "/img/blog/iki-renkli-mobilya-uygulama-sirasi.jpg",
+  "hero_alt": "Ceviz vernikli tabla ile beyaz boyalı gövde arasındaki maskeleme bandı çizgisi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/iki-renkli-mobilya-uygulama-sirasi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/ham-sunta-boyanir-mi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Ham sunta (yonga levha) boyanır mı?",
+  "ozet": "Ham sunta boyanabilir; ancak yüzeyi ve kenarı MDF gibi değildir ve aynı sonucu vermez.",
+  "hero": "/img/blog/ham-sunta-boyanir-mi.jpg",
+  "hero_alt": "Kesilmiş ham sunta kenarında açık yongalar ve astar fırçası",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ham-sunta-boyanir-mi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/pvc-abs-kenar-bandi-boyanir-mi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "PVC ve ABS kenar bandı boyanır mı?",
+  "ozet": "PVC ve ABS kenar bandı boyanabilir; ancak plastik bir yüzey olduğu için yapışma, temizlik ve zımparaya ve seçilen ürüne bağlıdır.",
+  "hero": "/img/blog/pvc-abs-kenar-bandi-boyanir-mi.jpg",
+  "hero_alt": "Beyaz kapak kenarındaki PVC kenar bandına ince zımpara yapılması",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/pvc-abs-kenar-bandi-boyanir-mi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/membran-folyo-kapak-boyanir-mi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Membran (folyo) kaplı mutfak kapağı boyanır mı?",
+  "ozet": "Membran kapak, folyo yüzeyi sağlam olduğu sürece uygun hazırlık ve doğru ürünle boyanabilir; folyo kalkmışsa önce sorunun kaynağı çözülür.",
+  "hero": "/img/blog/membran-folyo-kapak-boyanir-mi.jpg",
+  "hero_alt": "Fırın yanındaki membran mutfak kapağının kenarında kabarmış folyo",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/membran-folyo-kapak-boyanir-mi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/cam-yuzeye-boya-tutunmasi.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Cam kapakta ve arkası boyalı camda boya nasıl tutunur?",
+  "ozet": "Cam, boyanın tutunması en zor yüzeylerden biridir: emmez, pürüzü yoktur ve en küçük yağ izi yapışmayı bozar.",
+  "hero": "/img/blog/cam-yuzeye-boya-tutunmasi.jpg",
+  "hero_alt": "Arkası siyah boyalı cam panelde neşterle atılmış çapraz kesim çizikleri",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/cam-yuzeye-boya-tutunmasi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/metal-mobilya-ayagi-nasil-boyanir.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Metal mobilya ayağı ve çerçevesi nasıl boyanır?",
+  "ozet": "Metal mobilya ayağı ve çerçevesi, ahşap mobilyanın boya hattında sık boyanan ama farklı kural isteyen bir zemindir.",
+  "hero": "/img/blog/metal-mobilya-ayagi-nasil-boyanir.jpg",
+  "hero_alt": "Masa ayağı olarak kullanılan sac profillere gri metal astar uygulanması",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/metal-mobilya-ayagi-nasil-boyanir-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/camda-recine-sizmasi.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Çamda reçine boyanın ve verniğin üstüne neden sızar?",
+  "ozet": "Çam boyandıktan sonra budakların üstünde yapışkan damlalar ya da sarı lekeler belirmesi, ahşabın içindeki reçinenin yüzeye çıkmasıdır.",
+  "hero": "/img/blog/camda-recine-sizmasi.jpg",
+  "hero_alt": "Beyaz boyalı çam lambride budak üstünde sarı reçine damlası",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/camda-recine-sizmasi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/acik-mesede-dogal-gorunum-vernik.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Açık meşede verniksiz gibi doğal görünüm nasıl korunur?",
+  "ozet": "Açık meşe vernik atıldıktan sonra çoğu zaman koyulaşır, sarıya çeker ve ham halindeki görüntüsünü kaybeder.",
+  "hero": "/img/blog/acik-mesede-dogal-gorunum-vernik.jpg",
+  "hero_alt": "Yan ışıkta açık rengi ve damarı görünen mat vernikli meşe konsol",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/acik-mesede-dogal-gorunum-vernik-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/thermowood-boyanir-mi.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Thermowood boyanır mı, verniklenir mi?",
+  "ozet": "Thermowood boyanır ve verniklenir; ancak her ürün bu ahşapla uyumlu değildir.",
+  "hero": "/img/blog/thermowood-boyanir-mi.jpg",
+  "hero_alt": "Thermowood cephe kaplamasında güneş alan tahtalarda açılmış gri ton",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/thermowood-boyanir-mi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/emprenyeli-cam-ne-zaman-boyanir.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Emprenyeli (yeşil) çam ne zaman boyanır?",
+  "ozet": "Emprenyeli çamın boyanma zamanını takvim değil, ahşabın nemi belirler.",
+  "hero": "/img/blog/emprenyeli-cam-ne-zaman-boyanir.jpg",
+  "hero_alt": "Yeşil emprenyeli çam çit tahtasında boncuklanan su damlası",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/emprenyeli-cam-ne-zaman-boyanir-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/eski-deck-yeni-kati-emmiyor.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Eski kaplamalı deck yeni katı neden emmiyor, ne zaman sökülür?",
+  "ozet": "Eski kaplamalı bir deckte yeni kat ahşaba girmiyorsa, çoğu zaman yüzeyde hâlâ eski bir katman vardır.",
+  "hero": "/img/blog/eski-deck-yeni-kati-emmiyor.jpg",
+  "hero_alt": "Eski yağlı ahşap deck tahtasında emilmeden parlayan yeni koruyucu katı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/eski-deck-yeni-kati-emmiyor-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/dis-mekan-su-bazli-mi-solvent-bazli-mi.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Dış mekânda su bazlı mı, solvent bazlı mı koruyucu daha uzun dayanır?",
+  "ozet": "Dış mekânda bir koruyucunun ömrünü, su ya da solvent bazlı olmasından çok filmin esnekliği, UV koruması ve uygulamanın doğruluğu belirler.",
+  "hero": "/img/blog/dis-mekan-su-bazli-mi-solvent-bazli-mi.jpg",
+  "hero_alt": "Güneş alan ahşap pencere pervazında kılcal çatlamış sert vernik filmi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/dis-mekan-su-bazli-mi-solvent-bazli-mi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/dis-mekan-seffaf-mi-pigmentli-mi.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Dış mekânda şeffaf mı, renkli mi koruyucu? Renk tonu ömrü nasıl değiştirir?",
+  "ozet": "Dış mekânda şeffaf koruyucu ahşabın doğal görünümünü gösterir, ama güneşi ahşaba en çok geçiren seçenektir.",
+  "hero": "/img/blog/dis-mekan-seffaf-mi-pigmentli-mi.jpg",
+  "hero_alt": "Güneş gören bahçe paravanında ceviz tonlu koruyucuyla bitirilmiş tahtalar",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/dis-mekan-seffaf-mi-pigmentli-mi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/ahsap-pencere-koseden-bozulma.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Ahşap pencerede boya neden önce köşeden ve cam çıtasından bozulur?",
+  "ozet": "Ahşap pencerede bozulma nadiren düz yüzeyin ortasından başlar; önce köşede, alt kayıtta ve cam çıtasında görülür.",
+  "hero": "/img/blog/ahsap-pencere-koseden-bozulma.jpg",
+  "hero_alt": "Ahşap pencere alt köşesinde cam çıtası birleşiminde kalkmış boya",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-pencere-koseden-bozulma-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/ahsap-evde-boyadan-sonra-catlak.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Masif ahşap evde boyadan sonra neden yeni çatlak açılır?",
+  "ozet": "Masif ahşap evde boyadan sonra açılan çatlakların çoğu boyadan değil, ahşabın kurumaya devam etmesinden gelir.",
+  "hero": "/img/blog/ahsap-evde-boyadan-sonra-catlak.jpg",
+  "hero_alt": "Vernikli masif kütük duvarda lif boyunca açılmış uzun kuruma çatlağı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-evde-boyadan-sonra-catlak-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/eski-boyali-cit-pergola-yenileme.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Eski boyalı çit ve pergola: üstüne mi boyanır, zımpara mı, sökücü mü?",
+  "ozet": "Eski boyalı bir çit ya da pergolada doğru yöntemi, mevcut katın durumu belirler: sağlam kat üstüne yenilenir, kabaran kat kazınıp zımparalanır.",
+  "hero": "/img/blog/eski-boyali-cit-pergola-yenileme.jpg",
+  "hero_alt": "Eski boyalı bahçe çitinde kazıyıcıyla alınan kabarmış boya pulları",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/eski-boyali-cit-pergola-yenileme-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/parke-yag-mi-vernik-mi.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Parkede yağ mı, vernik mi? Parke hangisiyle bitirilmiş, nasıl anlaşılır?",
+  "ozet": "Parkede yağ ahşaba işler ve çoğunlukla belirgin bir film bırakmaz; vernik ise yüzeyde koruyucu bir film oluşturur.",
+  "hero": "/img/blog/parke-yag-mi-vernik-mi.jpg",
+  "hero_alt": "Meşe parke üzerinde boncuklanan su damlası ve yakın çekim yüzey dokusu",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/parke-yag-mi-vernik-mi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/parke-zimparasiz-yenileme.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Ev parkesi zımparasız yenilenir mi?",
+  "ozet": "Vernik filmi delinmemiş bir parke, tam sistre yapılmadan, temizlik, hafif matlaştırma ve ara kat vernikle yenilenebilir.",
+  "hero": "/img/blog/parke-zimparasiz-yenileme.jpg",
+  "hero_alt": "Matlaşmış vernikli meşe parke koridorunda ışıkta görünen aşınma yolu",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/parke-zimparasiz-yenileme-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/evcil-hayvan-parke-cizilme.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Köpek ve kedi tırnağına karşı parkede neye bakılır?",
+  "ozet": "Evcil hayvanlı evde parkedeki izlerin bir kısmı çizik, bir kısmı ise mat yüzeydeki sürtünme parlamasıdır.",
+  "hero": "/img/blog/evcil-hayvan-parke-cizilme.jpg",
+  "hero_alt": "Mat vernikli meşe parkede köpek tırnağının bıraktığı ince çizikler",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/evcil-hayvan-parke-cizilme-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/parke-rengi-degistirme.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Parkenin rengi değiştirilebilir mi?",
+  "ozet": "Parkenin rengi değiştirilebilir, ama bunun yolu çoğu zaman ham ahşaba inmekten geçer.",
+  "hero": "/img/blog/parke-rengi-degistirme.jpg",
+  "hero_alt": "Sistrelenmiş meşe parke üzerinde yan yana sürülmüş üç renk deneme alanı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/parke-rengi-degistirme-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/eski-vernik-nasil-sokulur.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Eski vernik nasıl sökülür: zımpara mı, boya sökücü mü?",
+  "ozet": "Eski vernik her zaman sökülmez; sökülmesi gerekiyorsa da zımpara ile boya sökücü farklı işlerde öne çıkar.",
+  "hero": "/img/blog/eski-vernik-nasil-sokulur.jpg",
+  "hero_alt": "Profilli ahşap çekmece önünde spatulayla kazınan kabarmış eski vernik",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/eski-vernik-nasil-sokulur-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/boyamadan-once-mobilya-temizligi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Boyamadan önce mobilya nasıl temizlenir? Yağ, silikonlu cila ve el izi",
+  "ozet": "Boyanın tutunması ve düz yayılması, altındaki yüzeyin temizliğine bağlıdır.",
+  "hero": "/img/blog/boyamadan-once-mobilya-temizligi.jpg",
+  "hero_alt": "Yeni boyanmış ahşap kapakta küçük krater şeklinde silikon açma noktaları",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boyamadan-once-mobilya-temizligi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/mutfak-dolabi-yenileme-yol-haritasi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Mutfak dolabı nasıl yenilenir? Kapak tipine göre yol haritası",
+  "ozet": "Mutfak dolabını yenilemenin yolu, kapağın neyden yapıldığına göre değişir.",
+  "hero": "/img/blog/mutfak-dolabi-yenileme-yol-haritasi.jpg",
+  "hero_alt": "Tezgâh üzerinde sökülmüş, menteşe yerleri işaretli beyaz mutfak kapakları",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/mutfak-dolabi-yenileme-yol-haritasi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/koyu-mobilyayi-acik-renge-boyama.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Koyu ceviz ya da siyah mobilya açık renge nasıl boyanır?",
+  "ozet": "Koyu bir zemini açık bir renge çevirmek, aynı tonda yenilemekten daha fazla hazırlık ister.",
+  "hero": "/img/blog/koyu-mobilyayi-acik-renge-boyama.jpg",
+  "hero_alt": "Koyu ceviz komodine beyaz astarın ilk katı uygulanıyor",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/koyu-mobilyayi-acik-renge-boyama-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/sararmis-lambri-beyaza-boyama.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Sararmış vernikli lambri ve ahşap tavan beyaza nasıl boyanır?",
+  "ozet": "Vernikli çam lambri yıllar içinde sararır ve beyaza çevrilmek istendiğinde budaklar yeni katın altından geri gelebilir.",
+  "hero": "/img/blog/sararmis-lambri-beyaza-boyama.jpg",
+  "hero_alt": "Beyaz boyanmış çam lambri tavanda budak üzerinde sarı leke",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/sararmis-lambri-beyaza-boyama-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/boyali-mobilyaya-vernik-gerekir-mi.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Boyalı mobilyanın üstüne vernik atmak gerekir mi?",
+  "ozet": "Boyalı mobilyanın üzerine vernik atmak, boyanın türüne göre gerekli, gereksiz ya da zararlı olabilir.",
+  "hero": "/img/blog/boyali-mobilyaya-vernik-gerekir-mi.jpg",
+  "hero_alt": "Şeffaf saten vernikle bitirilmiş koyu yeşil boyalı dolap",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boyali-mobilyaya-vernik-gerekir-mi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/firca-rulo-sprey-iz-birakmadan.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Fırça izi kalmadan nasıl boyanır: fırça, rulo ya da sprey?",
+  "ozet": "Fırça izi, boyanın yayılıp düzleşmesini tamamlamadan kurumasından doğar.",
+  "hero": "/img/blog/firca-rulo-sprey-iz-birakmadan.jpg",
+  "hero_alt": "Masif ahşap tabla üzerinde yoğun kıllı fırçayla lif yönünde vernik sürülüyor",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/firca-rulo-sprey-iz-birakmadan-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/boyali-mobilya-ne-zaman-kullanilir.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Boyalı mobilya ne zaman kullanılır? Kuruma ile tam sertleşme farkı",
+  "ozet": "Boyalı bir yüzeyin elle dokunulduğunda kuru olması, kullanıma hazır olduğu anlamına gelmez.",
+  "hero": "/img/blog/boyali-mobilya-ne-zaman-kullanilir.jpg",
+  "hero_alt": "Yeni boyanmış beyaz ahşap tabure",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boyali-mobilya-ne-zaman-kullanilir-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/eski-vernikli-masa-yapisiyor.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Yıllar önce verniklenmiş masa neden yapış yapış olur?",
+  "ozet": "Yıllarca sorunsuz kullanılan bir masa, bir yaz günü yapış yapış olmaya başlayabilir.",
+  "hero": "/img/blog/eski-vernikli-masa-yapisiyor.jpg",
+  "hero_alt": "Eski vernikli ahşap masa tablasında bardak tabanından kalmış halka izi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/eski-vernikli-masa-yapisiyor-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/masif-masa-catlak-doldurma.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Masif masadaki çatlak ve yarık nasıl doldurulur?",
+  "ozet": "Masif ahşap masada açılan çatlak, doldurulmadan önce neden açıldığına bakılarak değerlendirilir.",
+  "hero": "/img/blog/masif-masa-catlak-doldurma.jpg",
+  "hero_alt": "Masif meşe masa tablasının ucunda lif yönünde açılmış yarık",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/masif-masa-catlak-doldurma-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/banyo-dolabi-boya-kabarmasi.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Banyo dolabında boya neden alttan ve lavabo kenarından kabarır?",
+  "ozet": "Banyo dolabında boya kabarması, çoğu zaman yüzeyden değil, boyanmadan kalmış bir kenardan başlar.",
+  "hero": "/img/blog/banyo-dolabi-boya-kabarmasi.jpg",
+  "hero_alt": "Banyo dolabı kapağının alt kenarında şişmiş MDF ve kabarmış boya",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/banyo-dolabi-boya-kabarmasi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/dezenfektan-alkol-vernik-beyazlama.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Kafe ve restoran masasında dezenfektan verniği neden beyazlatır?",
+  "ozet": "Alkollü dezenfektan ve kolonya, bazı vernikli yüzeylerde kısa sürede beyaz lekeler bırakır.",
+  "hero": "/img/blog/dezenfektan-alkol-vernik-beyazlama.jpg",
+  "hero_alt": "Kafe masasının mat vernikli yüzeyinde dezenfektan bezinden kalmış beyaz iz",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/dezenfektan-alkol-vernik-beyazlama-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/yemek-masasi-sert-yag-mi-vernik-mi.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Yemek masasında sert yağ mı, poliüretan vernik mi?",
+  "ozet": "Sert yağ ahşabın içine işler, poliüretan vernik ise yüzeyde bir film oluşturur; bu fark masanın görünümünü, dayanımını ve bakımını belirler.",
+  "hero": "/img/blog/yemek-masasi-sert-yag-mi-vernik-mi.jpg",
+  "hero_alt": "Yağlı masif meşe yemek masasında su damlaları ve bez",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/yemek-masasi-sert-yag-mi-vernik-mi-og.jpg",
+  "tarih": "15 Aralık 2026",
+  "tarih_iso": "2026-12-15"
+ },
+ {
+  "yol": "blog/boya-sorununda-ilk-kontrol.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Boya sorunu çıktığında ilk kontrol edilen 10 şey",
+  "ozet": "Boyalı yüzeyde bir sorun çıktığında ilk akla gelen genellikle ürünün kendisidir.",
+  "hero": "/img/blog/boya-sorununda-ilk-kontrol.jpg",
+  "hero_alt": "Pencere yansımasına tutulan beyaz lake kapakta toz taneleri",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boya-sorununda-ilk-kontrol-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/selulozik-mi-poliuretan-mi.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Selülozik mi, poliüretan mı? Mobilyada hangisi ne zaman seçilir?",
+  "ozet": "Mobilya boyasında en sık sorulan karşılaştırma budur: selülozik mi, poliüretan mı?",
+  "hero": "/img/blog/selulozik-mi-poliuretan-mi.jpg",
+  "hero_alt": "Biri saten, biri parlak iki beyaz lake numune",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/selulozik-mi-poliuretan-mi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/akrilik-vernik-mi-poliuretan-vernik-mi.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Akrilik vernik mi, poliüretan vernik mi?",
+  "ozet": "İki bileşenli verniklerde iki büyük aile var: poliüretan ve akrilik.",
+  "hero": "/img/blog/akrilik-vernik-mi-poliuretan-vernik-mi.jpg",
+  "hero_alt": "Şeffaf vernikli açık renk meşe dolap köşesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/akrilik-vernik-mi-poliuretan-vernik-mi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/lake-nedir.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Lake nedir? Lake, akrilik kapak ve boyalı yüzey arasındaki fark",
+  "ozet": "Mutfak dolabı, kapı ya da gardırop seçerken en sık duyulan kelimelerden biri lakedir.",
+  "hero": "/img/blog/lake-nedir.jpg",
+  "hero_alt": "Lake MDF, akrilik ve boyalı ahşap üç beyaz kapak numunesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/lake-nedir-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/mat-ipek-mat-parlak-gloss-nedir.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Mat, ipek mat, parlak: gloss değeri ne anlama gelir?",
+  "ozet": "Bir boyanın ya da verniğin mat mı parlak mı olduğu göze göre değişen bir yorum gibi görünür.",
+  "hero": "/img/blog/mat-ipek-mat-parlak-gloss-nedir.jpg",
+  "hero_alt": "Aynı renkte dört kapakta matlıktan parlaklığa pencere yansıması",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/mat-ipek-mat-parlak-gloss-nedir-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/self-sealer-vernik-nedir.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Self-sealer vernik nedir, hangi işte kullanılır?",
+  "ozet": "Self-sealer, kendi dolgusunu kendisi yapan vernik demektir.",
+  "hero": "/img/blog/self-sealer-vernik-nedir.jpg",
+  "hero_alt": "Masif meşe sandalye üzerinde mat, doğal görünümlü vernik",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/self-sealer-vernik-nedir-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/katlar-arasi-bekleme-suresi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Katlar arası bekleme: astar ile son kat arasında ne kadar beklenir?",
+  "ozet": "Katlar arasında ne kadar beklenmesi gerektiği, sahada en çok sorulan ve en çok atlanan konulardan biridir.",
+  "hero": "/img/blog/katlar-arasi-bekleme-suresi.jpg",
+  "hero_alt": "Kurutma rafında bekleyen astarlı MDF kapak",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/katlar-arasi-bekleme-suresi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/boya-kac-gram-atilir-film-kalinligi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Kaç gram atılır? Yaş film kalınlığı nasıl ölçülür?",
+  "ozet": "Bir yüzeyde sorun çıktığında teknik servisin sorduğu ilk sorulardan biri, metrekareye ne kadar ürün atıldığıdır.",
+  "hero": "/img/blog/boya-kac-gram-atilir-film-kalinligi.jpg",
+  "hero_alt": "Yaş film tarağıyla boyalı panelde kalınlık ölçümü",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boya-kac-gram-atilir-film-kalinligi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/zimpara-numarasi-rehberi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Zımpara numarası rehberi: astar, dolgu ve son kat arasında kaçlık zımpara?",
+  "ozet": "Zımpara numarası, boyanın kendisi kadar sonucu etkiler.",
+  "hero": "/img/blog/zimpara-numarasi-rehberi.jpg",
+  "hero_alt": "Astarlı MDF'de yan yana kaba ve ince zımpara izleri",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/zimpara-numarasi-rehberi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/lake-kapi-boya-sistemi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Lake kapı üretimi: ham MDF'den bitmiş kapıya boya sistemi",
+  "ozet": "Kapı, mobilya boyasının en zorlu işlerinden biridir: büyük yüzey, CNC işlemeli desenler, kesim kenarları ve kısa sürede istiflenip sevk edilmesi gereken yüksek adetler.",
+  "hero": "/img/blog/lake-kapi-boya-sistemi.jpg",
+  "hero_alt": "Boya hattında askıdaki CNC desenli beyaz lake kapaklar",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/lake-kapi-boya-sistemi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/mutfak-dolabi-kapagi-boya-dayanimi.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Mutfak dolabı kapağında boya suya, lekeye ve çizilmeye ne kadar dayanır?",
+  "ozet": "Mutfak dolabı kapağı, evde en çok el değen ve en çok kirlenen mobilya yüzeyidir: su sıçrar, kahve damlar, deterjanla silinir.",
+  "hero": "/img/blog/mutfak-dolabi-kapagi-boya-dayanimi.jpg",
+  "hero_alt": "Mutfak dolabı kapağı üzerinde test için bırakılmış kahve ve şarap damlaları",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/mutfak-dolabi-kapagi-boya-dayanimi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/melamin-mdf-lam-boyanir-mi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Melamin kaplı yüzey (MDF lam, sunta lam) boyanır mı?",
+  "ozet": "Melamin kaplı MDF ve sunta, hazır ve temiz bir yüzey sunduğu için mobilyada çok kullanılır.",
+  "hero": "/img/blog/melamin-mdf-lam-boyanir-mi.jpg",
+  "hero_alt": "Melamin kaplı MDF panelin yüzeyi zımpara ile matlaştırılıyor",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/melamin-mdf-lam-boyanir-mi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/boyali-kapilar-istifte-yapisiyor.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Boyalı kapılar istifte neden birbirine yapışır?",
+  "ozet": "Boyanan kapılar birkaç gün bekletilir, sonra üst üste konur; sevkiyat günü istif açıldığında yüzeyler birbirine yapışmış ya da iz almıştır.",
+  "hero": "/img/blog/boyali-kapilar-istifte-yapisiyor.jpg",
+  "hero_alt": "Yüz yüze istiflenmiş iki lake kapak ayrılırken temas yerinde kalan mat iz",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boyali-kapilar-istifte-yapisiyor-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/renk-makinesi-boyada-tanecik-kopuk.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Renk makinesinde hazırlanan boyada tanecik ve köpük neden olur?",
+  "ozet": "Renk makinesi, istenen rengi dakikalar içinde hazırlar.",
+  "hero": "/img/blog/renk-makinesi-boyada-tanecik-kopuk.jpg",
+  "hero_alt": "Renk makinesinde hazırlanan boyanın süzgeçten geçirilmesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/renk-makinesi-boyada-tanecik-kopuk-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/boya-maliyeti-metrekare-hesabi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Boyanın gerçek maliyeti: kilo fiyatı değil, bitmiş metrekare",
+  "ozet": "Boya alırken ilk bakılan rakam kilo fiyatıdır.",
+  "hero": "/img/blog/boya-maliyeti-metrekare-hesabi.jpg",
+  "hero_alt": "Yeni boyanmış beyaz test panelinde kesintisiz yaş film",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boya-maliyeti-metrekare-hesabi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/mat-yuzeyde-tirnak-izi-parlama.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Mat yüzeyde tırnak izi neden parlar?",
+  "ozet": "Mat bir masaya ya da kapağa tırnakla dokunulduğunda yüzeyde parlak bir çizgi kalabilir.",
+  "hero": "/img/blog/mat-yuzeyde-tirnak-izi-parlama.jpg",
+  "hero_alt": "Mat koyu yüzeyde tırnak sürtünmesiyle oluşmuş parlak iz",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/mat-yuzeyde-tirnak-izi-parlama-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/boyahanede-koku-goz-yakmasi.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Boyahanede koku ve göz yakması: sebep boya mı, tiner mi?",
+  "ozet": "Solvent bazlı boyanın bir kokusu vardır ve ustalar bu kokuyu iyi tanır.",
+  "hero": "/img/blog/boyahanede-koku-goz-yakmasi.jpg",
+  "hero_alt": "Filtre duvarında boya tozu birikmiş, çalışan bir boya kabini",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boyahanede-koku-goz-yakmasi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/dolgu-vernik-nedir-kac-kat.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Dolgu vernik nedir, kaç kat atılır?",
+  "ozet": "Dolgu vernik, şeffaf bir son katın altında ahşabın gözeneklerini kapatan ve yüzeyi düzleştiren kattır.",
+  "hero": "/img/blog/dolgu-vernik-nedir-kac-kat.jpg",
+  "hero_alt": "Ceviz kaplama üzerinde dolgu vernik katları zımparalanıyor",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/dolgu-vernik-nedir-kac-kat-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/astar-dolgu-son-kat-uyumu.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "Astar, dolgu ve son kat birbirine uymazsa ne olur?",
+  "ozet": "Bir boyalı yüzey tek bir üründen değil, üst üste binen katlardan oluşur.",
+  "hero": "/img/blog/astar-dolgu-son-kat-uyumu.jpg",
+  "hero_alt": "Kareli kesim testinde son katı kalkmış lake panel",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/astar-dolgu-son-kat-uyumu-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/ahsap-mdf-nemi-boyaya-etkisi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Ahşap ve MDF nemi boyayı nasıl etkiler?",
+  "ozet": "Boyayı ne kadar iyi seçerseniz seçin, altındaki ahşap ya da MDF nemliyse sonuç değişir.",
+  "hero": "/img/blog/ahsap-mdf-nemi-boyaya-etkisi.jpg",
+  "hero_alt": "Masif ahşap panel üzerinde nem ölçer ile ölçüm",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-mdf-nemi-boyaya-etkisi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/kaplamada-acik-kapali-gozenek.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Ahşap kaplamada açık gözenek mi, kapalı gözenek mi?",
+  "ozet": "Ceviz ya da meşe kaplamalı bir mobilyada iki farklı görünüm elde edilebilir: ahşabın gözeneklerinin hissedildiği doğal bir yüzey ya da gözeneklerin tamamen kapatıldığı cam gibi düz bir yüzey.",
+  "hero": "/img/blog/kaplamada-acik-kapali-gozenek.jpg",
+  "hero_alt": "Yan yana açık gözenekli ve kapalı gözenekli ceviz kaplama paneller",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/kaplamada-acik-kapali-gozenek-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/mdf-kenari-kabarma.html",
+  "etiket": "Yüzey Sorunları",
+  "baslik": "MDF kenarı neden kabarır, nasıl kapatılır?",
+  "ozet": "MDF'nin yüzeyi düz ve sıkıdır, ama kesilmiş kenarı gevşek ve emicidir.",
+  "hero": "/img/blog/mdf-kenari-kabarma.jpg",
+  "hero_alt": "Biri kabarmış, biri düzgün kapatılmış iki lake MDF kenarı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/mdf-kenari-kabarma-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/tik-yagi-kurumuyor-yapiskan.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Tik yağı neden kurumaz, yüzey neden yapışkan kalır?",
+  "ozet": "Tik yağı ahşabın içine işleyerek korur; vernik gibi yüzeyde kalın bir film kurmaz.",
+  "hero": "/img/blog/tik-yagi-kurumuyor-yapiskan.jpg",
+  "hero_alt": "Tik yağı sürülmüş ahşap yüzeyden fazla yağın bezle silinmesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/tik-yagi-kurumuyor-yapiskan-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/havuz-kenari-ahsap-kaplama.html",
+  "etiket": "Dış Mekân Ahşap",
+  "baslik": "Havuz kenarında ahşap kaplama neden atar?",
+  "ozet": "Havuz kenarı ahşap yüzeyler; güneş, su ve havuz suyundaki kimyasallarla aynı anda karşılaşır.",
+  "hero": "/img/blog/havuz-kenari-ahsap-kaplama.jpg",
+  "hero_alt": "Havuz kenarında ahşap deck ve sıçrayan su",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/havuz-kenari-ahsap-kaplama-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/polyester-dolgu-pu-dolgu-farki.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Polyester dolgu ile P.Ü. dolgu arasındaki fark ne?",
+  "ozet": "Parlak ve derin bir yüzey için kalın, düz bir zemin gerekir.",
+  "hero": "/img/blog/polyester-dolgu-pu-dolgu-farki.jpg",
+  "hero_alt": "Ceviz masa üstündeki kalın şeffaf dolgunun uzun takozla zımparalanması",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/polyester-dolgu-pu-dolgu-farki-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/mobilya-boya-sistemleri-tablo.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Mobilya boya çeşitleri: altı sistem tek tabloda",
+  "ozet": "Mobilya boyasında altı büyük sistem var: selülozik, poliüretan, akrilik, polyester, UV ve su bazlı.",
+  "hero": "/img/blog/mobilya-boya-sistemleri-tablo.jpg",
+  "hero_alt": "Altı farklı yüzeyle bitirilmiş meşe numuneler",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/mobilya-boya-sistemleri-tablo-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/mobilyada-boya-mi-vernik-mi.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Mobilyada boya mı, vernik mi?",
+  "ozet": "Mobilyanın ahşabı görünsün mü, görünmesin mi?",
+  "hero": "/img/blog/mobilyada-boya-mi-vernik-mi.jpg",
+  "hero_alt": "Aynı meşe panel üzerinde şeffaf vernik, renkli vernik ve opak boya bölgeleri",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/mobilyada-boya-mi-vernik-mi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/tds-teknik-foy-nasil-okunur.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "TDS (teknik bilgi föyü) ve sistem reçetesi nasıl okunur?",
+  "ozet": "Her ürünün bir teknik bilgi föyü (TDS) vardır, ama çoğu atölyede bu belge okunmadan rafta durur.",
+  "hero": "/img/blog/tds-teknik-foy-nasil-okunur.jpg",
+  "hero_alt": "Bantla ayrılmış bölgelerde MDF, astar ve son kat",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/tds-teknik-foy-nasil-okunur-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/boyahane-duzeni-aspirator-filtre.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Boyahane düzeni: aspiratör, filtre, kompresör ve toz",
+  "ozet": "Aynı boya, iki farklı atölyede iki farklı sonuç verebilir.",
+  "hero": "/img/blog/boyahane-duzeni-aspirator-filtre.jpg",
+  "hero_alt": "Arka duvarında filtreli aspiratör bulunan düzenli bir boya kabini",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boyahane-duzeni-aspirator-filtre-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/otomatik-hat-karisim-kullanim-suresi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Otomatik boya hatlarında karışımın kullanım süresi neden kısalır?",
+  "ozet": "Elle boyamada bir karışım birkaç saat içinde biter.",
+  "hero": "/img/blog/otomatik-hat-karisim-kullanim-suresi.jpg",
+  "hero_alt": "Otomatik boya hattının yanında basınçlı boya kazanı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/otomatik-hat-karisim-kullanim-suresi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/temizlik-tineri-ucuz-tiner.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Temizlik tineri inceltmede kullanılır mı? Ucuz tinerin bedeli",
+  "ozet": "Atölyede iki tür tiner vardır: tabancayı temizleyen ve boyayı incelten.",
+  "hero": "/img/blog/temizlik-tineri-ucuz-tiner.jpg",
+  "hero_alt": "Tabanca kabının temizlik tepsisinde tinerle yıkanması",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/temizlik-tineri-ucuz-tiner-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/daldirma-ile-boyama.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Daldırma ile boyama: seri parçada nelere dikkat edilir?",
+  "ozet": "Torna ayakları, sandalye çıtaları ve küçük parçalar tabancayla tek tek boyanınca çok zaman alır.",
+  "hero": "/img/blog/daldirma-ile-boyama.jpg",
+  "hero_alt": "Torna sandalye ayaklarının vernik havuzundan çıkarılıp askıda süzülmesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/daldirma-ile-boyama-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/elektrostatik-boyada-iletkenlik.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Elektrostatik boyamada boyanın iletkenliği neden ölçülür?",
+  "ozet": "Elektrostatik boyamada boya zerreleri elektrikle yüklenir ve parçaya çekilir.",
+  "hero": "/img/blog/elektrostatik-boyada-iletkenlik.jpg",
+  "hero_alt": "Elektrostatik boyanmış metal sandalye borusunda kesintisiz kaplama",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/elektrostatik-boyada-iletkenlik-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/uv-renkli-zemin-pu-uzerine-uv.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "UV hattında renklendirilmiş zemin ve P.Ü. üzerine UV son kat",
+  "ozet": "UV sistemler hatta hız kazandırır, ama her zemin UV için aynı değildir.",
+  "hero": "/img/blog/uv-renkli-zemin-pu-uzerine-uv.jpg",
+  "hero_alt": "UV kürleme tünelinden makaralar üstünde çıkan saten panel",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/uv-renkli-zemin-pu-uzerine-uv-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/yat-ic-mekan-ahsap-vernik.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "Yat iç mekânında ahşap: mat yüzey, sararma ve nem",
+  "ozet": "Yat iç mekânı, mobilya boyasının en zorlu ortamlarından biridir: dar alanlar, nem, cam kenarından giren güneş ve yüksek beklenti.",
+  "hero": "/img/blog/yat-ic-mekan-ahsap-vernik.jpg",
+  "hero_alt": "Yat lombozunun altında mat vernikli açık renk meşe dolap",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/yat-ic-mekan-ahsap-vernik-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/sandalye-masa-seri-uretim-boya.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Sandalye ve masa seri üretiminde boya sistemi nasıl kurulur?",
+  "ozet": "Sandalye ve masa üretimi binlerce parçayla çalışır: torna ayaklar, oyuklu sırtlıklar, geniş tablalar.",
+  "hero": "/img/blog/sandalye-masa-seri-uretim-boya.jpg",
+  "hero_alt": "Seri üretimde vernik hattında asılı masif sandalyeler",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/sandalye-masa-seri-uretim-boya-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/proje-islerinde-renk-surekliligi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Otel ve proje işlerinde renk ve kalite sürekliliği nasıl korunur?",
+  "ozet": "Bir otel projesinde yüzlerce kapı ve mobilya, aylar boyunca, çoğu zaman farklı partilerle üretilir.",
+  "hero": "/img/blog/proje-islerinde-renk-surekliligi.jpg",
+  "hero_alt": "Onaylı numune plakası ile yeni üretilen mobilya kapağının kıyaslanması",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/proje-islerinde-renk-surekliligi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/ral-ncs-kartela-farki.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "RAL, NCS ve diğer kartelalar: hangisi ne için kullanılır?",
+  "ozet": "Mobilya rengi seçerken en çok duyulan iki kısaltma RAL ve NCS'tir.",
+  "hero": "/img/blog/ral-ncs-kartela-farki.jpg",
+  "hero_alt": "Renk numuneleri ve boyalı kapak numunesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ral-ncs-kartela-farki-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/spektrofotometre-delta-e.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Renk farkı sayıyla nasıl ölçülür? Spektrofotometre ve ΔE",
+  "ozet": "İki numunenin rengi aynı mı?",
+  "hero": "/img/blog/spektrofotometre-delta-e.jpg",
+  "hero_alt": "Spektrofotometre ile boyalı panel üzerinde renk ölçümü",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/spektrofotometre-delta-e-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/ozel-renk-bayi-kontrol.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Renk makinesinde özel renk: bayide neler kontrol edilmeli?",
+  "ozet": "Renk makinesi, bayiyi küçük bir renk laboratuvarına dönüştürür.",
+  "hero": "/img/blog/ozel-renk-bayi-kontrol.jpg",
+  "hero_alt": "Bayide lamba altında kontrol edilen mavi-gri renk numunesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ozel-renk-bayi-kontrol-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/ic-mekan-ahsap-renklendirici-bayc.html",
+  "etiket": "İç Mekân Ahşap",
+  "baslik": "İç mekân ahşap renklendirici (bayc) nasıl uygulanır?",
+  "ozet": "Ahşap renklendirici (bayc), ahşabın damarını kapatmadan rengini değiştirir.",
+  "hero": "/img/blog/ic-mekan-ahsap-renklendirici-bayc.jpg",
+  "hero_alt": "Kayın ve meşe numune üzerinde aynı ceviz renklendiricinin farklı tonları",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ic-mekan-ahsap-renklendirici-bayc-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/metalize-sedef-altin-efekt.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Metalize, sedef ve altın efektli mobilya yüzeyleri",
+  "ozet": "Metalize boya, sedef boya ve altın efektli yüzeyler mobilyaya ışıkla değişen, hareketli bir görünüm verir.",
+  "hero": "/img/blog/metalize-sedef-altin-efekt.jpg",
+  "hero_alt": "Altın metalize ve sedef efektli mobilya kapakları ışık altında",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/metalize-sedef-altin-efekt-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/soft-touch-dokulu-yuzey.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Soft touch, ipeksi dokunuş ve dokulu yüzeyler",
+  "ozet": "Bir mobilya yüzeyi yalnız görülmez, dokunulur da.",
+  "hero": "/img/blog/soft-touch-dokulu-yuzey.jpg",
+  "hero_alt": "Soft touch dokunuşlu mat antrasit mobilya kapağına dokunan el",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/soft-touch-dokulu-yuzey-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/lake-mobilya-temizligi.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Lake ve boyalı mobilya nasıl temizlenir?",
+  "ozet": "İyi boyanmış bir mobilyanın ömrünü, kullanıldığı evde nasıl temizlendiği de belirler.",
+  "hero": "/img/blog/lake-mobilya-temizligi.jpg",
+  "hero_alt": "Beyaz lake mutfak dolabının mikrofiber bezle silinmesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/lake-mobilya-temizligi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/eski-vernikli-mobilya-yeniden-boyama.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Eski vernikli ya da cilalı mobilya yeniden boyanır mı?",
+  "ozet": "Eski mobilya boyama, bir dolap ya da masaya ikinci bir hayat vermenin en kolay yollarından biri gibi görünür.",
+  "hero": "/img/blog/eski-vernikli-mobilya-yeniden-boyama.jpg",
+  "hero_alt": "Eski vernikli ahşap dolap kapağı zımparalanıyor",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/eski-vernikli-mobilya-yeniden-boyama-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/atolye-aliskanliklari-hatalar.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Boyacının sık yaptığı 8 alışkanlık hatası",
+  "ozet": "Atölyede bazı alışkanlıklar yıllar içinde yerleşir ve doğru kabul edilir.",
+  "hero": "/img/blog/atolye-aliskanliklari-hatalar.jpg",
+  "hero_alt": "Kabı yarım bırakılmış, ağzında boya kurumuş tabanca",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/atolye-aliskanliklari-hatalar-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/arge-boya-testleri.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Ar-Ge'de boya nasıl test edilir? Sertlik, çizilme, leke, sararma",
+  "ozet": "Bir boyanın 'dayanıklı' olduğu söylendiğinde bu ne anlama gelir?",
+  "hero": "/img/blog/arge-boya-testleri.jpg",
+  "hero_alt": "Kalem sertlik test cihazının lake panelde bıraktığı izler",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/arge-boya-testleri-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/soguk-sicak-dongu-testi.html",
+  "etiket": "Ürün Teknolojisi",
+  "baslik": "Soğuk–sıcak döngüsü testi: boya taşımada neden çatlar?",
+  "ozet": "Bir mobilya atölyeden çıktıktan sonra soğuk bir depoda, sıcak bir kamyonda ya da başka bir iklimde bekleyebilir.",
+  "hero": "/img/blog/soguk-sicak-dongu-testi.jpg",
+  "hero_alt": "Soğuk-sıcak döngüsünden sonra kılcal çatlamış vernikli panel ve sağlam eşi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/soguk-sicak-dongu-testi-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/sikayet-bildirirken-gerekenler.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Boya sorunu bildirirken hangi bilgiler gerekir?",
+  "ozet": "Bir sorun çıktığında hızlı çözümün anahtarı, ilk bildirimde verilen bilgidir.",
+  "hero": "/img/blog/sikayet-bildirirken-gerekenler.jpg",
+  "hero_alt": "Lake kapaktaki iğne deliklerinin yanında ölçü cetveli",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/sikayet-bildirirken-gerekenler-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
+  "yol": "blog/boya-terimleri-sozlugu.html",
+  "etiket": "Uygulama Rehberi",
+  "baslik": "Mobilya boyası terimleri sözlüğü",
+  "ozet": "Boya dünyasının kendine has bir dili var: viskozite, pot life, gloss, tiksotropi, retarder.",
+  "hero": "/img/blog/boya-terimleri-sozlugu.jpg",
+  "hero_alt": "Atölye tezgâhında tabanca, zımpara takozu ve lake numune",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/boya-terimleri-sozlugu-og.jpg",
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
+ },
+ {
   "yol": "blog/su-bazli-vernik-nedir.html",
   "etiket": "Su Bazlı Rehber",
   "baslik": "Su bazlı vernik ve boya nedir, solvent bazlıdan farkı ne?",

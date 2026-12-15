@@ -1,8 +1,10 @@
-"""Pazarlamanın hazırladığı Esfera blog paketini sitenin güncel kalıbına uyarlar (2026-12-08).
+"""Pazarlamanın hazırladığı blog paketlerini sitenin güncel kalıbına uyarlar.
 
 Kullanım (site kökünden):
-    python3 tools/esfera_paket_al.py "<açılmış paket klasörü>/Esfera Blog Paketi"
+    python3 tools/blog_paket_al.py "<açılmış paket klasörü>" <YYYY-AA-GG> [beklenen yazı sayısı]
     python3 tools/blog_uret.py
+
+Alınan paketler: Esfera Blog Paketi (2026-12-08, 21 yazı), Blog Ek 1 Yükleme Paketi (2026-12-11, 50 yazı), Blog Ek 2 Yükleme Paketi (2026-12-15, 43 yazı; şablonla geldi).
 
 Paketteki sayfalar eski bir kalıpla geldi (Google Fonts, eski base.css sürümü, çerez çubuğu sonda,
 eski menü/alt bilgi). Bu araç her yazıdan yalnız İÇERİĞİ alır: <title>…ld+json bloğu, <style> bloğu
@@ -19,13 +21,18 @@ import glob, html, json, os, re, shutil, sys
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KALIP = os.path.join(KOK, "blog", "ahsap-kulube-boyama.html")   # üreticinin çıktısı: güncel kabuk
-TARIH_ISO, TARIH = "2026-12-08", "8 Aralık 2026"
+AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos",
+         "Eylül", "Ekim", "Kasım", "Aralık"]
 KAT = {"Sorun ve Çözüm": "Yüzey Sorunları"}
 BOLUM = '<section class="about-section" style="padding-top: 140px'
 
-if len(sys.argv) != 2:
+if len(sys.argv) not in (3, 4):
     sys.exit(__doc__)
 P = sys.argv[1]
+TARIH_ISO = sys.argv[2]
+_y, _a, _g = (int(x) for x in TARIH_ISO.split("-"))
+TARIH = f"{_g} {AYLAR[_a - 1]} {_y}"
+BEKLENEN = int(sys.argv[3]) if len(sys.argv) == 4 else None
 kabuk = open(KALIP, encoding="utf-8").read()
 
 
@@ -61,7 +68,7 @@ for m in re.finditer(r'<a class="post-card" href="/(blog/[^"]+)">(.*?)</a>\s*(?=
         "og": f"/img/blog/{ad}-og.jpg",
         "tarih": TARIH, "tarih_iso": TARIH_ISO,
     })
-assert len(kartlar) == 21, len(kartlar)
+assert kartlar and (BEKLENEN is None or len(kartlar) == BEKLENEN), len(kartlar)
 
 for k in kartlar:
     ad = os.path.basename(k["yol"])[:-5]
