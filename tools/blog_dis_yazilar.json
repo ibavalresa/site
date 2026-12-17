@@ -1,5 +1,125 @@
 [
  {
+  "yol": "blog/b-s1-d0-yangina-tepki-sinifi-nedir.html",
+  "etiket": "Yangın Güvenliği",
+  "baslik": "B-s1,d0 ne demek? Yangına tepki sınıfı nasıl okunur?",
+  "ozet": "Şartnamelerde sık görülen B-s1,d0 ifadesi üç ayrı ölçümü tek satırda toplar: malzemenin yangını ne kadar beslediğini, ne kadar duman çıkardığını ve yanan damla bırakıp bırakmadığını.",
+  "hero": "/img/blog/b-s1-d0-yangina-tepki-sinifi-nedir.jpg",
+  "hero_alt": "Lacivert duvarda dikey açık meşe çıta kaplama",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/b-s1-d0-yangina-tepki-sinifi-nedir-og.jpg",
+  "tarih": "17 Aralık 2026",
+  "tarih_iso": "2026-12-17"
+ },
+ {
+  "yol": "blog/yangina-tepki-yangin-dayanimi-farki.html",
+  "etiket": "Yangın Güvenliği",
+  "baslik": "Yangına tepki mi, yangın dayanımı mı? Vernik yangına kaç dakika dayanır?",
+  "ozet": "Yangınla ilgili belgelerde iki ayrı kavram sık karıştırılır: yangına tepki ve yangın dayanımı.",
+  "hero": "/img/blog/yangina-tepki-yangin-dayanimi-farki.jpg",
+  "hero_alt": "Meşe duvar kaplaması ve yanında ağır, sade gri kapı",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/yangina-tepki-yangin-dayanimi-farki-og.jpg",
+  "tarih": "17 Aralık 2026",
+  "tarih_iso": "2026-12-17"
+ },
+ {
+  "yol": "blog/yangin-sinifi-boya-degil-sistem.html",
+  "etiket": "Yangın Güvenliği",
+  "baslik": "Yangın sınıfı boyaya mı ait, sisteme mi? Plaka, astar, son kat ve gramaj",
+  "ozet": "Bir boya kutusunun üzerinde B-s1,d0 yazması, o boyanın her yüzeyde aynı sonucu vereceği anlamına gelmez.",
+  "hero": "/img/blog/yangin-sinifi-boya-degil-sistem.jpg",
+  "hero_alt": "Kenarı görünen beyaz boyalı MDF plaka numunesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/yangin-sinifi-boya-degil-sistem-og.jpg",
+  "tarih": "17 Aralık 2026",
+  "tarih_iso": "2026-12-17"
+ },
+ {
+  "yol": "blog/yanmaz-mdf-boyama-sinif-koruma.html",
+  "etiket": "Yangın Güvenliği",
+  "baslik": "Yanmaz MDF boyanırken yangın sınıfı nasıl korunur?",
+  "ozet": "Yanmaz MDF, yangına tepki sınıfı olan bir plakadır; ama üzerine atılan her boya o sınıfı korumaz.",
+  "hero": "/img/blog/yanmaz-mdf-boyama-sinif-koruma.jpg",
+  "hero_alt": "Kenarları boyanmış beyaz yanmaz MDF duvar paneli",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/yanmaz-mdf-boyama-sinif-koruma-og.jpg",
+  "tarih": "17 Aralık 2026",
+  "tarih_iso": "2026-12-17"
+ },
+ {
+  "yol": "blog/sbi-testi-nedir-en-13823.html",
+  "etiket": "Yangın Güvenliği",
+  "baslik": "SBI testi nedir? Yangına tepki testleri nasıl yapılır?",
+  "ozet": "Bir ahşap kaplamanın yangın sınıfı laboratuvarda iki testle belirlenir: küçük alev testi ve tek yanan nesne (SBI) testi.",
+  "hero": "/img/blog/sbi-testi-nedir-en-13823.jpg",
+  "hero_alt": "Laboratuvarda iki kanatlı köşe olarak kurulmuş ahşap test numunesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/sbi-testi-nedir-en-13823-og.jpg",
+  "tarih": "17 Aralık 2026",
+  "tarih_iso": "2026-12-17"
+ },
+ {
+  "yol": "blog/ahsap-tavan-duvar-kaplama-yangin-yonetmeligi.html",
+  "etiket": "Yangın Güvenliği",
+  "baslik": "Yönetmelik ahşap tavan ve duvar kaplamasında hangi yangın sınıfını istiyor?",
+  "ozet": "Türkiye'de bina içindeki kaplama malzemelerinin yangın sınıfı Binaların Yangından Korunması Hakkında Yönetmelik ile belirlenir.",
+  "hero": "/img/blog/ahsap-tavan-duvar-kaplama-yangin-yonetmeligi.jpg",
+  "hero_alt": "Lacivert duvarın üstünde açık renk ahşap çıtalı tavan",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/ahsap-tavan-duvar-kaplama-yangin-yonetmeligi-og.jpg",
+  "tarih": "17 Aralık 2026",
+  "tarih_iso": "2026-12-17"
+ },
+ {
+  "yol": "blog/yangin-sinifi-belge-kontrol-listesi.html",
+  "etiket": "Yangın Güvenliği",
+  "baslik": "Otel, okul, hastane işinde yangın sınıfı belgesi nasıl kontrol edilir?",
+  "ozet": "Bir ihale ya da proje dosyasında ahşap kaplama için yangın sınıfı istendiğinde, teklifle birlikte gelen belgenin gerçekten o işi kapsayıp kapsamadığı kontrol edilmelidir.",
+  "hero": "/img/blog/yangin-sinifi-belge-kontrol-listesi.jpg",
+  "hero_alt": "Kumpasla kalınlığı ölçülen kaplanmış ahşap plaka numunesi",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/yangin-sinifi-belge-kontrol-listesi-og.jpg",
+  "tarih": "17 Aralık 2026",
+  "tarih_iso": "2026-12-17"
+ },
+ {
+  "yol": "blog/yanma-geciktirici-vernik-gramaj.html",
+  "etiket": "Yangın Güvenliği",
+  "baslik": "Yanma geciktirici vernikte gramaj neden belge kadar önemlidir?",
+  "ozet": "Yanma geciktirici bir verniğin yangın sınıfı, laboratuvarda belirli bir miktarda uygulanmış katlarla ölçülür.",
+  "hero": "/img/blog/yanma-geciktirici-vernik-gramaj.jpg",
+  "hero_alt": "Yaş film tarağıyla vernikli meşe plaka üzerinde kalınlık ölçümü",
+  "hero_wh": [
+   1400,
+   722
+  ],
+  "og": "/img/blog/yanma-geciktirici-vernik-gramaj-og.jpg",
+  "tarih": "17 Aralık 2026",
+  "tarih_iso": "2026-12-17"
+ },
+ {
   "yol": "blog/cerceveli-kapakta-birlesim-catlagi.html",
   "etiket": "Yüzey Sorunları",
   "baslik": "Çerçeveli kapakta birleşim yerinde kılcal çatlak neden olur?",
@@ -11,8 +131,8 @@
    722
   ],
   "og": "/img/blog/cerceveli-kapakta-birlesim-catlagi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "16 Aralık 2026",
+  "tarih_iso": "2026-12-16"
  },
  {
   "yol": "blog/zimpara-izi-gunler-sonra-cikiyor.html",
@@ -26,8 +146,8 @@
    722
   ],
   "og": "/img/blog/zimpara-izi-gunler-sonra-cikiyor-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "16 Aralık 2026",
+  "tarih_iso": "2026-12-16"
  },
  {
   "yol": "blog/parlak-lakede-pasta-cila-polisaj.html",
@@ -86,8 +206,8 @@
    722
   ],
   "og": "/img/blog/kompresor-havasi-su-yag-boya-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "14 Aralık 2026",
+  "tarih_iso": "2026-12-14"
  },
  {
   "yol": "blog/kurutma-odasi-sicaklik-nem.html",
@@ -101,8 +221,8 @@
    722
   ],
   "og": "/img/blog/kurutma-odasi-sicaklik-nem-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "14 Aralık 2026",
+  "tarih_iso": "2026-12-14"
  },
  {
   "yol": "blog/boyali-yuzey-isik-altinda-kontrol.html",
@@ -116,8 +236,8 @@
    722
   ],
   "og": "/img/blog/boyali-yuzey-isik-altinda-kontrol-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "14 Aralık 2026",
+  "tarih_iso": "2026-12-14"
  },
  {
   "yol": "blog/solvent-bazli-uzerine-su-bazli-vernik.html",
@@ -131,8 +251,8 @@
    722
   ],
   "og": "/img/blog/solvent-bazli-uzerine-su-bazli-vernik-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
  },
  {
   "yol": "blog/vernik-plastik-gorunum-dogal-dokunus.html",
@@ -146,8 +266,8 @@
    722
   ],
   "og": "/img/blog/vernik-plastik-gorunum-dogal-dokunus-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "11 Aralık 2026",
+  "tarih_iso": "2026-12-11"
  },
  {
   "yol": "blog/iki-renkli-mobilya-uygulama-sirasi.html",
@@ -161,8 +281,8 @@
    722
   ],
   "og": "/img/blog/iki-renkli-mobilya-uygulama-sirasi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "10 Aralık 2026",
+  "tarih_iso": "2026-12-10"
  },
  {
   "yol": "blog/ham-sunta-boyanir-mi.html",
@@ -176,8 +296,8 @@
    722
   ],
   "og": "/img/blog/ham-sunta-boyanir-mi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "10 Aralık 2026",
+  "tarih_iso": "2026-12-10"
  },
  {
   "yol": "blog/pvc-abs-kenar-bandi-boyanir-mi.html",
@@ -191,8 +311,8 @@
    722
   ],
   "og": "/img/blog/pvc-abs-kenar-bandi-boyanir-mi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "10 Aralık 2026",
+  "tarih_iso": "2026-12-10"
  },
  {
   "yol": "blog/membran-folyo-kapak-boyanir-mi.html",
@@ -206,8 +326,8 @@
    722
   ],
   "og": "/img/blog/membran-folyo-kapak-boyanir-mi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "9 Aralık 2026",
+  "tarih_iso": "2026-12-09"
  },
  {
   "yol": "blog/cam-yuzeye-boya-tutunmasi.html",
@@ -221,8 +341,8 @@
    722
   ],
   "og": "/img/blog/cam-yuzeye-boya-tutunmasi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "9 Aralık 2026",
+  "tarih_iso": "2026-12-09"
  },
  {
   "yol": "blog/metal-mobilya-ayagi-nasil-boyanir.html",
@@ -236,8 +356,8 @@
    722
   ],
   "og": "/img/blog/metal-mobilya-ayagi-nasil-boyanir-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "9 Aralık 2026",
+  "tarih_iso": "2026-12-09"
  },
  {
   "yol": "blog/camda-recine-sizmasi.html",
@@ -251,8 +371,8 @@
    722
   ],
   "og": "/img/blog/camda-recine-sizmasi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
  },
  {
   "yol": "blog/acik-mesede-dogal-gorunum-vernik.html",
@@ -266,8 +386,8 @@
    722
   ],
   "og": "/img/blog/acik-mesede-dogal-gorunum-vernik-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
  },
  {
   "yol": "blog/thermowood-boyanir-mi.html",
@@ -281,8 +401,8 @@
    722
   ],
   "og": "/img/blog/thermowood-boyanir-mi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "8 Aralık 2026",
+  "tarih_iso": "2026-12-08"
  },
  {
   "yol": "blog/emprenyeli-cam-ne-zaman-boyanir.html",
@@ -296,8 +416,8 @@
    722
   ],
   "og": "/img/blog/emprenyeli-cam-ne-zaman-boyanir-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "7 Aralık 2026",
+  "tarih_iso": "2026-12-07"
  },
  {
   "yol": "blog/eski-deck-yeni-kati-emmiyor.html",
@@ -311,8 +431,8 @@
    722
   ],
   "og": "/img/blog/eski-deck-yeni-kati-emmiyor-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "7 Aralık 2026",
+  "tarih_iso": "2026-12-07"
  },
  {
   "yol": "blog/dis-mekan-su-bazli-mi-solvent-bazli-mi.html",
@@ -326,8 +446,8 @@
    722
   ],
   "og": "/img/blog/dis-mekan-su-bazli-mi-solvent-bazli-mi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "4 Aralık 2026",
+  "tarih_iso": "2026-12-04"
  },
  {
   "yol": "blog/dis-mekan-seffaf-mi-pigmentli-mi.html",
@@ -341,8 +461,8 @@
    722
   ],
   "og": "/img/blog/dis-mekan-seffaf-mi-pigmentli-mi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "4 Aralık 2026",
+  "tarih_iso": "2026-12-04"
  },
  {
   "yol": "blog/ahsap-pencere-koseden-bozulma.html",
@@ -356,8 +476,8 @@
    722
   ],
   "og": "/img/blog/ahsap-pencere-koseden-bozulma-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "4 Aralık 2026",
+  "tarih_iso": "2026-12-04"
  },
  {
   "yol": "blog/ahsap-evde-boyadan-sonra-catlak.html",
@@ -371,8 +491,8 @@
    722
   ],
   "og": "/img/blog/ahsap-evde-boyadan-sonra-catlak-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "3 Aralık 2026",
+  "tarih_iso": "2026-12-03"
  },
  {
   "yol": "blog/eski-boyali-cit-pergola-yenileme.html",
@@ -386,8 +506,8 @@
    722
   ],
   "og": "/img/blog/eski-boyali-cit-pergola-yenileme-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "3 Aralık 2026",
+  "tarih_iso": "2026-12-03"
  },
  {
   "yol": "blog/parke-yag-mi-vernik-mi.html",
@@ -401,8 +521,8 @@
    722
   ],
   "og": "/img/blog/parke-yag-mi-vernik-mi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "3 Aralık 2026",
+  "tarih_iso": "2026-12-03"
  },
  {
   "yol": "blog/parke-zimparasiz-yenileme.html",
@@ -416,8 +536,8 @@
    722
   ],
   "og": "/img/blog/parke-zimparasiz-yenileme-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "2 Aralık 2026",
+  "tarih_iso": "2026-12-02"
  },
  {
   "yol": "blog/evcil-hayvan-parke-cizilme.html",
@@ -431,8 +551,8 @@
    722
   ],
   "og": "/img/blog/evcil-hayvan-parke-cizilme-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "2 Aralık 2026",
+  "tarih_iso": "2026-12-02"
  },
  {
   "yol": "blog/parke-rengi-degistirme.html",
@@ -446,8 +566,8 @@
    722
   ],
   "og": "/img/blog/parke-rengi-degistirme-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "2 Aralık 2026",
+  "tarih_iso": "2026-12-02"
  },
  {
   "yol": "blog/eski-vernik-nasil-sokulur.html",
@@ -461,8 +581,8 @@
    722
   ],
   "og": "/img/blog/eski-vernik-nasil-sokulur-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "1 Aralık 2026",
+  "tarih_iso": "2026-12-01"
  },
  {
   "yol": "blog/boyamadan-once-mobilya-temizligi.html",
@@ -476,8 +596,8 @@
    722
   ],
   "og": "/img/blog/boyamadan-once-mobilya-temizligi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "1 Aralık 2026",
+  "tarih_iso": "2026-12-01"
  },
  {
   "yol": "blog/mutfak-dolabi-yenileme-yol-haritasi.html",
@@ -491,8 +611,8 @@
    722
   ],
   "og": "/img/blog/mutfak-dolabi-yenileme-yol-haritasi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "30 Kasım 2026",
+  "tarih_iso": "2026-11-30"
  },
  {
   "yol": "blog/koyu-mobilyayi-acik-renge-boyama.html",
@@ -506,8 +626,8 @@
    722
   ],
   "og": "/img/blog/koyu-mobilyayi-acik-renge-boyama-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "30 Kasım 2026",
+  "tarih_iso": "2026-11-30"
  },
  {
   "yol": "blog/sararmis-lambri-beyaza-boyama.html",
@@ -521,8 +641,8 @@
    722
   ],
   "og": "/img/blog/sararmis-lambri-beyaza-boyama-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "30 Kasım 2026",
+  "tarih_iso": "2026-11-30"
  },
  {
   "yol": "blog/boyali-mobilyaya-vernik-gerekir-mi.html",
@@ -536,8 +656,8 @@
    722
   ],
   "og": "/img/blog/boyali-mobilyaya-vernik-gerekir-mi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "27 Kasım 2026",
+  "tarih_iso": "2026-11-27"
  },
  {
   "yol": "blog/firca-rulo-sprey-iz-birakmadan.html",
@@ -551,8 +671,8 @@
    722
   ],
   "og": "/img/blog/firca-rulo-sprey-iz-birakmadan-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "27 Kasım 2026",
+  "tarih_iso": "2026-11-27"
  },
  {
   "yol": "blog/boyali-mobilya-ne-zaman-kullanilir.html",
@@ -566,8 +686,8 @@
    722
   ],
   "og": "/img/blog/boyali-mobilya-ne-zaman-kullanilir-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "27 Kasım 2026",
+  "tarih_iso": "2026-11-27"
  },
  {
   "yol": "blog/eski-vernikli-masa-yapisiyor.html",
@@ -581,8 +701,8 @@
    722
   ],
   "og": "/img/blog/eski-vernikli-masa-yapisiyor-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "26 Kasım 2026",
+  "tarih_iso": "2026-11-26"
  },
  {
   "yol": "blog/masif-masa-catlak-doldurma.html",
@@ -596,8 +716,8 @@
    722
   ],
   "og": "/img/blog/masif-masa-catlak-doldurma-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "26 Kasım 2026",
+  "tarih_iso": "2026-11-26"
  },
  {
   "yol": "blog/banyo-dolabi-boya-kabarmasi.html",
@@ -611,8 +731,8 @@
    722
   ],
   "og": "/img/blog/banyo-dolabi-boya-kabarmasi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "26 Kasım 2026",
+  "tarih_iso": "2026-11-26"
  },
  {
   "yol": "blog/dezenfektan-alkol-vernik-beyazlama.html",
@@ -626,8 +746,8 @@
    722
   ],
   "og": "/img/blog/dezenfektan-alkol-vernik-beyazlama-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "25 Kasım 2026",
+  "tarih_iso": "2026-11-25"
  },
  {
   "yol": "blog/yemek-masasi-sert-yag-mi-vernik-mi.html",
@@ -641,8 +761,8 @@
    722
   ],
   "og": "/img/blog/yemek-masasi-sert-yag-mi-vernik-mi-og.jpg",
-  "tarih": "15 Aralık 2026",
-  "tarih_iso": "2026-12-15"
+  "tarih": "25 Kasım 2026",
+  "tarih_iso": "2026-11-25"
  },
  {
   "yol": "blog/boya-sorununda-ilk-kontrol.html",
@@ -656,8 +776,8 @@
    722
   ],
   "og": "/img/blog/boya-sorununda-ilk-kontrol-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "24 Kasım 2026",
+  "tarih_iso": "2026-11-24"
  },
  {
   "yol": "blog/selulozik-mi-poliuretan-mi.html",
@@ -671,8 +791,8 @@
    722
   ],
   "og": "/img/blog/selulozik-mi-poliuretan-mi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "24 Kasım 2026",
+  "tarih_iso": "2026-11-24"
  },
  {
   "yol": "blog/akrilik-vernik-mi-poliuretan-vernik-mi.html",
@@ -686,8 +806,8 @@
    722
   ],
   "og": "/img/blog/akrilik-vernik-mi-poliuretan-vernik-mi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "24 Kasım 2026",
+  "tarih_iso": "2026-11-24"
  },
  {
   "yol": "blog/lake-nedir.html",
@@ -701,8 +821,8 @@
    722
   ],
   "og": "/img/blog/lake-nedir-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "23 Kasım 2026",
+  "tarih_iso": "2026-11-23"
  },
  {
   "yol": "blog/mat-ipek-mat-parlak-gloss-nedir.html",
@@ -716,8 +836,8 @@
    722
   ],
   "og": "/img/blog/mat-ipek-mat-parlak-gloss-nedir-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "23 Kasım 2026",
+  "tarih_iso": "2026-11-23"
  },
  {
   "yol": "blog/self-sealer-vernik-nedir.html",
@@ -731,8 +851,8 @@
    722
   ],
   "og": "/img/blog/self-sealer-vernik-nedir-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "23 Kasım 2026",
+  "tarih_iso": "2026-11-23"
  },
  {
   "yol": "blog/katlar-arasi-bekleme-suresi.html",
@@ -746,8 +866,8 @@
    722
   ],
   "og": "/img/blog/katlar-arasi-bekleme-suresi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "20 Kasım 2026",
+  "tarih_iso": "2026-11-20"
  },
  {
   "yol": "blog/boya-kac-gram-atilir-film-kalinligi.html",
@@ -761,8 +881,8 @@
    722
   ],
   "og": "/img/blog/boya-kac-gram-atilir-film-kalinligi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "20 Kasım 2026",
+  "tarih_iso": "2026-11-20"
  },
  {
   "yol": "blog/zimpara-numarasi-rehberi.html",
@@ -776,8 +896,8 @@
    722
   ],
   "og": "/img/blog/zimpara-numarasi-rehberi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "20 Kasım 2026",
+  "tarih_iso": "2026-11-20"
  },
  {
   "yol": "blog/lake-kapi-boya-sistemi.html",
@@ -791,8 +911,8 @@
    722
   ],
   "og": "/img/blog/lake-kapi-boya-sistemi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "19 Kasım 2026",
+  "tarih_iso": "2026-11-19"
  },
  {
   "yol": "blog/mutfak-dolabi-kapagi-boya-dayanimi.html",
@@ -806,8 +926,8 @@
    722
   ],
   "og": "/img/blog/mutfak-dolabi-kapagi-boya-dayanimi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "19 Kasım 2026",
+  "tarih_iso": "2026-11-19"
  },
  {
   "yol": "blog/melamin-mdf-lam-boyanir-mi.html",
@@ -821,8 +941,8 @@
    722
   ],
   "og": "/img/blog/melamin-mdf-lam-boyanir-mi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "18 Kasım 2026",
+  "tarih_iso": "2026-11-18"
  },
  {
   "yol": "blog/boyali-kapilar-istifte-yapisiyor.html",
@@ -836,8 +956,8 @@
    722
   ],
   "og": "/img/blog/boyali-kapilar-istifte-yapisiyor-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "18 Kasım 2026",
+  "tarih_iso": "2026-11-18"
  },
  {
   "yol": "blog/renk-makinesi-boyada-tanecik-kopuk.html",
@@ -851,8 +971,8 @@
    722
   ],
   "og": "/img/blog/renk-makinesi-boyada-tanecik-kopuk-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "18 Kasım 2026",
+  "tarih_iso": "2026-11-18"
  },
  {
   "yol": "blog/boya-maliyeti-metrekare-hesabi.html",
@@ -866,8 +986,8 @@
    722
   ],
   "og": "/img/blog/boya-maliyeti-metrekare-hesabi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "17 Kasım 2026",
+  "tarih_iso": "2026-11-17"
  },
  {
   "yol": "blog/mat-yuzeyde-tirnak-izi-parlama.html",
@@ -881,8 +1001,8 @@
    722
   ],
   "og": "/img/blog/mat-yuzeyde-tirnak-izi-parlama-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "17 Kasım 2026",
+  "tarih_iso": "2026-11-17"
  },
  {
   "yol": "blog/boyahanede-koku-goz-yakmasi.html",
@@ -896,8 +1016,8 @@
    722
   ],
   "og": "/img/blog/boyahanede-koku-goz-yakmasi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "17 Kasım 2026",
+  "tarih_iso": "2026-11-17"
  },
  {
   "yol": "blog/dolgu-vernik-nedir-kac-kat.html",
@@ -911,8 +1031,8 @@
    722
   ],
   "og": "/img/blog/dolgu-vernik-nedir-kac-kat-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "16 Kasım 2026",
+  "tarih_iso": "2026-11-16"
  },
  {
   "yol": "blog/astar-dolgu-son-kat-uyumu.html",
@@ -926,8 +1046,8 @@
    722
   ],
   "og": "/img/blog/astar-dolgu-son-kat-uyumu-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "16 Kasım 2026",
+  "tarih_iso": "2026-11-16"
  },
  {
   "yol": "blog/ahsap-mdf-nemi-boyaya-etkisi.html",
@@ -941,8 +1061,8 @@
    722
   ],
   "og": "/img/blog/ahsap-mdf-nemi-boyaya-etkisi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "16 Kasım 2026",
+  "tarih_iso": "2026-11-16"
  },
  {
   "yol": "blog/kaplamada-acik-kapali-gozenek.html",
@@ -956,8 +1076,8 @@
    722
   ],
   "og": "/img/blog/kaplamada-acik-kapali-gozenek-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "13 Kasım 2026",
+  "tarih_iso": "2026-11-13"
  },
  {
   "yol": "blog/mdf-kenari-kabarma.html",
@@ -971,8 +1091,8 @@
    722
   ],
   "og": "/img/blog/mdf-kenari-kabarma-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "13 Kasım 2026",
+  "tarih_iso": "2026-11-13"
  },
  {
   "yol": "blog/tik-yagi-kurumuyor-yapiskan.html",
@@ -986,8 +1106,8 @@
    722
   ],
   "og": "/img/blog/tik-yagi-kurumuyor-yapiskan-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "12 Kasım 2026",
+  "tarih_iso": "2026-11-12"
  },
  {
   "yol": "blog/havuz-kenari-ahsap-kaplama.html",
@@ -1001,8 +1121,8 @@
    722
   ],
   "og": "/img/blog/havuz-kenari-ahsap-kaplama-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "12 Kasım 2026",
+  "tarih_iso": "2026-11-12"
  },
  {
   "yol": "blog/polyester-dolgu-pu-dolgu-farki.html",
@@ -1016,8 +1136,8 @@
    722
   ],
   "og": "/img/blog/polyester-dolgu-pu-dolgu-farki-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "12 Kasım 2026",
+  "tarih_iso": "2026-11-12"
  },
  {
   "yol": "blog/mobilya-boya-sistemleri-tablo.html",
@@ -1031,8 +1151,8 @@
    722
   ],
   "og": "/img/blog/mobilya-boya-sistemleri-tablo-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "11 Kasım 2026",
+  "tarih_iso": "2026-11-11"
  },
  {
   "yol": "blog/mobilyada-boya-mi-vernik-mi.html",
@@ -1046,8 +1166,8 @@
    722
   ],
   "og": "/img/blog/mobilyada-boya-mi-vernik-mi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "11 Kasım 2026",
+  "tarih_iso": "2026-11-11"
  },
  {
   "yol": "blog/tds-teknik-foy-nasil-okunur.html",
@@ -1061,8 +1181,8 @@
    722
   ],
   "og": "/img/blog/tds-teknik-foy-nasil-okunur-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "11 Kasım 2026",
+  "tarih_iso": "2026-11-11"
  },
  {
   "yol": "blog/boyahane-duzeni-aspirator-filtre.html",
@@ -1076,8 +1196,8 @@
    722
   ],
   "og": "/img/blog/boyahane-duzeni-aspirator-filtre-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "10 Kasım 2026",
+  "tarih_iso": "2026-11-10"
  },
  {
   "yol": "blog/otomatik-hat-karisim-kullanim-suresi.html",
@@ -1091,8 +1211,8 @@
    722
   ],
   "og": "/img/blog/otomatik-hat-karisim-kullanim-suresi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "10 Kasım 2026",
+  "tarih_iso": "2026-11-10"
  },
  {
   "yol": "blog/temizlik-tineri-ucuz-tiner.html",
@@ -1106,8 +1226,8 @@
    722
   ],
   "og": "/img/blog/temizlik-tineri-ucuz-tiner-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "10 Kasım 2026",
+  "tarih_iso": "2026-11-10"
  },
  {
   "yol": "blog/daldirma-ile-boyama.html",
@@ -1121,8 +1241,8 @@
    722
   ],
   "og": "/img/blog/daldirma-ile-boyama-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "9 Kasım 2026",
+  "tarih_iso": "2026-11-09"
  },
  {
   "yol": "blog/elektrostatik-boyada-iletkenlik.html",
@@ -1136,8 +1256,8 @@
    722
   ],
   "og": "/img/blog/elektrostatik-boyada-iletkenlik-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "9 Kasım 2026",
+  "tarih_iso": "2026-11-09"
  },
  {
   "yol": "blog/uv-renkli-zemin-pu-uzerine-uv.html",
@@ -1151,8 +1271,8 @@
    722
   ],
   "og": "/img/blog/uv-renkli-zemin-pu-uzerine-uv-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "6 Kasım 2026",
+  "tarih_iso": "2026-11-06"
  },
  {
   "yol": "blog/yat-ic-mekan-ahsap-vernik.html",
@@ -1166,8 +1286,8 @@
    722
   ],
   "og": "/img/blog/yat-ic-mekan-ahsap-vernik-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "6 Kasım 2026",
+  "tarih_iso": "2026-11-06"
  },
  {
   "yol": "blog/sandalye-masa-seri-uretim-boya.html",
@@ -1181,8 +1301,8 @@
    722
   ],
   "og": "/img/blog/sandalye-masa-seri-uretim-boya-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "6 Kasım 2026",
+  "tarih_iso": "2026-11-06"
  },
  {
   "yol": "blog/proje-islerinde-renk-surekliligi.html",
@@ -1196,8 +1316,8 @@
    722
   ],
   "og": "/img/blog/proje-islerinde-renk-surekliligi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "5 Kasım 2026",
+  "tarih_iso": "2026-11-05"
  },
  {
   "yol": "blog/ral-ncs-kartela-farki.html",
@@ -1211,8 +1331,8 @@
    722
   ],
   "og": "/img/blog/ral-ncs-kartela-farki-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "5 Kasım 2026",
+  "tarih_iso": "2026-11-05"
  },
  {
   "yol": "blog/spektrofotometre-delta-e.html",
@@ -1226,8 +1346,8 @@
    722
   ],
   "og": "/img/blog/spektrofotometre-delta-e-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "5 Kasım 2026",
+  "tarih_iso": "2026-11-05"
  },
  {
   "yol": "blog/ozel-renk-bayi-kontrol.html",
@@ -1241,8 +1361,8 @@
    722
   ],
   "og": "/img/blog/ozel-renk-bayi-kontrol-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "4 Kasım 2026",
+  "tarih_iso": "2026-11-04"
  },
  {
   "yol": "blog/ic-mekan-ahsap-renklendirici-bayc.html",
@@ -1256,8 +1376,8 @@
    722
   ],
   "og": "/img/blog/ic-mekan-ahsap-renklendirici-bayc-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "4 Kasım 2026",
+  "tarih_iso": "2026-11-04"
  },
  {
   "yol": "blog/metalize-sedef-altin-efekt.html",
@@ -1271,8 +1391,8 @@
    722
   ],
   "og": "/img/blog/metalize-sedef-altin-efekt-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "4 Kasım 2026",
+  "tarih_iso": "2026-11-04"
  },
  {
   "yol": "blog/soft-touch-dokulu-yuzey.html",
@@ -1286,8 +1406,8 @@
    722
   ],
   "og": "/img/blog/soft-touch-dokulu-yuzey-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "3 Kasım 2026",
+  "tarih_iso": "2026-11-03"
  },
  {
   "yol": "blog/lake-mobilya-temizligi.html",
@@ -1301,8 +1421,8 @@
    722
   ],
   "og": "/img/blog/lake-mobilya-temizligi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "3 Kasım 2026",
+  "tarih_iso": "2026-11-03"
  },
  {
   "yol": "blog/eski-vernikli-mobilya-yeniden-boyama.html",
@@ -1316,8 +1436,8 @@
    722
   ],
   "og": "/img/blog/eski-vernikli-mobilya-yeniden-boyama-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "2 Kasım 2026",
+  "tarih_iso": "2026-11-02"
  },
  {
   "yol": "blog/atolye-aliskanliklari-hatalar.html",
@@ -1331,8 +1451,8 @@
    722
   ],
   "og": "/img/blog/atolye-aliskanliklari-hatalar-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "2 Kasım 2026",
+  "tarih_iso": "2026-11-02"
  },
  {
   "yol": "blog/arge-boya-testleri.html",
@@ -1346,8 +1466,8 @@
    722
   ],
   "og": "/img/blog/arge-boya-testleri-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "2 Kasım 2026",
+  "tarih_iso": "2026-11-02"
  },
  {
   "yol": "blog/soguk-sicak-dongu-testi.html",
@@ -1361,8 +1481,8 @@
    722
   ],
   "og": "/img/blog/soguk-sicak-dongu-testi-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "30 Ekim 2026",
+  "tarih_iso": "2026-10-30"
  },
  {
   "yol": "blog/sikayet-bildirirken-gerekenler.html",
@@ -1376,8 +1496,8 @@
    722
   ],
   "og": "/img/blog/sikayet-bildirirken-gerekenler-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "30 Ekim 2026",
+  "tarih_iso": "2026-10-30"
  },
  {
   "yol": "blog/boya-terimleri-sozlugu.html",
@@ -1391,8 +1511,8 @@
    722
   ],
   "og": "/img/blog/boya-terimleri-sozlugu-og.jpg",
-  "tarih": "11 Aralık 2026",
-  "tarih_iso": "2026-12-11"
+  "tarih": "30 Ekim 2026",
+  "tarih_iso": "2026-10-30"
  },
  {
   "yol": "blog/su-bazli-vernik-nedir.html",
@@ -1406,8 +1526,8 @@
    722
   ],
   "og": "/img/blog/su-bazli-vernik-nedir-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "29 Ekim 2026",
+  "tarih_iso": "2026-10-29"
  },
  {
   "yol": "blog/voc-nedir-dusuk-voc-boya.html",
@@ -1421,8 +1541,8 @@
    722
   ],
   "og": "/img/blog/voc-nedir-dusuk-voc-boya-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "29 Ekim 2026",
+  "tarih_iso": "2026-10-29"
  },
  {
   "yol": "blog/su-bazli-boya-kuruma-suresi.html",
@@ -1436,8 +1556,8 @@
    722
   ],
   "og": "/img/blog/su-bazli-boya-kuruma-suresi-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "29 Ekim 2026",
+  "tarih_iso": "2026-10-29"
  },
  {
   "yol": "blog/vernik-sarfiyati-hesaplama.html",
@@ -1451,8 +1571,8 @@
    722
   ],
   "og": "/img/blog/vernik-sarfiyati-hesaplama-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "28 Ekim 2026",
+  "tarih_iso": "2026-10-28"
  },
  {
   "yol": "blog/dis-mekan-ahsap-nasil-korunur.html",
@@ -1466,8 +1586,8 @@
    722
   ],
   "og": "/img/blog/dis-mekan-ahsap-nasil-korunur-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "28 Ekim 2026",
+  "tarih_iso": "2026-10-28"
  },
  {
   "yol": "blog/ahsap-emprenye-nedir.html",
@@ -1481,8 +1601,8 @@
    722
   ],
   "og": "/img/blog/ahsap-emprenye-nedir-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "27 Ekim 2026",
+  "tarih_iso": "2026-10-27"
  },
  {
   "yol": "blog/ahsap-gunesle-neden-grilesir.html",
@@ -1496,8 +1616,8 @@
    722
   ],
   "og": "/img/blog/ahsap-gunesle-neden-grilesir-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "27 Ekim 2026",
+  "tarih_iso": "2026-10-27"
  },
  {
   "yol": "blog/ahsapta-kuf-ve-mantar.html",
@@ -1511,8 +1631,8 @@
    722
   ],
   "og": "/img/blog/ahsapta-kuf-ve-mantar-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "27 Ekim 2026",
+  "tarih_iso": "2026-10-27"
  },
  {
   "yol": "blog/bahce-mobilyasi-pergola-cit-boyama.html",
@@ -1526,8 +1646,8 @@
    722
   ],
   "og": "/img/blog/bahce-mobilyasi-pergola-cit-boyama-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "26 Ekim 2026",
+  "tarih_iso": "2026-10-26"
  },
  {
   "yol": "blog/ahsap-ev-dis-cephe-boyama.html",
@@ -1541,8 +1661,8 @@
    722
   ],
   "og": "/img/blog/ahsap-ev-dis-cephe-boyama-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "26 Ekim 2026",
+  "tarih_iso": "2026-10-26"
  },
  {
   "yol": "blog/ahsap-kapi-pencere-vernik.html",
@@ -1556,8 +1676,8 @@
    722
   ],
   "og": "/img/blog/ahsap-kapi-pencere-vernik-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "26 Ekim 2026",
+  "tarih_iso": "2026-10-26"
  },
  {
   "yol": "blog/dis-mekan-ahsap-bakimi-yenileme.html",
@@ -1571,8 +1691,8 @@
    722
   ],
   "og": "/img/blog/dis-mekan-ahsap-bakimi-yenileme-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "23 Ekim 2026",
+  "tarih_iso": "2026-10-23"
  },
  {
   "yol": "blog/tik-yagi-mi-vernik-mi.html",
@@ -1586,8 +1706,8 @@
    722
   ],
   "og": "/img/blog/tik-yagi-mi-vernik-mi-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "23 Ekim 2026",
+  "tarih_iso": "2026-10-23"
  },
  {
   "yol": "blog/en-71-3-cocuk-mobilyasi-boyasi.html",
@@ -1601,8 +1721,8 @@
    722
   ],
   "og": "/img/blog/en-71-3-cocuk-mobilyasi-boyasi-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "23 Ekim 2026",
+  "tarih_iso": "2026-10-23"
  },
  {
   "yol": "blog/ahsap-masa-tezgah-merdiven-parke-vernik.html",
@@ -1616,8 +1736,8 @@
    722
   ],
   "og": "/img/blog/ahsap-masa-tezgah-merdiven-parke-vernik-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "22 Ekim 2026",
+  "tarih_iso": "2026-10-22"
  },
  {
   "yol": "blog/ahsap-mobilya-kapi-beyaz-boyama.html",
@@ -1631,8 +1751,8 @@
    722
   ],
   "og": "/img/blog/ahsap-mobilya-kapi-beyaz-boyama-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "22 Ekim 2026",
+  "tarih_iso": "2026-10-22"
  },
  {
   "yol": "blog/su-bazli-vernik-uygulama-hatalari.html",
@@ -1646,8 +1766,8 @@
    722
   ],
   "og": "/img/blog/su-bazli-vernik-uygulama-hatalari-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "21 Ekim 2026",
+  "tarih_iso": "2026-10-21"
  },
  {
   "yol": "blog/su-bazli-vernik-puruzlu-lif-kabarmasi.html",
@@ -1661,8 +1781,8 @@
    722
   ],
   "og": "/img/blog/su-bazli-vernik-puruzlu-lif-kabarmasi-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "21 Ekim 2026",
+  "tarih_iso": "2026-10-21"
  },
  {
   "yol": "blog/dis-mekan-ahsap-boya-soyulmasi.html",
@@ -1676,8 +1796,8 @@
    722
   ],
   "og": "/img/blog/dis-mekan-ahsap-boya-soyulmasi-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "21 Ekim 2026",
+  "tarih_iso": "2026-10-21"
  },
  {
   "yol": "blog/ahsap-renklendiricide-renk-farki.html",
@@ -1691,8 +1811,8 @@
    722
   ],
   "og": "/img/blog/ahsap-renklendiricide-renk-farki-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "20 Ekim 2026",
+  "tarih_iso": "2026-10-20"
  },
  {
   "yol": "blog/beyaz-ahsapta-budak-lekesi-sararma.html",
@@ -1706,8 +1826,8 @@
    722
   ],
   "og": "/img/blog/beyaz-ahsapta-budak-lekesi-sararma-og.jpg",
-  "tarih": "8 Aralık 2026",
-  "tarih_iso": "2026-12-08"
+  "tarih": "20 Ekim 2026",
+  "tarih_iso": "2026-10-20"
  },
  {
   "yol": "blog/hangi-tiner-ne-zaman.html",
@@ -1721,8 +1841,8 @@
    722
   ],
   "og": "/img/blog/hangi-tiner-ne-zaman-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "20 Ekim 2026",
+  "tarih_iso": "2026-10-20"
  },
  {
   "yol": "blog/karisim-orani-sertlestirici-kullanim-suresi.html",
@@ -1736,8 +1856,8 @@
    722
   ],
   "og": "/img/blog/karisim-orani-sertlestirici-kullanim-suresi-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "19 Ekim 2026",
+  "tarih_iso": "2026-10-19"
  },
  {
   "yol": "blog/boya-viskozitesi-nasil-ayarlanir.html",
@@ -1751,8 +1871,8 @@
    722
   ],
   "og": "/img/blog/boya-viskozitesi-nasil-ayarlanir-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "19 Ekim 2026",
+  "tarih_iso": "2026-10-19"
  },
  {
   "yol": "blog/kisin-ve-yazin-boya-uygulamasi.html",
@@ -1766,8 +1886,8 @@
    722
   ],
   "og": "/img/blog/kisin-ve-yazin-boya-uygulamasi-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "19 Ekim 2026",
+  "tarih_iso": "2026-10-19"
  },
  {
   "yol": "blog/boya-tabancasi-secimi-ve-ayari.html",
@@ -1781,8 +1901,8 @@
    722
   ],
   "og": "/img/blog/boya-tabancasi-secimi-ve-ayari-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "16 Ekim 2026",
+  "tarih_iso": "2026-10-16"
  },
  {
   "yol": "blog/su-bazli-boyaya-gecis.html",
@@ -1796,8 +1916,8 @@
    722
   ],
   "og": "/img/blog/su-bazli-boyaya-gecis-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "16 Ekim 2026",
+  "tarih_iso": "2026-10-16"
  },
  {
   "yol": "blog/mobilyada-eskitme-ve-patina.html",
@@ -1811,8 +1931,8 @@
    722
   ],
   "og": "/img/blog/mobilyada-eskitme-ve-patina-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "15 Ekim 2026",
+  "tarih_iso": "2026-10-15"
  },
  {
   "yol": "blog/zimpara-sorunlari.html",
@@ -1826,8 +1946,8 @@
    722
   ],
   "og": "/img/blog/zimpara-sorunlari-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "15 Ekim 2026",
+  "tarih_iso": "2026-10-15"
  },
  {
   "yol": "blog/vernikte-kaynama-neden-olur.html",
@@ -1841,8 +1961,8 @@
    722
   ],
   "og": "/img/blog/vernikte-kaynama-neden-olur-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "15 Ekim 2026",
+  "tarih_iso": "2026-10-15"
  },
  {
   "yol": "blog/boyada-portakallanma.html",
@@ -1856,8 +1976,8 @@
    722
   ],
   "og": "/img/blog/boyada-portakallanma-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "14 Ekim 2026",
+  "tarih_iso": "2026-10-14"
  },
  {
   "yol": "blog/boyada-tozlanma.html",
@@ -1871,8 +1991,8 @@
    722
   ],
   "og": "/img/blog/boyada-tozlanma-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "14 Ekim 2026",
+  "tarih_iso": "2026-10-14"
  },
  {
   "yol": "blog/pinhol-ve-silikon-acma.html",
@@ -1886,8 +2006,8 @@
    722
   ],
   "og": "/img/blog/pinhol-ve-silikon-acma-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "14 Ekim 2026",
+  "tarih_iso": "2026-10-14"
  },
  {
   "yol": "blog/boyada-akma-sarkma.html",
@@ -1901,8 +2021,8 @@
    722
   ],
   "og": "/img/blog/boyada-akma-sarkma-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "13 Ekim 2026",
+  "tarih_iso": "2026-10-13"
  },
  {
   "yol": "blog/boyada-kirisma.html",
@@ -1916,8 +2036,8 @@
    722
   ],
   "og": "/img/blog/boyada-kirisma-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "13 Ekim 2026",
+  "tarih_iso": "2026-10-13"
  },
  {
   "yol": "blog/boyali-yuzey-kolay-ciziliyor.html",
@@ -1931,8 +2051,8 @@
    722
   ],
   "og": "/img/blog/boyali-yuzey-kolay-ciziliyor-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "13 Ekim 2026",
+  "tarih_iso": "2026-10-13"
  },
  {
   "yol": "blog/parlak-boyada-parlaklik-yetmiyor.html",
@@ -1946,8 +2066,8 @@
    722
   ],
   "og": "/img/blog/parlak-boyada-parlaklik-yetmiyor-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "12 Ekim 2026",
+  "tarih_iso": "2026-10-12"
  },
  {
   "yol": "blog/mat-boyada-matlik-tutmuyor.html",
@@ -1961,8 +2081,8 @@
    722
   ],
   "og": "/img/blog/mat-boyada-matlik-tutmuyor-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "12 Ekim 2026",
+  "tarih_iso": "2026-10-12"
  },
  {
   "yol": "blog/vernikte-sutlenme-beyazlama.html",
@@ -1976,8 +2096,8 @@
    722
   ],
   "og": "/img/blog/vernikte-sutlenme-beyazlama-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "9 Ekim 2026",
+  "tarih_iso": "2026-10-09"
  },
  {
   "yol": "blog/boya-gec-kuruyor-yapiskan-kaliyor.html",
@@ -1991,8 +2111,8 @@
    722
   ],
   "og": "/img/blog/boya-gec-kuruyor-yapiskan-kaliyor-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "9 Ekim 2026",
+  "tarih_iso": "2026-10-09"
  },
  {
   "yol": "blog/renk-farki-ve-renk-kiyaslama.html",
@@ -2006,8 +2126,8 @@
    722
   ],
   "og": "/img/blog/renk-farki-ve-renk-kiyaslama-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "9 Ekim 2026",
+  "tarih_iso": "2026-10-09"
  },
  {
   "yol": "blog/puruzlu-kumlu-yuzey.html",
@@ -2021,8 +2141,8 @@
    722
   ],
   "og": "/img/blog/puruzlu-kumlu-yuzey-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "8 Ekim 2026",
+  "tarih_iso": "2026-10-08"
  },
  {
   "yol": "blog/boyada-catlama.html",
@@ -2036,8 +2156,8 @@
    722
   ],
   "og": "/img/blog/boyada-catlama-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "8 Ekim 2026",
+  "tarih_iso": "2026-10-08"
  },
  {
   "yol": "blog/ortuculuk-ve-cnc-dip-gosterme.html",
@@ -2051,8 +2171,8 @@
    722
   ],
   "og": "/img/blog/ortuculuk-ve-cnc-dip-gosterme-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "8 Ekim 2026",
+  "tarih_iso": "2026-10-08"
  },
  {
   "yol": "blog/boyada-soyulma-yapismama.html",
@@ -2066,8 +2186,8 @@
    722
   ],
   "og": "/img/blog/boyada-soyulma-yapismama-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "7 Ekim 2026",
+  "tarih_iso": "2026-10-07"
  },
  {
   "yol": "blog/boya-karisiminda-kesilme.html",
@@ -2081,8 +2201,8 @@
    722
   ],
   "og": "/img/blog/boya-karisiminda-kesilme-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "7 Ekim 2026",
+  "tarih_iso": "2026-10-07"
  },
  {
   "yol": "blog/beyaz-boya-ve-vernikte-sararma.html",
@@ -2096,7 +2216,7 @@
    722
   ],
   "og": "/img/blog/beyaz-boya-ve-vernikte-sararma-og.jpg",
-  "tarih": "13 Kasım 2026",
-  "tarih_iso": "2026-11-13"
+  "tarih": "7 Ekim 2026",
+  "tarih_iso": "2026-10-07"
  }
 ]

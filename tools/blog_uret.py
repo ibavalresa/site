@@ -589,7 +589,7 @@ p = dict(yol="blog/yanma-geciktirici-ahsap-boya-vernik.html", etiket="Yangın G�
          lead="Valresa Yanma Geciktirici Sistem; iç mekân ahşap yüzeylerde yangının ilerleme hızını azaltan, akrilik esaslı bir ürün grubudur. Sistemin ne yaptığını, akrilik esaslı olmasının ne anlama geldiğini ve uygulamada nelere dikkat edilmesi gerektiğini anlatıyoruz.",
          ozet="İç mekân ahşabında alevin yayılmasını geciktiren akrilik esaslı sistem: ne yapar, neyi vaat etmez, hangi ürünleri kapsar?",
          desc="Valresa Yanma Geciktirici Sistem: iç mekân ahşap yüzeyler için akrilik esaslı dolgu, astar, vernik ve boya. Yangının ilerleme hızını azaltır, damlama yapmaz, kimyasal salınımı düşüktür.",
-         tarih_iso="2026-11-01", tarih="1 Kasım 2026",
+         tarih_iso="2026-11-01", tarih="1 Kasım 2026", guncel_iso="2026-12-17", guncel="17 Aralık 2026",
          hero="/img/blog/yanma-geciktirici-ahsap-boya-vernik.jpg?v=2", hero_wh=(1400, 722),
          hero_alt="Test kabininde dikey asılı verniklenmiş meşe numuneye açılı brülörle küçük alev uygulanıyor",
          og="/img/blog/yanma-geciktirici-ahsap-boya-vernik-og.jpg?v=2")
@@ -610,6 +610,7 @@ p["govde"] = bas(p) + f"""
       <h2 class="post-h2">Akrilik esaslı olması ne anlama geliyor?</h2>
       <p>Bu ürün grubunu kategorideki yaygın alternatiflerden ayıran en belirgin özellik, <strong>akrilik esaslı</strong> olmasıdır. Yanma geciktirici kaplamalar çoğunlukla başka kimyasal sistemler üzerine kurulur; akrilik kimyası ise düşük salınım hedefiyle birlikte çalışmayı kolaylaştırır.</p>
       <p>Pratik karşılığı şu: yangın performansı için iç mekân hava kalitesinden ödün vermek gerekmez. Okul, otel, hastane, ofis gibi insanların uzun süre bulunduğu kapalı alanlarda bu iki gereksinim çoğu zaman birlikte aranır.</p>
+      <p>Akrilik esas, sistemin yangın davranışının yanında günlük kullanımdaki dayanımına da katkı sağlar: yüzey çizilmeye, ev ve ofiste kullanılan kimyasallara ve zamanla sararmaya karşı dirençlidir. Böylece yanma geciktirici sistem, yalnız güvenlik için değil, mobilya yüzeyinin uzun süre ilk görünümünü koruması için de seçilebilir.</p>
 
       <h2 class="post-h2">Sistem hangi ürünleri kapsıyor?</h2>
       <p>Ürün grubu, bir ahşap yüzeyin baştan sona kaplanabilmesi için gereken dört katmanı da içerir:</p>
@@ -633,7 +634,7 @@ p["govde"] = bas(p) + f"""
 
       <h2 class="post-h2">Nerelerde kullanılır?</h2>
       <p>Sistem iç mekân ahşap yüzeyler için geliştirilmiştir: mobilya, duvar ve tavan kaplamaları, paneller, ahşap doğrama ve ahşap detaylar. En sık ihtiyaç duyulduğu yerler, yangın yönetmeliklerinin yüzey malzemelerine koşul getirdiği toplu kullanım alanlarıdır — oteller, okullar, hastaneler, ofisler, alışveriş merkezleri ve toplantı salonları.</p>
-      <p class="post-note">Yanma geciktirici kaplamaların performansı; uygulanan sistem, film kalınlığı ve alt zemine göre değişir. Projenizde belirli bir yangın sınıfı talep ediliyorsa, hangi sistemin ve hangi uygulama koşullarının bu sınıfı karşıladığını teknik ekibimizle birlikte netleştirin.</p>
+      <p class="post-note">Yanma geciktirici kaplamaların performansı; uygulanan sistem, film kalınlığı ve alt zemine göre değişir. Projenizde belirli bir yangın sınıfı talep ediliyorsa, hangi sistemin ve hangi uygulama koşullarının bu sınıfı karşıladığını teknik ekibimizle birlikte netleştirin. Bu yazı genel bilgilendirme amaçlıdır. Yönetmelik, standart ve belge koşulları değişebilir; projenize uygulamadan önce güncel gereklilikler ve ürün belgeleri için mutlaka <a href="/iletisim.html">bizimle</a> ya da yetkili bayimizle iletişime geçin.</p>
     </div>
   </div>
 </section>
@@ -865,7 +866,7 @@ for p in POSTS:
 # ── blog ana sayfası (tek sayfa, kategori süzgeci) ──
 # Bütün yazılar tek sayfada, kategori kategori bloklanmış olarak durur. Üstteki
 # seçici blokları gösterip gizler; JavaScript kapalıysa hepsi görünür kalır.
-TUM = DIS + POSTS
+TUM = sorted(DIS + POSTS, key=lambda q: q["tarih_iso"], reverse=True)  # yeniden eskiye
 KAT_SIRA = ["Uygulama Rehberi", "Yüzey Sorunları", "Dış Mekân Ahşap", "İç Mekân Ahşap", "Su Bazlı Rehber",
             "Ürün Teknolojisi", "Yangın Güvenliği", "Renk Trendleri"]
 
