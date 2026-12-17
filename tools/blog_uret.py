@@ -116,6 +116,20 @@ CSS = """
 .ilgili-etiket { display: block; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
 .ilgili-ad { display: block; font-size: 15.5px; font-weight: 700; line-height: 1.35; color: var(--text); }
 
+/* Tablo ve SSS — paket yazılarının stil bloğuyla aynı */
+.post-body table { width: 100%; border-collapse: collapse; margin: 6px 0 24px; font-size: 15px; line-height: 1.5; }
+.post-body th, .post-body td { border-bottom: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; color: var(--text2); }
+.post-body th { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text); background: #f6f6f8; }
+@media (max-width: 600px) { .post-body table { display: block; overflow-x: auto; white-space: nowrap; } }
+.sss { max-width: 760px; margin-top: 46px; }
+.sss details { border-top: 1px solid var(--border); }
+.sss details:last-of-type { border-bottom: 1px solid var(--border); }
+.sss summary { cursor: pointer; list-style: none; padding: 18px 36px 18px 0; position: relative; font-size: 17px; font-weight: 700; color: var(--text); letter-spacing: -.2px; }
+.sss summary::-webkit-details-marker { display: none; }
+.sss summary::after { content: "+"; position: absolute; right: 4px; top: 14px; font-size: 22px; font-weight: 400; color: var(--accent); }
+.sss details[open] summary::after { content: "–"; }
+.sss details p { font-size: 16px; line-height: 1.7; color: var(--text2); margin: 0 0 18px; }
+
 .nw { white-space: nowrap; }
 
 .renk-aile { margin-top: 30px; }
@@ -183,6 +197,13 @@ def ilgili(*yollar):
     """İlgili yazılar bloğu. Başlık ve etiket üretim sırasında doldurulur,
     böylece listede henüz tanımlanmamış yazılara da bağlantı verilebilir."""
     return "<!--ILGILI:" + ",".join(yollar) + "-->"
+
+
+def sss_blok(liste):
+    """Sık sorulan sorular bloğu; aynı liste FAQPage şemasına da girer (paket yazılarındaki .sss ile aynı biçim)."""
+    return ('    <div class="sss">\n      <h2 class="post-h2">Sık sorulan sorular</h2>\n'
+            + "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(c)}</p></details>\n" for q, c in liste)
+            + '    </div>\n')
 
 
 def bas(p):
@@ -582,17 +603,25 @@ p["govde"] = bas(p) + f"""
 """ + ilgili("blog/boyada-soyulma-yapismama.html", "blog/hangi-tiner-ne-zaman.html", "blog/beyaz-boya-ve-vernikte-sararma.html") + cta("Numune ve teknik destek", "Projenizdeki yüzeyler için doğru sistemi birlikte seçelim")
 POSTS.append(p)
 
-# 3) Yanma geciktirici sistem
+# 3) Yanma geciktirici sistem — Yangın Güvenliği kategorisinin ana yazısı (2026-12-17'de yeniden düzenlendi)
 p = dict(yol="blog/yanma-geciktirici-ahsap-boya-vernik.html", etiket="Yangın Güvenliği",
          baslik="Yanma Geciktirici Mobilya Boya ve Vernikleri",
          h1="Yanma geciktirici mobilya boya ve vernikleri nedir, nasıl çalışır?",
-         lead="Valresa Yanma Geciktirici Sistem; iç mekân ahşap yüzeylerde yangının ilerleme hızını azaltan, akrilik esaslı bir ürün grubudur. Sistemin ne yaptığını, akrilik esaslı olmasının ne anlama geldiğini ve uygulamada nelere dikkat edilmesi gerektiğini anlatıyoruz.",
-         ozet="İç mekân ahşabında alevin yayılmasını geciktiren akrilik esaslı sistem: ne yapar, neyi vaat etmez, hangi ürünleri kapsar?",
-         desc="Valresa Yanma Geciktirici Sistem: iç mekân ahşap yüzeyler için akrilik esaslı dolgu, astar, vernik ve boya. Yangının ilerleme hızını azaltır, damlama yapmaz, kimyasal salınımı düşüktür.",
+         lead="Yanma geciktirici boya ve vernikler ahşabı yanmaz yapmaz; alevin yüzeyde yayılmasını, açığa çıkan ısıyı ve dumanı sınırlar. Bu yazıda ne yaptıklarını, ürünlerimizi ve yangın sınıflarını, uygulamada dikkat edilecekleri tek yerde topladık.",
+         ozet="Ahşapta alevin yayılmasını sınırlayan yanma geciktirici sistemlerimiz: ne yapar, neyi vaat etmez, hangi ürün hangi yangın sınıfında?",
+         desc="Yanma geciktirici boya ve vernik nedir, ne yapar? Valresa ve Esfera yanma geciktirici ürünleri, EN 13501-1 yangın sınıfları, gramaj ve uygulama notları.",
          tarih_iso="2026-11-01", tarih="1 Kasım 2026", guncel_iso="2026-12-17", guncel="17 Aralık 2026",
          hero="/img/blog/yanma-geciktirici-ahsap-boya-vernik.jpg?v=2", hero_wh=(1400, 722),
          hero_alt="Test kabininde dikey asılı verniklenmiş meşe numuneye açılı brülörle küçük alev uygulanıyor",
-         og="/img/blog/yanma-geciktirici-ahsap-boya-vernik-og.jpg?v=2")
+         og="/img/blog/yanma-geciktirici-ahsap-boya-vernik-og.jpg?v=2",
+         sss=[("Yanma geciktirici vernik ahşabı yanmaz yapar mı?",
+               "Hayır. Ahşap yanıcı bir malzemedir. Yanma geciktirici kaplama alevin yayılma hızını, açığa çıkan ısıyı ve dumanı sınırlar. Ahşap kaplamada ulaşılabilen en üst sınıf duvar ve tavanda B, zeminde Bfl'dir; yanmaz malzemeler A1 ve A2 sınıfındadır."),
+              ("Yangın sınıfı ürüne mi verilir, uygulamaya mı?",
+               "Sınıf, ürünün belirli bir plaka üzerinde belirli kat sayısı ve gramajla uygulandığı sisteme verilir. Plaka türü, kalınlığı, kat sayısı ya da gramaj değişirse belgedeki sonuç o uygulama için geçerli olmayabilir."),
+              ("Projem için hangi ürünü seçmeliyim?",
+               "Seçimi şartnamede istenen sınıf, yüzeyin yeri (duvar ve tavan, zemin ya da dış doğrama), istenen görünüm (şeffaf ya da beyaz) ve kullanılacak plaka belirler. Bu bilgilerle teknik ekibimiz ya da bayimiz uygun sistemi ve belgesini birlikte belirler."),
+              ("Yangın sınıfı belgesini nereden alabilirim?",
+               "Sınıflandırma raporu ve test raporları için bizimle ya da yetkili bayimizle iletişime geçebilirsiniz. Belgeyi şartnameyle karşılaştırırken sınıfın yanında plaka, kat sayısı ve gramaj bilgilerine de bakılmalıdır.")])
 p["govde"] = bas(p) + f"""
 <section class="about-section" style="border-top:none; padding-top:12px;">
   <div class="section-inner">
@@ -600,45 +629,68 @@ p["govde"] = bas(p) + f"""
     <div class="post-body" style="margin-top:40px;">
       <h2 class="post-h2">Yanma geciktirici kaplama ne yapar?</h2>
       <p>Ahşap yanıcı bir malzemedir ve hiçbir kaplama bunu değiştirmez. Yanma geciktirici bir sistemin işi, ahşabı yanmaz hâle getirmek değil, <strong>alevin yüzeyde yayılma hızını düşürmektir</strong>. Bir yangında en kritik şey ilk dakikalardır; bu dakikalar tahliye için kazanılan zamandır. Yanma geciktirici kaplamanın sağladığı asıl fayda budur.</p>
-      <p>Valresa Yanma Geciktirici Sistem, iç mekân ahşap yüzeylerde üç noktada çalışır:</p>
+      <p>Bu etki Avrupa'da <strong>EN 13501-1</strong> standardına göre ölçülür ve <a href="/blog/b-s1-d0-yangina-tepki-sinifi-nedir.html">B-s1,d0</a> gibi bir yangına tepki sınıfıyla ifade edilir. Sınıf üç şeyi birlikte anlatır:</p>
       <ul>
-        <li><strong>Alev yayılımını yavaşlatır:</strong> yangının yüzey boyunca ilerleme hızını azaltır.</li>
-        <li><strong>Damlama yapmaz:</strong> yanan damlacıklar yangını alt yüzeylere ve komşu malzemelere taşır. Damlama davranışı, Avrupa yangın sınıflandırmasında parlama ve duman kadar ayrı bir ölçüt olarak değerlendirilir.</li>
-        <li><strong>Zararlı kimyasal salınımı düşüktür:</strong> hem normal kullanımda hem de uygulama sırasında iç mekân için önemlidir.</li>
+        <li><strong>Harf (A1–F):</strong> malzemenin yangına ne kadar katkı yaptığı, alevin ne hızla büyüdüğü.</li>
+        <li><strong>s1, s2, s3:</strong> ne kadar duman çıktığı.</li>
+        <li><strong>d0, d1, d2:</strong> yanan damla düşüp düşmediği. Yanan damlacıklar yangını alt yüzeylere ve komşu malzemelere taşır; d0 hiç yanan damla olmadığını gösterir.</li>
       </ul>
+      <p>Yangına tepki sınıfı, bir duvarın ya da kapının yangına "kaç dakika" dayandığını göstermez; o, <a href="/blog/yangina-tepki-yangin-dayanimi-farki.html">yangın dayanımı</a> denen ayrı bir sınıflandırmadır.</p>
 
-      <h2 class="post-h2">Akrilik esaslı olması ne anlama geliyor?</h2>
-      <p>Bu ürün grubunu kategorideki yaygın alternatiflerden ayıran en belirgin özellik, <strong>akrilik esaslı</strong> olmasıdır. Yanma geciktirici kaplamalar çoğunlukla başka kimyasal sistemler üzerine kurulur; akrilik kimyası ise düşük salınım hedefiyle birlikte çalışmayı kolaylaştırır.</p>
+      <h2 class="post-h2">Hangi ürün, hangi yangın sınıfında?</h2>
+      <p>Yanma geciktirici ürünlerimiz iki ailede toplanır: <strong>Valresa</strong> akrilik esaslı sistemler ve <strong>Esfera</strong> su bazlı vernikler. Sınıf, ürünün tek başına değil, aşağıdaki plaka ve gramajla birlikte uygulandığı sisteme aittir.</p>
+      <table>
+        <thead><tr><th>Ürün</th><th>Nerede</th><th>Sınıf (EN 13501-1)</th><th>Sistem ve gramaj</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Valresa</strong> Akr. Yanma Geciktirici Dolgu Vernik + Mat Vernik (100040 + 130140)</td><td>Şeffaf duvar ve tavan kaplaması, ahşap plaka</td><td>B-s2,d0 — sınıflandırıldı</td><td>Dolgu 130 g/m² + son kat 120 g/m²</td></tr>
+          <tr><td><strong>Valresa</strong> Akr. Yanma Geciktirici Astar Beyaz + Mat Beyaz (150040 + 170140)</td><td>Beyaz bitiş, yanmaz MDF</td><td>B-s1,d0 sınır değerleri içinde ölçüldü</td><td>Astar 150 g/m² + son kat 120 g/m²</td></tr>
+          <tr><td><strong>Valresa</strong> Akr. Ahşap İçin Yanma Geciktirici (100050)</td><td>Şeffaf, ahşap ve ahşap esaslı plaka (yoğunluk ≥ 510 kg/m³)</td><td>B-s1,d0 sınır değerleri içinde ölçüldü</td><td>3 kat + son kat</td></tr>
+          <tr><td><strong>Esfera</strong> İç Yanma Geciktirici Mat Vernik (270098)</td><td>Su bazlı şeffaf, yanmaz MDF</td><td>B-s1,d0 — teknik föye göre belgeli</td><td>Astar ve son kat aynı ürün, 2 × 100 g/m²</td></tr>
+          <tr><td><strong>Esfera</strong> İç Cephe Premium Özel Mat Vernik (700600)</td><td>Parke ve zemin, yanmaz MDF üzerinde</td><td>Bfl-s1 — sınıflandırıldı</td><td>3 kat: 80 + 100 + 100 g/m²</td></tr>
+          <tr><td><strong>Esfera</strong> Dış Cephe Yanma Geciktirici Mat Vernik (700298)</td><td>Dış cephe; kapı, pencere, dış doğrama</td><td>C-s2,d0 — teknik föye göre belgeli</td><td>Astar + 2 kat</td></tr>
+        </tbody>
+      </table>
+      <p>Tablodaki üç ifade bilerek farklıdır. <strong>"Sınıflandırıldı"</strong>, sistem için EN 13501-1'e göre bir sınıflandırma raporu olduğunu gösterir. <strong>"Sınır değerleri içinde ölçüldü"</strong>, test sonuçlarının o sınıfın sınırları içinde kaldığını gösterir. <strong>"Teknik föye göre belgeli"</strong>, bilginin ürünün teknik bilgi föyünde yer aldığını gösterir. Şartname bir sınıf istiyorsa, hangi belgenin gerektiğini <a href="/blog/yangin-sinifi-belge-kontrol-listesi.html">belge kontrol listesi</a> yazımızda anlattık.</p>
+
+      <h2 class="post-h2">Valresa akrilik sistem: neden akrilik?</h2>
+      <p>Valresa yanma geciktirici ürünlerini kategorideki yaygın alternatiflerden ayıran en belirgin özellik, <strong>akrilik esaslı</strong> olmalarıdır. Yanma geciktirici kaplamalar çoğunlukla başka kimyasal sistemler üzerine kurulur; akrilik kimyası ise düşük salınım hedefiyle birlikte çalışmayı kolaylaştırır.</p>
       <p>Pratik karşılığı şu: yangın performansı için iç mekân hava kalitesinden ödün vermek gerekmez. Okul, otel, hastane, ofis gibi insanların uzun süre bulunduğu kapalı alanlarda bu iki gereksinim çoğu zaman birlikte aranır.</p>
       <p>Akrilik esas, sistemin yangın davranışının yanında günlük kullanımdaki dayanımına da katkı sağlar: yüzey çizilmeye, ev ve ofiste kullanılan kimyasallara ve zamanla sararmaya karşı dirençlidir. Böylece yanma geciktirici sistem, yalnız güvenlik için değil, mobilya yüzeyinin uzun süre ilk görünümünü koruması için de seçilebilir.</p>
+      <p>Valresa ürün grubu, bir ahşap yüzeyin baştan sona kaplanabilmesi için gereken dört katmanı içerir: <strong>dolgu</strong>, <strong>astar</strong>, <strong>vernik</strong> (10 gloss'tan 80 gloss'a kadar) ve <strong>boya</strong> (10 gloss'tan 60 gloss'a kadar). Tam mat bir yüzey de, yüksek parlak bir yüzey de aynı sistem içinde elde edilebilir. Valresa yanma geciktirici ürünlerinin tamamında karışım oranı <strong>20/1</strong>'dir.</p>
 
-      <h2 class="post-h2">Sistem hangi ürünleri kapsıyor?</h2>
-      <p>Ürün grubu, bir ahşap yüzeyin baştan sona kaplanabilmesi için gereken dört katmanı da içerir:</p>
-      <ul>
-        <li><strong>Dolgu</strong></li>
-        <li><strong>Astar</strong></li>
-        <li><strong>Vernik</strong> — 10 gloss'tan 80 gloss'a kadar</li>
-        <li><strong>Boya</strong> — 10 gloss'tan 60 gloss'a kadar</li>
-      </ul>
-      <p>Parlaklık aralığının genişliği, yangın performansı için tasarım tercihinden vazgeçmek gerekmediği anlamına gelir: tam mat bir yüzey de, yüksek parlak bir yüzey de aynı sistem içinde elde edilebilir. <strong>Ürünlerin tamamında karışım oranı 20/1'dir.</strong></p>
-      <p>Ürün grubu Avrupa sertifikasyon sistemine dâhildir.</p>
+      <h2 class="post-h2">Esfera su bazlı seçenekler</h2>
+      <p>Su bazlı bir sistem istenen işlerde Esfera ürünleri kullanılır: iç mekânda şeffaf yüzey için astar ve son katı aynı ürün olan <strong>270098</strong>, parke ve zemin için <strong>700600</strong>, dış cephe ahşap doğrama için <strong>700298</strong>. Bu ürünlerde karışım oranı, kat sayısı ve bekleme süreleri için ürünün teknik bilgi föyü esas alınır.</p>
 
       <h2 class="post-h2">Uygulamada nelere dikkat edilmeli?</h2>
       <p>Yanma geciktirici kaplamalarda performans, ürünün kendisi kadar nasıl uygulandığına bağlıdır. Normal bir boyada bir miktar sapma yalnızca görünümü etkilerken, burada doğrudan yangın davranışını etkiler.</p>
       <ol>
-        <li><strong>Karışım oranını birebir tutun.</strong> Tüm ürünlerde oran 20/1'dir; göz kararı hazırlanan karışım beklenen performansı vermez.</li>
-        <li><strong>Teknik föyde belirtilen sarfiyata uyun.</strong> Yanma geciktirici etki belirli bir film kalınlığında tanımlanır; eksik uygulanan kat, sistemi tanımlandığı performansın dışına çıkarır.</li>
-        <li><strong>Sistemi bütün olarak uygulayın.</strong> Astar, dolgu ve son katın birlikte çalışması esastır; katmanlardan birini başka bir üründen seçmek sistemin bütünlüğünü bozar.</li>
+        <li><strong>Karışım oranını birebir tutun.</strong> Valresa ürünlerinde oran 20/1'dir; Esfera ürünlerinde teknik föydeki oran geçerlidir. Göz kararı hazırlanan karışım beklenen performansı vermez.</li>
+        <li><strong>Belgedeki gramaja uyun.</strong> Yanma geciktirici etki belirli bir film kalınlığında tanımlanır; eksik uygulanan kat, sistemi belgelendiği performansın dışına çıkarır. Ayrıntılar <a href="/blog/yanma-geciktirici-vernik-gramaj.html">gramaj</a> yazımızda.</li>
+        <li><strong>Sistemi bütün olarak uygulayın.</strong> Astar, dolgu ve son katın birlikte çalışması esastır; katmanlardan birini başka bir üründen seçmek sistemin bütünlüğünü bozar. <a href="/blog/yangin-sinifi-boya-degil-sistem.html">Yangın sınıfı neden sisteme aittir?</a></li>
+        <li><strong>Plakayı belgeyle karşılaştırın.</strong> Belgedeki plaka türü, kalınlığı ve yoğunluğu uygulamadakiyle uyuşmalıdır. Yanmaz MDF üzerinde çalışılıyorsa <a href="/blog/yanmaz-mdf-boyama-sinif-koruma.html">yanmaz MDF'nin sınıfının nasıl korunduğuna</a> bakın.</li>
         <li><strong>Yüzeyi hazırlayın.</strong> Tozsuz, kuru ve uygun şekilde zımparalanmış bir zemin, katların beklenen kalınlıkta ve tutunmada olmasını sağlar.</li>
       </ol>
 
       <h2 class="post-h2">Nerelerde kullanılır?</h2>
-      <p>Sistem iç mekân ahşap yüzeyler için geliştirilmiştir: mobilya, duvar ve tavan kaplamaları, paneller, ahşap doğrama ve ahşap detaylar. En sık ihtiyaç duyulduğu yerler, yangın yönetmeliklerinin yüzey malzemelerine koşul getirdiği toplu kullanım alanlarıdır — oteller, okullar, hastaneler, ofisler, alışveriş merkezleri ve toplantı salonları.</p>
+      <p>Yanma geciktirici sistemler en çok, yangın yönetmeliğinin yüzey malzemelerine koşul getirdiği toplu kullanım alanlarında aranır: oteller, okullar, hastaneler, ofisler, alışveriş merkezleri ve toplantı salonları. İç mekânda mobilya, duvar ve tavan kaplamaları, paneller ve parke; dış mekânda ahşap kapı, pencere ve doğrama için ürünümüz vardır. Hangi yüzeyde hangi sınıfın istendiğini <a href="/blog/ahsap-tavan-duvar-kaplama-yangin-yonetmeligi.html">yönetmelik</a> yazımızda özetledik.</p>
+
+      <h2 class="post-h2">Konuya göre okuyun</h2>
+      <ul>
+        <li><a href="/blog/b-s1-d0-yangina-tepki-sinifi-nedir.html">B-s1,d0 ne demek? Yangına tepki sınıfı nasıl okunur?</a></li>
+        <li><a href="/blog/yangina-tepki-yangin-dayanimi-farki.html">Yangına tepki mi, yangın dayanımı mı? Vernik yangına kaç dakika dayanır?</a></li>
+        <li><a href="/blog/sbi-testi-nedir-en-13823.html">SBI testi nedir? Yangına tepki testleri nasıl yapılır?</a></li>
+        <li><a href="/blog/yangin-sinifi-boya-degil-sistem.html">Yangın sınıfı boyaya mı ait, sisteme mi? Plaka, astar, son kat ve gramaj</a></li>
+        <li><a href="/blog/yanma-geciktirici-vernik-gramaj.html">Yanma geciktirici vernikte gramaj neden belge kadar önemlidir?</a></li>
+        <li><a href="/blog/yanmaz-mdf-boyama-sinif-koruma.html">Yanmaz MDF boyanırken yangın sınıfı nasıl korunur?</a></li>
+        <li><a href="/blog/ahsap-tavan-duvar-kaplama-yangin-yonetmeligi.html">Yönetmelik ahşap tavan ve duvar kaplamasında hangi yangın sınıfını istiyor?</a></li>
+        <li><a href="/blog/yangin-sinifi-belge-kontrol-listesi.html">Otel, okul, hastane işinde yangın sınıfı belgesi nasıl kontrol edilir?</a></li>
+      </ul>
       <p class="post-note">Yanma geciktirici kaplamaların performansı; uygulanan sistem, film kalınlığı ve alt zemine göre değişir. Projenizde belirli bir yangın sınıfı talep ediliyorsa, hangi sistemin ve hangi uygulama koşullarının bu sınıfı karşıladığını teknik ekibimizle birlikte netleştirin. Bu yazı genel bilgilendirme amaçlıdır. Yönetmelik, standart ve belge koşulları değişebilir; projenize uygulamadan önce güncel gereklilikler ve ürün belgeleri için mutlaka <a href="/iletisim.html">bizimle</a> ya da yetkili bayimizle iletişime geçin.</p>
+""" + sss_blok(p["sss"]) + """
     </div>
   </div>
 </section>
-""" + ilgili("blog/karisim-orani-sertlestirici-kullanim-suresi.html", "blog/su-bazli-boyaya-gecis.html", "blog/boyada-catlama.html") + cta("Teknik destek", "Projenizin yangın performansı gereksinimini birlikte değerlendirelim")
+""" + ilgili("blog/b-s1-d0-yangina-tepki-sinifi-nedir.html", "blog/yangin-sinifi-boya-degil-sistem.html", "blog/yangin-sinifi-belge-kontrol-listesi.html") + cta("Teknik destek", "Projenizin yangın performansı gereksinimini birlikte değerlendirelim")
 POSTS.append(p)
 
 # 2) Spor salonu parkesi
@@ -860,7 +912,9 @@ for p in POSTS:
                    "author": org, "publisher": org, "mainEntityOfPage": url},
                   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                       {"@type": "ListItem", "position": 1, "name": "Blog", "item": SITE + "/blog.html"},
-                      {"@type": "ListItem", "position": 2, "name": p["baslik"], "item": url}]}],
+                      {"@type": "ListItem", "position": 2, "name": p["baslik"], "item": url}]}]
+                 + ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                      {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": c}} for q, c in p["sss"]]}] if p.get("sss") else []),
           icerik=p["govde"])
 
 # ── blog ana sayfası (tek sayfa, kategori süzgeci) ──
