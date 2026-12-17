@@ -76,6 +76,8 @@ for k in kartlar:
     assert len(kaynak) == 1, ad
     s = open(kaynak[0], encoding="utf-8").read()
     s = s.replace("YAYIN-TARIHI", TARIH_ISO).replace("YAYIN TARİHİ", TARIH)
+    # Ürün kutusu başlığı (Ar-Ge önerisi, Berat kararı 2026-12-17): eski şablonla gelen paketler de düzelir
+    s = s.replace("Bu konuda işe yarayan ürünlerimiz", "Önerilen ürünlerimiz")
     s = kat_cevir(s)
     meta = arasi(s, "<title>", '<link rel="icon"')
     stil = arasi(s, "<style>", "</style>", son_dahil=True)
