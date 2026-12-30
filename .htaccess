@@ -25,6 +25,12 @@ ErrorDocument 404 /404.html
   RewriteRule ^ar-ge-2/?$                      /arge.html                  [R=301,L]
   RewriteRule ^kamera-kaydi-aydinlatma-metni/?$  /kvkk-aydinlatma-metni.html  [R=301,L]
 
+  # --- Renk Trendleri geçici olarak kapalı (2026-12-30, yeni katalog gelene kadar) ---
+  # 302: geçici. Yeni katalog gelince bu üç satırı silin.
+  RewriteRule ^blog/valresa-renk-trendleri-2026-2027\.html$    /blog.html         [R=302,L]
+  RewriteRule ^blog/mobilyada-renk-secimi-duygu-carki\.html$   /blog.html         [R=302,L]
+  RewriteRule ^belgeler/Valresa-Colour-Trends-2026-2027\.pdf$  /renk-paleti.html  [R=302,L]
+
   # --- Buraya ekle: Search Console → Sayfalar raporundan çıkan diğer eski URL'ler ---
   # Kalıp:  RewriteRule ^ESKI-SLUG/?$   /YENI-SAYFA.html   [R=301,L]
   # Örnekler (eski slug'ı GSC'den doğrulayıp aç):

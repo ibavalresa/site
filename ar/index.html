@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/base.css?v=574ec9d2">
+<link rel="stylesheet" href="/css/base.css?v=fd7511d2">
 <script src="/js/nav-line.js?v=8bcaebc6" defer></script>
 <style>
 .lp-nav .nav-inner { justify-content: space-between; }
@@ -107,6 +107,11 @@
   .about-pull { padding: 28px 22px; }
 }
 @media (max-width: 900px) { .lp-stats { grid-template-columns: 1fr 1fr; } .lp-contact { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .lp-foot { padding: 32px 20px 28px; }
+  .lp-foot-in { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .lp-foot a { display: block; width: fit-content; margin: 10px 0 0; }
+}
 @media (max-width: 600px) { .lp-grid { grid-template-columns: 1fr; } .lp-aside, .lp-form { padding: 28px 22px; } .lp-hero { padding-top: 110px; } }
 
 /* Arapça: SAYFA DÜZENİ olduğu gibi kalır (header, footer, iletişim formu, katalog sırası,
@@ -172,7 +177,7 @@ body { font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif; }
   <div class="section-inner">
     <div class="lp-tag">كتالوجات المنتجات</div>
     <h2 class="about-h2">كتالوجات علاماتنا التجارية</h2>
-    <div class="lp-cats"><a class="lp-cat" href="https://www.valresa.com.tr/urunkatalogu/" target="_blank" rel="noopener"><img src="/img/katalog/valresa-katalog.jpg" alt="Valresa — دهانات وورنيشات أثاث من الفئة المتميّزة" width="339" height="480" loading="lazy"><b>Valresa</b><span>دهانات وورنيشات أثاث من الفئة المتميّزة</span><em>فتح الكتالوج <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://esfera.com.tr/urun-katalogu/" target="_blank" rel="noopener"><img src="/img/katalog/esfera-katalog.jpg" alt="Esfera — دهانات وورنيشات مائية للأثاث من الفئة المتميّزة" width="339" height="480" loading="lazy"><b>Esfera</b><span>دهانات وورنيشات مائية للأثاث من الفئة المتميّزة</span><em>فتح الكتالوج <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://www.ibavet.com.tr/urunkatalogu/" target="_blank" rel="noopener"><img src="/img/katalog/ibavet-katalog.jpg" alt="Ibavet — دهانات وورنيشات أثاث بتوازن ممتاز بين السعر والجودة" width="339" height="480" loading="lazy"><b>Ibavet</b><span>دهانات وورنيشات أثاث بتوازن ممتاز بين السعر والجودة</span><em>فتح الكتالوج <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="http://www.ibasanayiboyalari.com/Sanayi-Boyalari-urun-katalogu.pdf" target="_blank" rel="noopener"><img src="/img/katalog/iba-sanayi-katalog.jpg" alt="Iba Sanayi Boyaları — دهانات وورنيشات صناعية" width="452" height="639" loading="lazy"><b>Iba Sanayi Boyaları</b><span>دهانات وورنيشات صناعية</span><em>فتح الكتالوج <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a></div>
+    <div class="lp-cats"><a class="lp-cat" href="https://www.valresa.com.tr/urunkatalogu/" target="_blank" rel="noopener"><img src="/img/katalog/valresa-katalog.jpg" alt="Valresa — دهانات وورنيشات أثاث من الفئة المتميّزة" width="339" height="480" loading="lazy"><b>Valresa</b><span>دهانات وورنيشات أثاث من الفئة المتميّزة</span><em>فتح الكتالوج <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://esfera.com.tr/urun-katalogu/" target="_blank" rel="noopener"><img src="/img/katalog/esfera-katalog.jpg" alt="Esfera — دهانات وورنيشات مائية للأثاث من الفئة المتميّزة" width="339" height="480" loading="lazy"><b>Esfera</b><span>دهانات وورنيشات مائية للأثاث من الفئة المتميّزة</span><em>فتح الكتالوج <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://www.ibavet.com.tr/urunkatalogu/" target="_blank" rel="noopener"><img src="/img/katalog/ibavet-katalog.jpg" alt="Ibavet — دهانات وورنيشات أثاث بتوازن ممتاز بين السعر والجودة" width="339" height="480" loading="lazy"><b>Ibavet</b><span>دهانات وورنيشات أثاث بتوازن ممتاز بين السعر والجودة</span><em>فتح الكتالوج <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://www.ibasanayiboyalari.com/katalog/katalog-en.pdf" target="_blank" rel="noopener"><img src="/img/katalog/iba-sanayi-katalog-2026-en.webp" alt="IBA للطلاءات الصناعية — دهانات وورنيشات صناعية" width="420" height="594" loading="lazy"><b>IBA للطلاءات الصناعية</b><span>دهانات وورنيشات صناعية</span><em>فتح الكتالوج <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a></div>
   </div>
 </section>
 

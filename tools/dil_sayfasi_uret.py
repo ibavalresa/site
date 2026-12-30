@@ -31,7 +31,7 @@ DIL = {
   about=["Благодаря производственному и научно-исследовательскому потенциалу, рождённому турецко-испанским партнёрством, мы поставляем на мировые рынки высококачественные покрытия для дерева, мебельные лаки и решения для промышленной окраски.",
          "IBAVALRESA объединяет опыт двух компаний: <strong>IBA Kimya</strong>, основанной в Анкаре в 1977 году, и <strong>Valresa</strong>, основанной в Валенсии в 1965 году. Партнёрство было создано в 2005 году, а в 2007 году в Анкаре, в районе Синджан, был запущен современный производственный завод.",
          "Производственная площадка площадью <strong>37 000 м²</strong> обеспечивает выпуск <strong>30 000 тонн</strong> продукции в год. Сквозная прослеживаемость производства обеспечивается системами SAP и SCADA, предприятие сертифицировано по стандарту ISO 9001:2015. Более 100 колеровочных машин в Турции и за рубежом обеспечивают точное соответствие цвета в любой точке."],
-  cat_tag="Каталоги продукции", cat_h2="Каталоги наших брендов", cat_open="Открыть каталог",
+  cat_tag="Каталоги продукции", cat_h2="Каталоги наших брендов", cat_open="Открыть каталог", iba_ad="IBA Промышленные покрытия",
   cat_desc=("Мебельные краски и лаки премиум-класса", "Водные краски и лаки для мебели премиум-сегмента", "Мебельные краски и лаки с оптимальным соотношением цены и качества", "Промышленные краски и лаки"),
   deck_badge="Презентация компании", deck_title="Познакомьтесь с IBAVALRESA подробнее",
   deck_btn="Открыть презентацию",
@@ -63,7 +63,7 @@ DIL = {
   about=["Con la capacidad de producción y de I+D nacida de nuestra alianza turco-española, ofrecemos a los mercados internacionales pinturas para madera, barnices para muebles y soluciones de recubrimiento industrial de alta calidad.",
          "IBAVALRESA une la experiencia de <strong>IBA Kimya</strong> (Ankara, 1977) y de <strong>Valresa</strong> (Valencia, 1965). La alianza nació en 2005 y en 2007 se puso en marcha una moderna planta de producción en Ankara (Sincan).",
          "Nuestras instalaciones de <strong>37.000 m²</strong>, con una capacidad de <strong>30.000 toneladas al año</strong>, trabajan con trazabilidad completa (SAP, SCADA) y cuentan con la certificación ISO 9001:2015. Más de 100 máquinas tintométricas en Turquía y en el extranjero garantizan el mismo color en cada punto."],
-  cat_tag="Catálogos de productos", cat_h2="Catálogos de nuestras marcas", cat_open="Ver catálogo",
+  cat_tag="Catálogos de productos", cat_h2="Catálogos de nuestras marcas", cat_open="Ver catálogo", iba_ad="IBA Recubrimientos Industriales",
   cat_desc=("Pinturas y barnices para muebles de gama alta", "Pinturas y barnices al agua para muebles de gama alta", "Pinturas y barnices para muebles con buena relación calidad-precio", "Pinturas y barnices para la industria general"),
   deck_badge="Presentación corporativa", deck_title="Conozca IBAVALRESA más de cerca",
   deck_btn="Ver la presentación",
@@ -95,7 +95,7 @@ DIL = {
   about=["بفضل الطاقة الإنتاجية وقدرات البحث والتطوير التي أنتجتها الشراكة التركية الإسبانية، نزوّد الأسواق العالمية بدهانات أخشاب وورنيشات أثاث وحلول طلاء صناعي عالية الجودة.",
          "تجمع IBAVALRESA خبرة شركتين: <strong>IBA Kimya</strong> التي تأسست في أنقرة عام 1977، و<strong>Valresa</strong> التي تأسست في فالنسيا عام 1965. وقد تأسست الشراكة عام 2005، وفي عام 2007 بدأ تشغيل مصنع إنتاج حديث في منطقة سنجان بأنقرة.",
          "يمتد الموقع الإنتاجي على مساحة <strong>37 000 م²</strong> بطاقة إنتاجية تبلغ <strong>30 000 طن</strong> سنويًا. وتُضمن إمكانية التتبّع الكاملة للإنتاج عبر نظامَي SAP وSCADA، والمنشأة حاصلة على شهادة ISO 9001:2015. كما يضمن أكثر من 100 جهاز تلوين في تركيا وخارجها تطابق الألوان بدقة في كل نقطة."],
-  cat_tag="كتالوجات المنتجات", cat_h2="كتالوجات علاماتنا التجارية", cat_open="فتح الكتالوج",
+  cat_tag="كتالوجات المنتجات", cat_h2="كتالوجات علاماتنا التجارية", cat_open="فتح الكتالوج", iba_ad="IBA للطلاءات الصناعية",
   cat_desc=("دهانات وورنيشات أثاث من الفئة المتميّزة", "دهانات وورنيشات مائية للأثاث من الفئة المتميّزة", "دهانات وورنيشات أثاث بتوازن ممتاز بين السعر والجودة", "دهانات وورنيشات صناعية"),
   deck_kod="en",
   deck_badge="عرض الشركة", deck_title="تعرّفوا على IBAVALRESA عن قرب",
@@ -144,7 +144,7 @@ ARROW = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="cur
 KATALOG = [("Valresa", "https://www.valresa.com.tr/urunkatalogu/", "valresa-katalog.jpg", 339, 480),
            ("Esfera", "https://esfera.com.tr/urun-katalogu/", "esfera-katalog.jpg", 339, 480),
            ("Ibavet", "https://www.ibavet.com.tr/urunkatalogu/", "ibavet-katalog.jpg", 339, 480),
-           ("Iba Sanayi Boyaları", "http://www.ibasanayiboyalari.com/Sanayi-Boyalari-urun-katalogu.pdf", "iba-sanayi-katalog.jpg", 452, 639)]
+           ("IBA_AD", "https://www.ibasanayiboyalari.com/katalog/katalog-en.pdf", "iba-sanayi-katalog-2026-en.webp", 420, 594)]
 OUT = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>'
 
 CSS = """
@@ -231,6 +231,11 @@ CSS = """
   .about-pull { padding: 28px 22px; }
 }
 @media (max-width: 900px) { .lp-stats { grid-template-columns: 1fr 1fr; } .lp-contact { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .lp-foot { padding: 32px 20px 28px; }
+  .lp-foot-in { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .lp-foot a { display: block; width: fit-content; margin: 10px 0 0; }
+}
 @media (max-width: 600px) { .lp-grid { grid-template-columns: 1fr; } .lp-aside, .lp-form { padding: 28px 22px; } .lp-hero { padding-top: 110px; } }
 """
 
@@ -261,7 +266,7 @@ def sayfa(kod, t):
                      else f'<div class="lp-stat"><b>{x[0]}</b><span>{x[1]}</span></div>' for x in t["stats"])
     about = "".join(f'<p class="about-p">{p}</p>' for p in t["about"])
     kat = "".join(f'<a class="lp-cat" href="{u}" target="_blank" rel="noopener"><img src="/img/katalog/{img}" alt="{n} — {e(d)}" width="{w}" height="{h}" loading="lazy"><b>{n}</b><span>{e(d)}</span><em>{t["cat_open"]} {OUT}</em></a>'
-                  for (n, u, img, w, h), d in zip(KATALOG, t["cat_desc"]))
+                  for (n, u, img, w, h), d in ((((t["iba_ad"] if k[0] == "IBA_AD" else k[0]),) + k[1:], d) for k, d in zip(KATALOG, t["cat_desc"])))
     req = '<span>*</span>'
     out = f"""<!DOCTYPE html>
 <html lang="{t['html_lang']}">

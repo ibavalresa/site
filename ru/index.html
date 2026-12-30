@@ -24,7 +24,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon/favicon-192x192.png">
 <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/base.css?v=574ec9d2">
+<link rel="stylesheet" href="/css/base.css?v=fd7511d2">
 <script src="/js/nav-line.js?v=8bcaebc6" defer></script>
 <style>
 .lp-nav .nav-inner { justify-content: space-between; }
@@ -110,6 +110,11 @@
   .about-pull { padding: 28px 22px; }
 }
 @media (max-width: 900px) { .lp-stats { grid-template-columns: 1fr 1fr; } .lp-contact { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .lp-foot { padding: 32px 20px 28px; }
+  .lp-foot-in { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .lp-foot a { display: block; width: fit-content; margin: 10px 0 0; }
+}
 @media (max-width: 600px) { .lp-grid { grid-template-columns: 1fr; } .lp-aside, .lp-form { padding: 28px 22px; } .lp-hero { padding-top: 110px; } }
 </style>
 </head>
@@ -156,7 +161,7 @@
   <div class="section-inner">
     <div class="lp-tag">Каталоги продукции</div>
     <h2 class="about-h2">Каталоги наших брендов</h2>
-    <div class="lp-cats"><a class="lp-cat" href="https://www.valresa.com.tr/urunkatalogu/" target="_blank" rel="noopener"><img src="/img/katalog/valresa-katalog.jpg" alt="Valresa — Мебельные краски и лаки премиум-класса" width="339" height="480" loading="lazy"><b>Valresa</b><span>Мебельные краски и лаки премиум-класса</span><em>Открыть каталог <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://esfera.com.tr/urun-katalogu/" target="_blank" rel="noopener"><img src="/img/katalog/esfera-katalog.jpg" alt="Esfera — Водные краски и лаки для мебели премиум-сегмента" width="339" height="480" loading="lazy"><b>Esfera</b><span>Водные краски и лаки для мебели премиум-сегмента</span><em>Открыть каталог <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://www.ibavet.com.tr/urunkatalogu/" target="_blank" rel="noopener"><img src="/img/katalog/ibavet-katalog.jpg" alt="Ibavet — Мебельные краски и лаки с оптимальным соотношением цены и качества" width="339" height="480" loading="lazy"><b>Ibavet</b><span>Мебельные краски и лаки с оптимальным соотношением цены и качества</span><em>Открыть каталог <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="http://www.ibasanayiboyalari.com/Sanayi-Boyalari-urun-katalogu.pdf" target="_blank" rel="noopener"><img src="/img/katalog/iba-sanayi-katalog.jpg" alt="Iba Sanayi Boyaları — Промышленные краски и лаки" width="452" height="639" loading="lazy"><b>Iba Sanayi Boyaları</b><span>Промышленные краски и лаки</span><em>Открыть каталог <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a></div>
+    <div class="lp-cats"><a class="lp-cat" href="https://www.valresa.com.tr/urunkatalogu/" target="_blank" rel="noopener"><img src="/img/katalog/valresa-katalog.jpg" alt="Valresa — Мебельные краски и лаки премиум-класса" width="339" height="480" loading="lazy"><b>Valresa</b><span>Мебельные краски и лаки премиум-класса</span><em>Открыть каталог <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://esfera.com.tr/urun-katalogu/" target="_blank" rel="noopener"><img src="/img/katalog/esfera-katalog.jpg" alt="Esfera — Водные краски и лаки для мебели премиум-сегмента" width="339" height="480" loading="lazy"><b>Esfera</b><span>Водные краски и лаки для мебели премиум-сегмента</span><em>Открыть каталог <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://www.ibavet.com.tr/urunkatalogu/" target="_blank" rel="noopener"><img src="/img/katalog/ibavet-katalog.jpg" alt="Ibavet — Мебельные краски и лаки с оптимальным соотношением цены и качества" width="339" height="480" loading="lazy"><b>Ibavet</b><span>Мебельные краски и лаки с оптимальным соотношением цены и качества</span><em>Открыть каталог <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a><a class="lp-cat" href="https://www.ibasanayiboyalari.com/katalog/katalog-en.pdf" target="_blank" rel="noopener"><img src="/img/katalog/iba-sanayi-katalog-2026-en.webp" alt="IBA Промышленные покрытия — Промышленные краски и лаки" width="420" height="594" loading="lazy"><b>IBA Промышленные покрытия</b><span>Промышленные краски и лаки</span><em>Открыть каталог <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></em></a></div>
   </div>
 </section>
 

@@ -887,6 +887,18 @@ p["govde"] = bas(p) + f"""
 """ + ilgili("blog/mobilyada-renk-secimi-duygu-carki.html", "blog/renk-farki-ve-renk-kiyaslama.html", "blog/beyaz-boya-ve-vernikte-sararma.html") + cta("Kartela ve numune", "Projeniz için tonları birlikte seçelim")
 POSTS.append(p)
 
+# ── pasif yazılar ──
+# Berat (2026-12-30): Renk Trendleri yeni katalog gelene kadar sitede yok. Buradaki
+# yazılar üretilmez, listelenmez, sitemap'e girmez; .htaccess adreslerini geçici (302)
+# yönlendirir. Geri açmak için: satırı buradan ve .htaccess'teki kuralı silip yeniden çalıştır.
+PASIF = {"blog/valresa-renk-trendleri-2026-2027.html", "blog/mobilyada-renk-secimi-duygu-carki.html"}
+POSTS = [q for q in POSTS if q["yol"] not in PASIF]
+DIS = [q for q in DIS if q["yol"] not in PASIF]
+for _y in PASIF:
+    if os.path.exists(os.path.join(KOK, _y)):
+        os.remove(os.path.join(KOK, _y))
+        print("pasif, silindi:", _y)
+
 # ── ilgili yazılar yer tutucularını çöz ──
 BILGI = {q["yol"]: (q["etiket"], q["baslik"]) for q in DIS + POSTS}
 
@@ -1056,7 +1068,7 @@ liste = f"""
   <div class="section-inner">
     <div class="section-tag">Blog</div>
     <h1 class="blog-h1">Renk, yüzey ve boya üzerine</h1>
-    <p class="about-lead" style="max-width:680px;font-size:clamp(14px,1.3vw,18px);color:var(--text2);">Renk trendleri, uygulama rehberleri ve ahşap, mobilya ve sanayi boyaları üzerine İBAVALRESA'dan notlar.</p>{secici}{gunun}
+    <p class="about-lead" style="max-width:680px;font-size:clamp(14px,1.3vw,18px);color:var(--text2);">Uygulama rehberleri, yüzey sorunlarına çözümler ve ahşap, mobilya ve sanayi boyaları üzerine İBAVALRESA'dan notlar.</p>{secici}{gunun}
   </div>
 </section>
 
@@ -1067,9 +1079,24 @@ liste = f"""
 {SUZGEC.replace("__GUNLER__", gunun_veri)}"""
 
 sayfa(yol="blog.html", title="Blog — İBAVALRESA",
-      desc="Renk trendleri, uygulama rehberleri ve ahşap, mobilya ve sanayi boyaları üzerine İBAVALRESA blog yazıları.",
+      desc="Uygulama rehberleri, yüzey sorunlarına çözümler ve ahşap, mobilya ve sanayi boyaları üzerine İBAVALRESA blog yazıları.",
       og_img=TUM[0]["og"], og_type="website",
       schema=[{"@context": "https://schema.org", "@type": "Blog", "name": "İBAVALRESA Blog", "url": SITE + "/blog.html", "inLanguage": "tr-TR",
                "publisher": org,
                "blogPost": [{"@type": "BlogPosting", "headline": q["baslik"], "url": SITE + "/" + q["yol"], "datePublished": q["tarih_iso"]} for q in TUM]}],
       icerik=liste)
+
+# ── sitemap: blog bölümü her üretimde yeniden yazılır (blog 2026-12-30'da yayına açıldı) ──
+def son_degisim(q):
+    m = re.search(r'"dateModified": "([0-9-]+)"', open(os.path.join(KOK, q["yol"]), encoding="utf-8").read())
+    return m.group(1) if m else q["tarih_iso"]
+
+_sm = os.path.join(KOK, "sitemap.xml")
+_x = open(_sm, encoding="utf-8").read()
+_x = re.sub(r"  <!-- BLOG -->.*?<!-- /BLOG -->\n", "", _x, flags=re.S)
+_satir = [("blog.html", max(son_degisim(q) for q in TUM), "0.7")] + [(q["yol"], son_degisim(q), "0.6") for q in TUM]
+_blok = "  <!-- BLOG -->\n" + "".join(
+    f"  <url>\n    <loc>{SITE}/{y}</loc>\n    <lastmod>{t}</lastmod>\n    <priority>{o}</priority>\n  </url>\n"
+    for y, t, o in _satir) + "  <!-- /BLOG -->\n"
+open(_sm, "w", encoding="utf-8").write(_x.replace("</urlset>", _blok + "</urlset>"))
+print("sitemap:", len(_satir), "blog adresi")
